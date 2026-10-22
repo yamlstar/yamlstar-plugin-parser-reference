@@ -749,7 +749,7 @@ func LoadNS() {
 		tmp0 := sym_DEBUG
 		var_yaml_DASH_parser_DOT_prelude_DEBUG = ns.InternWithValue(tmp0, nil, true)
 		var_yaml_DASH_parser_DOT_prelude_DEBUG.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(412), kw_column, int(6), kw_end_DASH_line, int(412), kw_end_DASH_column, int(10), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(411), kw_column, int(6), kw_end_DASH_line, int(411), kw_end_DASH_column, int(10), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// DIRECT
@@ -757,7 +757,7 @@ func LoadNS() {
 		tmp0 := sym_DIRECT
 		var_yaml_DASH_parser_DOT_prelude_DIRECT = ns.InternWithValue(tmp0, false, true)
 		var_yaml_DASH_parser_DOT_prelude_DIRECT.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(164), kw_column, int(6), kw_end_DASH_line, int(164), kw_end_DASH_column, int(19), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(163), kw_column, int(6), kw_end_DASH_line, int(163), kw_end_DASH_column, int(19), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FAIL
@@ -909,7 +909,7 @@ func LoadNS() {
 		aotDirectFn0 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_FAIL = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_FAIL.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(419), kw_column, int(7), kw_end_DASH_line, int(419), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(418), kw_column, int(7), kw_end_DASH_line, int(418), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-ANCHOR
@@ -917,7 +917,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_ANCHOR
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_ANCHOR = ns.InternWithValue(tmp0, int64(1), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_ANCHOR.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(128), kw_column, int(6), kw_end_DASH_line, int(128), kw_end_DASH_column, int(24), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(127), kw_column, int(6), kw_end_DASH_line, int(127), kw_end_DASH_column, int(24), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-CBROOT
@@ -925,7 +925,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_CBROOT
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_CBROOT = ns.InternWithValue(tmp0, int64(64), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_CBROOT.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(134), kw_column, int(6), kw_end_DASH_line, int(134), kw_end_DASH_column, int(24), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(133), kw_column, int(6), kw_end_DASH_line, int(133), kw_end_DASH_column, int(24), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-DOC
@@ -933,7 +933,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_DOC
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_DOC = ns.InternWithValue(tmp0, int64(32), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_DOC.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(133), kw_column, int(6), kw_end_DASH_line, int(133), kw_end_DASH_column, int(21), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(132), kw_column, int(6), kw_end_DASH_line, int(132), kw_end_DASH_column, int(21), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-FRAMED
@@ -941,7 +941,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_FRAMED
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_FRAMED = ns.InternWithValue(tmp0, int64(4), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_FRAMED.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(130), kw_column, int(6), kw_end_DASH_line, int(130), kw_end_DASH_column, int(24), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(129), kw_column, int(6), kw_end_DASH_line, int(129), kw_end_DASH_column, int(24), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-FULL-CLEAR
@@ -949,7 +949,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_FULL_DASH_CLEAR
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_FULL_DASH_CLEAR = ns.InternWithValue(tmp0, int64(16), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_FULL_DASH_CLEAR.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(132), kw_column, int(6), kw_end_DASH_line, int(132), kw_end_DASH_column, int(28), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(131), kw_column, int(6), kw_end_DASH_line, int(131), kw_end_DASH_column, int(28), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-FULL-ROOT
@@ -957,7 +957,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_FULL_DASH_ROOT
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_FULL_DASH_ROOT = ns.InternWithValue(tmp0, int64(8), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_FULL_DASH_ROOT.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(131), kw_column, int(6), kw_end_DASH_line, int(131), kw_end_DASH_column, int(27), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(130), kw_column, int(6), kw_end_DASH_line, int(130), kw_end_DASH_column, int(27), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-MEMO
@@ -965,7 +965,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_MEMO
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_MEMO = ns.InternWithValue(tmp0, int64(2), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_MEMO.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(129), kw_column, int(6), kw_end_DASH_line, int(129), kw_end_DASH_column, int(22), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(128), kw_column, int(6), kw_end_DASH_line, int(128), kw_end_DASH_column, int(22), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// FLAG-VIA-CALL
@@ -973,7 +973,7 @@ func LoadNS() {
 		tmp0 := sym_FLAG_DASH_VIA_DASH_CALL
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_VIA_DASH_CALL = ns.InternWithValue(tmp0, int64(68), true)
 		var_yaml_DASH_parser_DOT_prelude_FLAG_DASH_VIA_DASH_CALL.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(137), kw_column, int(6), kw_end_DASH_line, int(137), kw_end_DASH_column, int(26), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(136), kw_column, int(6), kw_end_DASH_line, int(136), kw_end_DASH_column, int(26), kw_const, true, kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// call-stats
@@ -1006,7 +1006,7 @@ func LoadNS() {
 		aotDirectFn2 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_debug = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_debug.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(407), kw_column, int(7), kw_end_DASH_line, int(407), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(406), kw_column, int(7), kw_end_DASH_line, int(406), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// die
@@ -1023,7 +1023,7 @@ func LoadNS() {
 		aotDirectFn4 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_die = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_die.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(401), kw_column, int(7), kw_end_DASH_line, int(401), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(400), kw_column, int(7), kw_end_DASH_line, int(400), kw_end_DASH_column, int(9), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// die*
@@ -1039,7 +1039,7 @@ func LoadNS() {
 		aotDirectFn5 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_die_STAR_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_die_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(404), kw_column, int(7), kw_end_DASH_line, int(404), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(403), kw_column, int(7), kw_end_DASH_line, int(403), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// env
@@ -1062,9 +1062,9 @@ func LoadNS() {
 	// frame-required-rules
 	{
 		tmp0 := sym_frame_DASH_required_DASH_rules
-		var_yaml_DASH_parser_DOT_prelude_frame_DASH_required_DASH_rules = ns.InternWithValue(tmp0, lang.NewSet("ns_flow_yaml_content", "l_bare_document", "ns_flow_map_entry", "c_ns_flow_map_json_key_entry", "ns_flow_pair_yaml_key_entry", "c_ns_flow_pair_json_key_entry", "ns_flow_map_implicit_entry", "c_flow_json_node", "c_double_quoted", "c_ns_flow_map_adjacent_value", "ns_flow_pair", "ns_s_flow_map_entries", "ns_s_flow_seq_entries", "ns_s_implicit_yaml_key", "c_ns_flow_map_separate_value", "s_l_block_scalar", "ns_flow_pair_entry", "c_flow_mapping", "l_literal_content", "c_single_quoted", "s_l_flow_in_block", "ns_plain", "ns_flow_yaml_node", "c_flow_json_content", "l_folded_content", "c_flow_sequence", "ns_flow_content", "c_s_implicit_json_key", "ns_flow_map_yaml_key_entry", "c_ns_flow_map_empty_key_entry", "ns_flow_node", "ns_flow_map_explicit_entry", "ns_flow_seq_entry"), true)
+		var_yaml_DASH_parser_DOT_prelude_frame_DASH_required_DASH_rules = ns.InternWithValue(tmp0, lang.NewSet("ns_flow_yaml_content", "l_bare_document", "ns_flow_map_entry", "c_ns_flow_map_json_key_entry", "ns_flow_pair_yaml_key_entry", "c_ns_flow_pair_json_key_entry", "ns_flow_map_implicit_entry", "c_flow_json_node", "s_indent_lt", "c_double_quoted", "c_ns_flow_map_adjacent_value", "ns_flow_pair", "ns_s_flow_map_entries", "ns_s_flow_seq_entries", "ns_s_implicit_yaml_key", "c_ns_flow_map_separate_value", "s_l_block_scalar", "ns_flow_pair_entry", "c_flow_mapping", "l_literal_content", "c_single_quoted", "s_l_flow_in_block", "ns_plain", "ns_flow_yaml_node", "c_flow_json_content", "l_folded_content", "c_flow_sequence", "ns_flow_content", "c_s_implicit_json_key", "ns_flow_map_yaml_key_entry", "c_ns_flow_map_empty_key_entry", "ns_flow_node", "s_indent_le", "ns_flow_map_explicit_entry", "ns_flow_seq_entry"), true)
 		var_yaml_DASH_parser_DOT_prelude_frame_DASH_required_DASH_rules.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(121), kw_column, int(6), kw_end_DASH_line, int(121), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(120), kw_column, int(6), kw_end_DASH_line, int(120), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// from-code-point
@@ -1081,7 +1081,7 @@ func LoadNS() {
 		aotDirectFn7 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_from_DASH_code_DASH_point = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_from_DASH_code_DASH_point.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(375), kw_column, int(7), kw_end_DASH_line, int(375), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_cp)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(374), kw_column, int(7), kw_end_DASH_line, int(374), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_cp)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// full-frame-clears
@@ -1089,15 +1089,15 @@ func LoadNS() {
 		tmp0 := sym_full_DASH_frame_DASH_clears
 		var_yaml_DASH_parser_DOT_prelude_full_DASH_frame_DASH_clears = ns.InternWithValue(tmp0, lang.NewSet("l_literal_content", "l_folded_content"), true)
 		var_yaml_DASH_parser_DOT_prelude_full_DASH_frame_DASH_clears.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(110), kw_column, int(6), kw_end_DASH_line, int(110), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(109), kw_column, int(6), kw_end_DASH_line, int(109), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// full-frame-roots
 	{
 		tmp0 := sym_full_DASH_frame_DASH_roots
-		var_yaml_DASH_parser_DOT_prelude_full_DASH_frame_DASH_roots = ns.InternWithValue(tmp0, lang.NewSet("s_l_block_scalar"), true)
+		var_yaml_DASH_parser_DOT_prelude_full_DASH_frame_DASH_roots = ns.InternWithValue(tmp0, lang.NewSet("s_indent_lt", "s_l_block_scalar", "s_indent_le"), true)
 		var_yaml_DASH_parser_DOT_prelude_full_DASH_frame_DASH_roots.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(105), kw_column, int(6), kw_end_DASH_line, int(105), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(104), kw_column, int(6), kw_end_DASH_line, int(104), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// func-name
@@ -1120,7 +1120,7 @@ func LoadNS() {
 		aotDirectFn8 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_func_DASH_name = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_func_DASH_name.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(154), kw_column, int(7), kw_end_DASH_line, int(154), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(153), kw_column, int(7), kw_end_DASH_line, int(153), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// hex-char
@@ -1138,7 +1138,7 @@ func LoadNS() {
 		aotDirectFn10 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_hex_DASH_char = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_hex_DASH_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(390), kw_column, int(7), kw_end_DASH_line, int(390), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_chr)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(389), kw_column, int(7), kw_end_DASH_line, int(389), kw_end_DASH_column, int(14), kw_arglists, lang.NewList(lang.NewVector(sym_chr)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// is-array?
@@ -1304,7 +1304,7 @@ func LoadNS() {
 		aotDirectFn19 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_make_DASH_node = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_make_DASH_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(198), kw_column, int(7), kw_end_DASH_line, int(198), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_chain, sym_ext, sym_cb_DASH_try, sym_cb_DASH_got, sym_cb_DASH_not)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(197), kw_column, int(7), kw_end_DASH_line, int(197), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_chain, sym_ext, sym_cb_DASH_try, sym_cb_DASH_got, sym_cb_DASH_not)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// memo-rule-ids
@@ -1375,7 +1375,7 @@ func LoadNS() {
 		aotDirectFn20 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_name_STAR_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_name_STAR_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(303), kw_column, int(7), kw_end_DASH_line, int(303), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_func, sym_trace)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(302), kw_column, int(7), kw_end_DASH_line, int(302), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym_func, sym_trace)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// reset-call-stats!
@@ -1492,7 +1492,7 @@ func LoadNS() {
 		aotDirectFn22 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_flags = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_flags.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(139), kw_column, int(7), kw_end_DASH_line, int(139), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_trace)), kw_doc, "Bitmask of the classification flags for a rule trace name.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(138), kw_column, int(7), kw_end_DASH_line, int(138), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_trace)), kw_doc, "Bitmask of the classification flags for a rule trace name.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// rule-fn
@@ -1512,7 +1512,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_fn = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_fn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(350), kw_column, int(11), kw_end_DASH_line, int(350), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_r, sym_func)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(349), kw_column, int(11), kw_end_DASH_line, int(349), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_r, sym_func)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// stringify
@@ -1598,7 +1598,7 @@ func LoadNS() {
 		aotDirectFn23 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_stringify = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_stringify.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(381), kw_column, int(7), kw_end_DASH_line, int(381), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(380), kw_column, int(7), kw_end_DASH_line, int(380), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_o)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// timer
@@ -1625,7 +1625,7 @@ func LoadNS() {
 		aotDirectFn24 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_timer = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_timer.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(425), kw_column, int(7), kw_end_DASH_line, int(425), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_start)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(424), kw_column, int(7), kw_end_DASH_line, int(424), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(), lang.NewVector(sym_start)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// typeof*
@@ -1749,7 +1749,7 @@ func LoadNS() {
 		aotDirectFn30 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_warn = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_warn.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(396), kw_column, int(7), kw_end_DASH_line, int(396), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(395), kw_column, int(7), kw_end_DASH_line, int(395), kw_end_DASH_column, int(10), kw_arglists, lang.NewList(lang.NewVector(sym_msg)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// debug-rule
@@ -1792,7 +1792,7 @@ func LoadNS() {
 		aotDirectFn3 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_debug_DASH_rule = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_debug_DASH_rule.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(414), kw_column, int(7), kw_end_DASH_line, int(414), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(413), kw_column, int(7), kw_end_DASH_line, int(413), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_name, sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// ch=
@@ -1820,7 +1820,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_ch_EQ_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_ch_EQ_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(286), kw_column, int(11), kw_end_DASH_line, int(286), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_b)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(285), kw_column, int(11), kw_end_DASH_line, int(285), kw_end_DASH_column, int(13), kw_arglists, lang.NewList(lang.NewVector(sym_a, sym_b)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// count!
@@ -1861,7 +1861,7 @@ func LoadNS() {
 		aotDirectFn9 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_gate_DASH_rule = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_gate_DASH_rule.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(367), kw_column, int(7), kw_end_DASH_line, int(367), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_pred)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(366), kw_column, int(7), kw_end_DASH_line, int(366), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f, sym_pred)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// leaf-rule
@@ -1878,7 +1878,7 @@ func LoadNS() {
 		aotDirectFn18 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_leaf_DASH_rule = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_leaf_DASH_rule.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(360), kw_column, int(7), kw_end_DASH_line, int(360), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMap(kw_file, "yaml_parser/prelude.glj", kw_line, int(359), kw_column, int(7), kw_end_DASH_line, int(359), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// nd-get
@@ -1904,7 +1904,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_nd_DASH_get = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_nd_DASH_get.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(291), kw_column, int(11), kw_end_DASH_line, int(291), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_node, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(290), kw_column, int(11), kw_end_DASH_line, int(290), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_node, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// p-get
@@ -1936,7 +1936,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_p_DASH_get = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_p_DASH_get.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(243), kw_column, int(11), kw_end_DASH_line, int(243), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(242), kw_column, int(11), kw_end_DASH_line, int(242), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// p-set!
@@ -1972,7 +1972,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_p_DASH_set_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_p_DASH_set_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(248), kw_column, int(11), kw_end_DASH_line, int(248), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_field, sym_val)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(247), kw_column, int(11), kw_end_DASH_line, int(247), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_field, sym_val)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// p-swap!
@@ -2018,7 +2018,7 @@ func LoadNS() {
 		)
 		var_yaml_DASH_parser_DOT_prelude_p_DASH_swap_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_p_DASH_swap_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(253), kw_column, int(11), kw_end_DASH_line, int(253), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_field, sym_f, sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(252), kw_column, int(11), kw_end_DASH_line, int(252), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_field, sym_f, sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// r-get
@@ -2050,7 +2050,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_r_DASH_get = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_r_DASH_get.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(258), kw_column, int(11), kw_end_DASH_line, int(258), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(257), kw_column, int(11), kw_end_DASH_line, int(257), kw_end_DASH_column, int(15), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// r-set!
@@ -2086,7 +2086,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_r_DASH_set_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_r_DASH_set_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(263), kw_column, int(11), kw_end_DASH_line, int(263), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, sym_field, sym_val)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(262), kw_column, int(11), kw_end_DASH_line, int(262), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, sym_field, sym_val)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// r-swap!
@@ -2132,7 +2132,7 @@ func LoadNS() {
 		)
 		var_yaml_DASH_parser_DOT_prelude_r_DASH_swap_BANG_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_r_DASH_swap_BANG_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(268), kw_column, int(11), kw_end_DASH_line, int(268), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, sym_field, sym_f, sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(267), kw_column, int(11), kw_end_DASH_line, int(267), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, sym_field, sym_f, sym__AMP_, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-bits
@@ -2156,7 +2156,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_bits = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_bits.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(326), kw_column, int(11), kw_end_DASH_line, int(326), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(325), kw_column, int(11), kw_end_DASH_line, int(325), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-direct?
@@ -2224,7 +2224,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_direct_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_direct_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(341), kw_column, int(11), kw_end_DASH_line, int(341), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(340), kw_column, int(11), kw_end_DASH_line, int(340), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-gate
@@ -2248,7 +2248,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_gate = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_gate.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(335), kw_column, int(11), kw_end_DASH_line, int(335), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(334), kw_column, int(11), kw_end_DASH_line, int(334), kw_end_DASH_column, int(19), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-leaf?
@@ -2272,7 +2272,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_leaf_QMARK_ = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_leaf_QMARK_.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(332), kw_column, int(11), kw_end_DASH_line, int(332), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(331), kw_column, int(11), kw_end_DASH_line, int(331), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-memo-id
@@ -2296,7 +2296,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_memo_DASH_id = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_memo_DASH_id.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(329), kw_column, int(11), kw_end_DASH_line, int(329), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(328), kw_column, int(11), kw_end_DASH_line, int(328), kw_end_DASH_column, int(22), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-ncache
@@ -2336,7 +2336,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_ncache = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_ncache.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(355), kw_column, int(11), kw_end_DASH_line, int(355), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(354), kw_column, int(11), kw_end_DASH_line, int(354), kw_end_DASH_column, int(21), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-of
@@ -2360,7 +2360,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_of = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_of.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(318), kw_column, int(11), kw_end_DASH_line, int(318), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(317), kw_column, int(11), kw_end_DASH_line, int(317), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_f)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// rule-trace
@@ -2384,7 +2384,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_trace = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_rule_DASH_trace.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(323), kw_column, int(11), kw_end_DASH_line, int(323), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(322), kw_column, int(11), kw_end_DASH_line, int(322), kw_end_DASH_column, int(20), kw_arglists, lang.NewList(lang.NewVector(sym_r)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// sf-get
@@ -2410,7 +2410,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_sf_DASH_get = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_sf_DASH_get.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(275), kw_column, int(11), kw_end_DASH_line, int(275), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_frame, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(274), kw_column, int(11), kw_end_DASH_line, int(274), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_frame, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// vcount
@@ -2434,7 +2434,7 @@ func LoadNS() {
 		})
 		var_yaml_DASH_parser_DOT_prelude_vcount = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_vcount.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(298), kw_column, int(11), kw_end_DASH_line, int(298), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(297), kw_column, int(11), kw_end_DASH_line, int(297), kw_end_DASH_column, int(16), kw_arglists, lang.NewList(lang.NewVector(sym_v)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude), kw_macro, true)
 		}, true)
 	}
 	// vol-field
@@ -2462,7 +2462,7 @@ func LoadNS() {
 		aotDirectFn26 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_field = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_field.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(221), kw_column, int(8), kw_end_DASH_line, int(221), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field)), kw_doc, "Form reading the volatile in field of the record holder, typed.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(220), kw_column, int(8), kw_end_DASH_line, int(220), kw_end_DASH_column, int(16), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field)), kw_doc, "Form reading the volatile in field of the record holder, typed.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// vol-get-form
@@ -2512,7 +2512,7 @@ func LoadNS() {
 		aotDirectFn27 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_get_DASH_form = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_get_DASH_form.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(228), kw_column, int(8), kw_end_DASH_line, int(228), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(227), kw_column, int(8), kw_end_DASH_line, int(227), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// vol-set-form
@@ -2566,7 +2566,7 @@ func LoadNS() {
 		aotDirectFn28 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_set_DASH_form = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_set_DASH_form.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(232), kw_column, int(8), kw_end_DASH_line, int(232), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field, sym_val)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(231), kw_column, int(8), kw_end_DASH_line, int(231), kw_end_DASH_column, int(19), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field, sym_val)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 	// vol-swap-form
@@ -2644,7 +2644,7 @@ func LoadNS() {
 		aotDirectFn29 = tmp1
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_swap_DASH_form = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_prelude_vol_DASH_swap_DASH_form.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(236), kw_column, int(8), kw_end_DASH_line, int(236), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field, sym_f, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/prelude.glj", kw_line, int(235), kw_column, int(8), kw_end_DASH_line, int(235), kw_end_DASH_column, int(20), kw_private, true, kw_arglists, lang.NewList(lang.NewVector(sym_cls, sym_holder, sym_field, sym_f, sym_args)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_prelude))
 		}, false)
 	}
 }

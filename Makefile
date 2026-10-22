@@ -14,9 +14,10 @@ include $M/clean.mk
 include $M/shellcheck.mk
 include $M/shell.mk
 
-VERSION := 0.2.5
+VERSION := 0.2.6
 MODULE := github.com/yamlstar/yamlstar-plugin-parser-reference
-YAML-PARSER-VERSION := 0.2.5
+YAML-PARSER-VERSION := 0.2.6
+YAML_PARSER_DIR ?= $(if $(wildcard ../yaml-reference-parser-clj/src),../yaml-reference-parser-clj)
 YAML-PARSER-FILE := yaml-parser-$(YAML-PARSER-VERSION).jar
 YAML-PARSER-JAR := .cache/$(YAML-PARSER-FILE)
 YAML-PARSER-BASE-URL := https://repo.clojars.org/org/yamlstar/yaml-parser
@@ -33,6 +34,7 @@ PARSER_SOURCES := \
   $(SOURCE_CACHE)/yaml_parser/parser.clj \
   $(SOURCE_CACHE)/yaml_parser/receiver.clj \
   $(SOURCE_CACHE)/yaml_parser/grammar.clj \
+  $(SOURCE_CACHE)/yaml_parser/canonical.clj \
   $(SOURCE_CACHE)/yaml_parser/core.clj
 
 MAKES-CLEAN := \
@@ -85,7 +87,7 @@ $(YAML-PARSER-JAR):
 	mv '$@.tmp' '$@'
 
 ifdef YAML_PARSER_DIR
-$(YAML-PARSER-SRC-STAMP):
+$(YAML-PARSER-SRC-STAMP): $(wildcard $(YAML_PARSER_DIR)/src/yaml_parser/*.clj*)
 	rm -rf $(YAML-PARSER-SRC-DIR)
 	mkdir -p $(YAML-PARSER-SRC-DIR)/yaml_parser
 	cp $(YAML_PARSER_DIR)/src/yaml_parser/*.clj* \

@@ -9,6 +9,7 @@ import (
 	"github.com/glojurelang/glojure/pkg/glj"
 	"github.com/glojurelang/glojure/pkg/lang"
 
+	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/canonical"
 	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/core"
 	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/grammar"
 	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/parser"
@@ -17,7 +18,7 @@ import (
 )
 
 // Version is the reference parser release version.
-const Version = "0.2.5"
+const Version = "0.2.6"
 
 var (
 	parseMu        sync.Mutex
@@ -45,6 +46,7 @@ func Initialize() error {
 		for _, namespace := range []string{
 			"yaml-parser.prelude",
 			"yaml-parser.grammar",
+			"yaml-parser.canonical",
 			"yaml-parser.parser",
 			"yaml-parser.receiver",
 			"yaml-parser.core",
@@ -58,7 +60,14 @@ func Initialize() error {
 // Parse returns reference-parser events without a serialization round trip.
 // Concurrent calls are supported, but parsing is serialized because the
 // generated parser contains mutable namespace state.
-func Parse(input []byte) (events []Event, err error) {
+func Parse(input []byte) ([]Event, error) {
+	return ParseWith(input, "yaml-parser.core")
+}
+
+// ParseWith invokes a generated parser namespace under the shared runtime lock.
+// The namespace must expose parse and return the standard YAML event maps.
+// Extensions import their generated namespace before calling this function.
+func ParseWith(input []byte, namespace string) (events []Event, err error) {
 	parseMu.Lock()
 	defer parseMu.Unlock()
 	if !utf8.Valid(input) {
@@ -77,7 +86,8 @@ func Parse(input []byte) (events []Event, err error) {
 			}
 		}
 	}()
-	result := glj.Var("yaml-parser.core", "parse").Invoke(string(input))
+	glj.Var("clojure.core", "require").Invoke(lang.NewSymbol(namespace))
+	result := glj.Var(namespace, "parse").Invoke(string(input))
 	for seq := lang.Seq(result); seq != nil; seq = seq.Next() {
 		item := seq.First()
 		field := func(key string) string {

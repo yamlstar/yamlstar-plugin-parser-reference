@@ -822,10 +822,10 @@ func LoadNS() {
 				// let binding "event"
 				var tmp15 any
 				{ // let
-					// let binding "G__31"
+					// let binding "G__33"
 					var v16 any = v3
 					_ = v16
-					// let binding "G__31"
+					// let binding "G__33"
 					var tmp17 any
 					if lang.IsTruthy(v10) {
 						var tmp18 any = v16
@@ -917,17 +917,17 @@ func LoadNS() {
 				_ = tmp7
 				var tmp9 any
 				{ // let
-					// let binding "seq_33"
+					// let binding "seq_35"
 					tmp10 := lang.Seq(v6)
 					var v11 any = tmp10
 					_ = v11
-					// let binding "chunk_34"
+					// let binding "chunk_36"
 					var v12 any = nil
 					_ = v12
-					// let binding "count_35"
+					// let binding "count_37"
 					var v13 any = int64(0)
 					_ = v13
-					// let binding "i_36"
+					// let binding "i_38"
 					var v14 any = int64(0)
 					_ = v14
 					for {
@@ -965,7 +965,7 @@ func LoadNS() {
 								if lang.IsTruthy(v20) {
 									var tmp22 any
 									{ // let
-										// let binding "seq_33"
+										// let binding "seq_35"
 										var v23 any = v20
 										_ = v23
 										var tmp24 any
@@ -1391,7 +1391,7 @@ func LoadNS() {
 			_ = v2
 			var tmp3 any
 			{ // let
-				// let binding "G__29"
+				// let binding "G__31"
 				tmp4 := aotKeywordMapNew2("document_end")
 				var v5 any = tmp4
 				_ = v5
@@ -1443,11 +1443,11 @@ func LoadNS() {
 			_ = v3
 			var tmp4 any
 			{ // let
-				// let binding "G__28"
+				// let binding "G__30"
 				tmp5 := aotKeywordMapNew2("document_start")
 				var v6 any = tmp5
 				_ = v6
-				// let binding "G__28"
+				// let binding "G__30"
 				var tmp7 any
 				if lang.IsTruthy(v2) {
 					var tmp8 any = v6
@@ -1534,7 +1534,7 @@ func LoadNS() {
 			_ = v2
 			var tmp3 any
 			{ // let
-				// let binding "vec__25"
+				// let binding "vec__27"
 				tmp4 := lang.Apply3(strconv5.ParseInt, v2, int64(16), int64(32))
 				var v5 any = tmp4
 				_ = v5
@@ -1647,7 +1647,7 @@ func LoadNS() {
 							if lang.IsTruthy(v15) {
 								var tmp17 any
 								{ // let
-									// let binding "G__32"
+									// let binding "G__34"
 									var v18 any = v12
 									_ = v18
 									// case
@@ -1718,7 +1718,7 @@ func LoadNS() {
 			_ = v3
 			var tmp4 any
 			{ // let
-				// let binding "G__30"
+				// let binding "G__32"
 				tmp5 := aotKeywordMapNew5("scalar", v3)
 				var v6 any = tmp5
 				_ = v6
@@ -2001,7 +2001,7 @@ func LoadNS() {
 					if lang.IsTruthy(tmp13) {
 						var tmp14 any
 						{ // let
-							// let binding "vec__37"
+							// let binding "vec__39"
 							tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_receiver_hex2_DASH_pattern)
 							tmp16 := aotExternalFn27(tmp15, v10)
 							var v17 any = tmp16
@@ -2025,7 +2025,7 @@ func LoadNS() {
 						if lang.IsTruthy(tmp17) {
 							var tmp18 any
 							{ // let
-								// let binding "vec__40"
+								// let binding "vec__42"
 								tmp19 := checkDerefVar(var_yaml_DASH_parser_DOT_receiver_hex4_DASH_pattern)
 								tmp20 := aotExternalFn27(tmp19, v10)
 								var v21 any = tmp20
@@ -2049,7 +2049,7 @@ func LoadNS() {
 							if lang.IsTruthy(tmp21) {
 								var tmp22 any
 								{ // let
-									// let binding "vec__43"
+									// let binding "vec__45"
 									tmp23 := checkDerefVar(var_yaml_DASH_parser_DOT_receiver_hex8_DASH_pattern)
 									tmp24 := aotExternalFn27(tmp23, v10)
 									var v25 any = tmp24
@@ -2475,7 +2475,7 @@ func LoadNS() {
 					if lang.IsTruthy(tmp33) {
 						var tmp34 any
 						{ // let
-							// let binding "vec__46"
+							// let binding "vec__48"
 							tmp35 := aotExternalFn27(closed7, v24)
 							var v36 any = tmp35
 							_ = v36
@@ -2509,7 +2509,7 @@ func LoadNS() {
 						if lang.IsTruthy(tmp36) {
 							var tmp37 any
 							{ // let
-								// let binding "vec__49"
+								// let binding "vec__51"
 								tmp38 := aotExternalFn26(closed9, v24)
 								var v39 any = tmp38
 								_ = v39
@@ -2565,7 +2565,7 @@ func LoadNS() {
 					_ = v45
 					var tmp46 any
 					{ // let
-						// let binding "vec__53"
+						// let binding "vec__55"
 						var v47 any = v45
 						_ = v47
 						// let binding "_"
@@ -2746,7 +2746,7 @@ func LoadNS() {
 						_ = v39
 						var tmp40 any
 						{ // let
-							// let binding "vec__57"
+							// let binding "vec__59"
 							var v41 any = v39
 							_ = v41
 							// let binding "_"
@@ -2967,7 +2967,7 @@ func LoadNS() {
 					_ = v49
 					var tmp50 any
 					{ // let
-						// let binding "vec__61"
+						// let binding "vec__63"
 						var v51 any = v49
 						_ = v51
 						// let binding "_"
