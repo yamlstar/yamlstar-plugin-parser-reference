@@ -25,7 +25,7 @@ type aotKeywordMapStorage0 struct {
 	values [1]any
 }
 
-func aotKeywordMapNew0(v0 any) *lang.Map {
+func aotKeywordMapNew0(v0 any) lang.IPersistentMap {
 	storage := &aotKeywordMapStorage0{}
 	storage.values = [1]any{v0}
 	return lang.InitStaticKeywordMap(
@@ -42,7 +42,7 @@ type aotKeywordMapStorage1 struct {
 	values [2]any
 }
 
-func aotKeywordMapNew1(v0 any, v1 any) *lang.Map {
+func aotKeywordMapNew1(v0 any, v1 any) lang.IPersistentMap {
 	storage := &aotKeywordMapStorage1{}
 	storage.values = [2]any{v0, v1}
 	return lang.InitStaticKeywordMap(
@@ -233,6 +233,7 @@ func LoadNS() {
 	kw_file := lang.NewKeyword("file")
 	kw_keys := lang.NewKeyword("keys")
 	kw_line := lang.NewKeyword("line")
+	kw_name := lang.NewKeyword("name")
 	kw_ns := lang.NewKeyword("ns")
 	kw_productions := lang.NewKeyword("productions")
 	// var clojure.core/contains?
@@ -370,6 +371,10 @@ func LoadNS() {
 	ns.AddAlias(sym_canonical, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_canonical))
 	ns.AddAlias(sym_parser, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_parser))
 	ns.AddAlias(sym_receiver, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_receiver))
+	var closed0 any
+	{
+		closed0 = lang.NewMap()
+	}
 	// parse
 	{
 		tmp0 := sym_parse
@@ -377,9 +382,8 @@ func LoadNS() {
 		aotDirectFn1Arity1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3 := lang.NewMap()
-			tmp4 := aotDirectFn1Arity2(v2, tmp3)
-			return tmp4
+			tmp3 := aotDirectFn1Arity2(v2, closed0)
+			return tmp3
 		})
 		aotDirectFn1Arity2 = lang.FnFunc2(func(p0, p1 any) any {
 			v2 := p0
@@ -429,7 +433,7 @@ func LoadNS() {
 		aotDirectFn1 = tmp1
 		var_yaml_DASH_parser_DOT_core_parse = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_core_parse.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/core.glj", kw_line, int(31), kw_column, int(7), kw_end_DASH_line, int(31), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_yaml), lang.NewVector(sym_yaml, sym_options)), kw_doc, "Parse a YAML string and return a vector of YAML event maps.\n  Optional :productions replaces specification rules for this parse only.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/core.clj", kw_line, int(31), kw_column, int(7), kw_end_DASH_line, int(31), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_yaml), lang.NewVector(sym_yaml, sym_options)), kw_doc, "Parse a YAML string and return a vector of YAML event maps.\n  Optional :productions replaces specification rules for this parse only.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_core), kw_name, sym_parse)
 		}, false)
 	}
 	// parse-yaml
@@ -439,9 +443,8 @@ func LoadNS() {
 		aotDirectFn2Arity1 = lang.FnFunc1(func(p0 any) any {
 			v2 := p0
 			_ = v2
-			tmp3 := lang.NewMap()
-			tmp4 := aotDirectFn1Arity2(v2, tmp3)
-			return tmp4
+			tmp3 := aotDirectFn1Arity2(v2, closed0)
+			return tmp3
 		})
 		aotDirectFn2Arity2 = lang.FnFunc2(func(p0, p1 any) any {
 			v2 := p0
@@ -491,7 +494,7 @@ func LoadNS() {
 		aotDirectFn2 = tmp1
 		var_yaml_DASH_parser_DOT_core_parse_DASH_yaml = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_core_parse_DASH_yaml.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/core.glj", kw_line, int(41), kw_column, int(6), kw_end_DASH_line, int(41), kw_end_DASH_column, int(15), kw_doc, "Alias for parse, kept for compatibility with the original Clojure port.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/core.clj", kw_line, int(41), kw_column, int(6), kw_end_DASH_line, int(41), kw_end_DASH_column, int(15), kw_doc, "Alias for parse, kept for compatibility with the original Clojure port.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_core), kw_name, sym_parse_DASH_yaml)
 		}, false)
 	}
 	// make-parser
@@ -505,10 +508,10 @@ func LoadNS() {
 			_ = v3
 			var tmp4 any
 			{ // let
-				// let binding "map__69"
+				// let binding "map__71"
 				var v5 any = v3
 				_ = v5
-				// let binding "map__69"
+				// let binding "map__71"
 				var tmp6 any
 				tmp7 := aotExternalFn0(v5)
 				if lang.IsTruthy(tmp7) {
@@ -558,105 +561,102 @@ func LoadNS() {
 				} // end let
 				if lang.IsTruthy(tmp20) {
 				} else {
-					tmp21 := lang.NewMap()
-					tmp22 := aotExternalFn6(":productions must be a map", tmp21)
-					panic(tmp22)
+					tmp21 := aotExternalFn6(":productions must be a map", closed0)
+					panic(tmp21)
 				}
 				_ = tmp19
-				var tmp23 any
+				var tmp22 any
 				{ // let
 					// let binding "overrides"
-					var tmp24 lang.FnFunc2
-					tmp24 = lang.FnFunc2(func(p0, p1 any) any {
-						v25 := p0
+					var tmp23 lang.FnFunc2
+					tmp23 = lang.FnFunc2(func(p0, p1 any) any {
+						v24 := p0
+						_ = v24
+						v25 := p1
 						_ = v25
-						v26 := p1
-						_ = v26
-						var tmp27 any
+						var tmp26 any
 						{ // let
-							// let binding "vec__71"
-							var v28 any = v26
-							_ = v28
+							// let binding "vec__73"
+							var v27 any = v25
+							_ = v27
 							// let binding "key"
-							tmp29 := runtime.RT.NthDefault(v28, lang.IntCast(int64(0)), nil)
-							var v30 any = tmp29
-							_ = v30
+							tmp28 := runtime.RT.NthDefault(v27, lang.IntCast(int64(0)), nil)
+							var v29 any = tmp28
+							_ = v29
 							// let binding "replacement"
-							tmp31 := runtime.RT.NthDefault(v28, lang.IntCast(int64(1)), nil)
-							var v32 any = tmp31
-							_ = v32
-							var tmp33 any
-							tmp34 := checkDerefVar(var_yaml_DASH_parser_DOT_canonical_PRODUCTIONS)
-							tmp35 := aotExternalFn9(tmp34, v30)
-							if lang.IsTruthy(tmp35) {
+							tmp30 := runtime.RT.NthDefault(v27, lang.IntCast(int64(1)), nil)
+							var v31 any = tmp30
+							_ = v31
+							var tmp32 any
+							tmp33 := checkDerefVar(var_yaml_DASH_parser_DOT_canonical_PRODUCTIONS)
+							tmp34 := aotExternalFn9(tmp33, v29)
+							if lang.IsTruthy(tmp34) {
 							} else {
-								tmp36 := aotKeywordMapNew0(v30)
-								tmp37 := aotExternalFn6("Unknown YAML production", tmp36)
-								panic(tmp37)
+								tmp35 := aotKeywordMapNew0(v29)
+								tmp36 := aotExternalFn6("Unknown YAML production", tmp35)
+								panic(tmp36)
 							}
-							_ = tmp33
-							var tmp38 any
-							tmp39 := lang.IsFn(v32)
-							if tmp39 {
+							_ = tmp32
+							var tmp37 any
+							tmp38 := lang.IsFn(v31)
+							if tmp38 {
 							} else {
-								tmp40 := aotKeywordMapNew0(v30)
-								tmp41 := aotExternalFn6("Production replacement must be a function", tmp40)
-								panic(tmp41)
+								tmp39 := aotKeywordMapNew0(v29)
+								tmp40 := aotExternalFn6("Production replacement must be a function", tmp39)
+								panic(tmp40)
 							}
-							_ = tmp38
-							var tmp42 any
+							_ = tmp37
+							var tmp41 any
 							{ // let
 								// let binding "trace"
-								tmp43 := aotExternalFn12(v30)
-								tmp44 := aotExternalFn11(tmp43, "-", "_")
-								var v45 any = tmp44
-								_ = v45
-								tmp46 := aotExternalFn13(v45, v32, nil)
-								var tmp47 any = v25
-								tmp47 = lang.Assoc(tmp47, v45, tmp46)
-								tmp42 = tmp47
+								tmp42 := aotExternalFn12(v29)
+								tmp43 := aotExternalFn11(tmp42, "-", "_")
+								var v44 any = tmp43
+								_ = v44
+								tmp45 := aotExternalFn13(v44, v31, nil)
+								var tmp46 any = v24
+								tmp46 = lang.Assoc(tmp46, v44, tmp45)
+								tmp41 = tmp46
 							} // end let
-							tmp27 = tmp42
+							tmp26 = tmp41
 						} // end let
-						return tmp27
+						return tmp26
 					})
-					tmp25 := lang.NewMap()
-					var tmp26 any
+					var tmp24 any
 					{ // let
 						// let binding "or__0__auto__"
-						var v27 any = v18
-						_ = v27
-						var tmp28 any
-						if lang.IsTruthy(v27) {
-							tmp28 = v27
+						var v25 any = v18
+						_ = v25
+						var tmp26 any
+						if lang.IsTruthy(v25) {
+							tmp26 = v25
 						} else {
-							tmp29 := lang.NewMap()
-							tmp28 = tmp29
+							tmp26 = closed0
 						}
-						tmp26 = tmp28
+						tmp24 = tmp26
 					} // end let
-					tmp27 := aotExternalFn7(tmp24, tmp25, tmp26)
-					var v28 any = tmp27
-					_ = v28
-					var tmp29 any
-					tmp30 := lang.IsSeqTruthy(v28)
-					if tmp30 {
-						tmp31 := checkDerefVar(var_yaml_DASH_parser_DOT_canonical_TOP)
-						tmp32 := aotKeywordMapNew1(v28, tmp31)
-						tmp29 = tmp32
+					tmp25 := aotExternalFn7(tmp23, closed0, tmp24)
+					var v26 any = tmp25
+					_ = v26
+					var tmp27 any
+					tmp28 := lang.IsSeqTruthy(v26)
+					if tmp28 {
+						tmp29 := checkDerefVar(var_yaml_DASH_parser_DOT_canonical_TOP)
+						tmp30 := aotKeywordMapNew1(v26, tmp29)
+						tmp27 = tmp30
 					} else {
 					}
-					tmp33 := aotExternalFn14(v2, tmp29)
-					tmp23 = tmp33
+					tmp31 := aotExternalFn14(v2, tmp27)
+					tmp22 = tmp31
 				} // end let
-				tmp4 = tmp23
+				tmp4 = tmp22
 			} // end let
 			return tmp4
 		})
 		aotDirectFn0 = tmp1
 		var_yaml_DASH_parser_DOT_core_make_DASH_parser = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_core_make_DASH_parser.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/core.glj", kw_line, int(10), kw_column, int(7), kw_end_DASH_line, int(10), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, lang.NewMap(kw_keys, lang.NewVector(sym_productions)))), kw_doc, "Create a parser with a receiver and per-parse production replacements.\n  Production keys use the hyphenated names from the YAML specification.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_core))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/core.clj", kw_line, int(10), kw_column, int(7), kw_end_DASH_line, int(10), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_receiver, lang.NewMap(kw_keys, lang.NewVector(sym_productions)))), kw_doc, "Create a parser with a receiver and per-parse production replacements.\n  Production keys use the hyphenated names from the YAML specification.", kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_core), kw_name, sym_make_DASH_parser)
 		}, false)
 	}
 }

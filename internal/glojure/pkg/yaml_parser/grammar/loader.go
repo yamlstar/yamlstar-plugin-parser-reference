@@ -233,7 +233,7 @@ type aotKeywordMapStorage0 struct {
 	values [4]any
 }
 
-func aotKeywordMapNew0(v0 any, v1 any, v2 any, v3 any) *lang.Map {
+func aotKeywordMapNew0(v0 any, v1 any, v2 any, v3 any) lang.IPersistentMap {
 	storage := &aotKeywordMapStorage0{}
 	storage.values = [4]any{v0, v1, v2, v3}
 	return lang.InitStaticKeywordMap(
@@ -250,7 +250,7 @@ type aotKeywordMapStorage1 struct {
 	values [5]any
 }
 
-func aotKeywordMapNew1(v0 any, v1 any, v2 any, v3 any, v4 any) *lang.Map {
+func aotKeywordMapNew1(v0 any, v1 any, v2 any, v3 any, v4 any) lang.IPersistentMap {
 	storage := &aotKeywordMapStorage1{}
 	storage.values = [5]any{v0, v1, v2, v3, v4}
 	return lang.InitStaticKeywordMap(
@@ -267,7 +267,7 @@ type aotKeywordMapStorage2 struct {
 	values [5]any
 }
 
-func aotKeywordMapNew2(v0 any, v1 any, v2 any, v3 any, v4 any) *lang.Map {
+func aotKeywordMapNew2(v0 any, v1 any, v2 any, v3 any, v4 any) lang.IPersistentMap {
 	storage := &aotKeywordMapStorage2{}
 	storage.values = [5]any{v0, v1, v2, v3, v4}
 	return lang.InitStaticKeywordMap(
@@ -988,6 +988,7 @@ func LoadNS() {
 	kw_l_DASH_trail_DASH_comments := lang.NewKeyword("l-trail-comments")
 	kw_l_DASH_yaml_DASH_stream := lang.NewKeyword("l-yaml-stream")
 	kw_line := lang.NewKeyword("line")
+	kw_name := lang.NewKeyword("name")
 	kw_nb_DASH_char := lang.NewKeyword("nb-char")
 	kw_nb_DASH_double_DASH_char := lang.NewKeyword("nb-double-char")
 	kw_nb_DASH_double_DASH_multi_DASH_line := lang.NewKeyword("nb-double-multi-line")
@@ -1987,9 +1988,31 @@ func LoadNS() {
 	var closed293 any
 	var closed294 any
 	var closed295 any
+	var closed296 any
+	var closed297 any
+	var closed298 any
+	var closed299 any
 	var closed3 any
 	var closed30 any
+	var closed300 any
+	var closed301 any
+	var closed302 any
+	var closed303 any
+	var closed304 any
+	var closed305 any
+	var closed306 any
+	var closed307 any
+	var closed308 any
+	var closed309 any
 	var closed31 any
+	var closed310 any
+	var closed311 any
+	var closed312 any
+	var closed313 any
+	var closed314 any
+	var closed315 any
+	var closed316 any
+	var closed317 any
 	var closed32 any
 	var closed33 any
 	var closed34 any
@@ -2071,16 +2094,25 @@ func LoadNS() {
 		closed10 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed100 = lang.NewVector(int64(42), int64(42))
+		closed100 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed104 = lang.NewVolatile(lang.NewMap())
+		closed101 = lang.NewVector(int64(42), int64(42))
 	}
 	{
-		closed106 = lang.NewVolatile(lang.NewMap())
+		closed105 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed107 = lang.NewVolatile(lang.NewMap())
+		closed106 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+	}
+	{
+		closed108 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed109 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed11 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -2097,41 +2129,19 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed109 = lang.NewDelay(tmp0)
-	}
-	{
-		closed11 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed110 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed111 = lang.NewVector(int64(33), int64(33), int64(38), int64(38), int64(62), int64(62), int64(124), int64(124))
+		closed111 = lang.NewDelay(tmp0)
 	}
 	{
 		closed112 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed115 = lang.NewVolatile(lang.NewMap())
+		closed113 = lang.NewVector(int64(33), int64(33), int64(38), int64(38), int64(62), int64(62), int64(124), int64(124))
 	}
 	{
-		var tmp0 lang.FnFunc0
-		tmp0 = lang.FnFunc0(func() any {
-			var tmp1 any
-			{ // let
-				// let binding "parser"
-				var v2 any = nil
-				_ = v2
-				tmp3 := aotExternalFn21(v2, "!")
-				tmp4 := lang.NewVector(int64(45), int64(45), int64(48), int64(57), int64(65), int64(90), int64(97), int64(122))
-				tmp5 := aotExternalFn32(v2, int64(1), nil, tmp4)
-				tmp6 := aotExternalFn21(v2, "!")
-				tmp7 := aotExternalFn7(v2, tmp3, tmp5, tmp6)
-				tmp1 = tmp7
-			} // end let
-			return tmp1
-		})
-		closed116 = lang.NewDelay(tmp0)
+		closed114 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed117 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -2149,19 +2159,13 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed117 = lang.NewDelay(tmp0)
-	}
-	{
-		closed118 = lang.NewVolatile(lang.NewMap())
+		closed119 = lang.NewDelay(tmp0)
 	}
 	{
 		closed12 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed120 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed121 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed122 = lang.NewVolatile(lang.NewMap())
@@ -2176,79 +2180,49 @@ func LoadNS() {
 		closed125 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed127 = lang.NewVolatile(lang.NewMap())
+		closed126 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed128 = lang.NewVolatile(lang.NewMap())
+		closed127 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed129 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		var tmp0 lang.FnFunc0
-		tmp0 = lang.FnFunc0(func() any {
-			var tmp1 any
-			{ // let
-				// let binding "parser"
-				var v2 any = nil
-				_ = v2
-				tmp3 := aotExternalFn21(v2, "#")
-				tmp4 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-				tmp5 := aotExternalFn32(v2, int64(0), nil, tmp4)
-				tmp6 := aotExternalFn9(v2, tmp3, tmp5)
-				tmp1 = tmp6
-			} // end let
-			return tmp1
-		})
-		closed131 = lang.NewDelay(tmp0)
+		closed130 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed132 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed133 = lang.NewVolatile(lang.NewMap())
+		closed131 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed134 = lang.NewVolatile(lang.NewMap())
 	}
 	{
+		closed135 = lang.NewVolatile(lang.NewMap())
+	}
+	{
 		closed136 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed140 = lang.NewVolatile(lang.NewMap())
+		closed138 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed141 = lang.NewVolatile(lang.NewMap())
+		closed142 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed144 = lang.NewVolatile(lang.NewMap())
+		closed143 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed146 = lang.NewVolatile(lang.NewMap())
+		closed144 = lang.NewVector(int64(32), int64(32))
 	}
 	{
-		var tmp0 lang.FnFunc0
-		tmp0 = lang.FnFunc0(func() any {
-			var tmp1 any
-			{ // let
-				// let binding "parser"
-				var v2 any = nil
-				_ = v2
-				tmp3 := aotExternalFn21(v2, "u")
-				tmp4 := lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
-				tmp5 := aotExternalFn32(v2, int64(4), int64(4), tmp4)
-				tmp6 := aotExternalFn9(v2, tmp3, tmp5)
-				tmp1 = tmp6
-			} // end let
-			return tmp1
-		})
-		closed147 = lang.NewDelay(tmp0)
+		closed147 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed152 = lang.NewVolatile(lang.NewMap())
+		closed149 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed154 = lang.NewVolatile(lang.NewMap())
+		closed150 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
 		closed156 = lang.NewVolatile(lang.NewMap())
@@ -2257,40 +2231,43 @@ func LoadNS() {
 		closed158 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed159 = lang.NewVolatile(lang.NewMap())
+		closed159 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
 		closed161 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed162 = lang.NewVolatile(lang.NewMap())
+		closed163 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed163 = lang.NewVolatile(lang.NewMap())
+		closed164 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed166 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed169 = lang.NewVolatile(lang.NewMap())
+		closed167 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed173 = lang.NewVolatile(lang.NewMap())
+		closed168 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed175 = lang.NewVolatile(lang.NewMap())
+		closed171 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed174 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed178 = lang.NewVolatile(lang.NewMap())
 	}
 	{
+		closed180 = lang.NewMap("block-key", "flow-key", "flow-in", "flow-in", "flow-key", "flow-key", "flow-out", "flow-in")
+	}
+	{
+		closed181 = lang.NewVolatile(lang.NewMap())
+	}
+	{
 		closed184 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed187 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed188 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed19 = lang.NewVolatile(lang.NewMap())
@@ -2300,6 +2277,21 @@ func LoadNS() {
 	}
 	{
 		closed193 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed194 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed196 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed199 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed2 = lang.NewVector(int64(10), int64(10), int64(13), int64(13), int64(33), int64(33), int64(35), int64(35), int64(38), int64(38))
+	}
+	{
+		closed20 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -2316,220 +2308,181 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed197 = lang.NewDelay(tmp0)
+		closed203 = lang.NewDelay(tmp0)
 	}
 	{
-		closed198 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed2 = lang.NewVector(int64(10), int64(10), int64(13), int64(13), int64(33), int64(33), int64(35), int64(35), int64(38), int64(38))
-	}
-	{
-		closed200 = lang.NewVolatile(lang.NewMap())
-	}
-	{
-		closed202 = lang.NewVector(int64(33), int64(33), int64(34), int64(34), int64(38), int64(38), int64(39), int64(39), int64(91), int64(91), int64(123), int64(123))
-	}
-	{
-		closed203 = lang.NewVolatile(lang.NewMap())
+		closed204 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed206 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed207 = lang.NewVector(int64(38), int64(38))
+		closed208 = lang.NewVector(int64(33), int64(33), int64(34), int64(34), int64(38), int64(38), int64(39), int64(39), int64(91), int64(91), int64(123), int64(123))
 	}
 	{
-		closed21 = lang.NewVolatile(lang.NewMap())
+		closed209 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed212 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed213 = lang.NewVolatile(lang.NewMap())
+		closed213 = lang.NewVector(int64(38), int64(38))
 	}
 	{
-		closed214 = lang.NewVolatile(lang.NewMap())
+		closed218 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed217 = lang.NewChar(63)
+		closed219 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed218 = lang.NewChar(39)
+		closed22 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed219 = int(8)
+		closed220 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		var tmp0 lang.FnFunc0
-		tmp0 = lang.FnFunc0(func() any {
-			var tmp1 any
-			{ // let
-				// let binding "parser"
-				var v2 any = nil
-				_ = v2
-				tmp3 := aotExternalFn21(v2, "U")
-				tmp4 := lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
-				tmp5 := aotExternalFn32(v2, int64(8), int64(8), tmp4)
-				tmp6 := aotExternalFn9(v2, tmp3, tmp5)
-				tmp1 = tmp6
-			} // end let
-			return tmp1
-		})
-		closed22 = lang.NewDelay(tmp0)
+		closed223 = lang.NewMap("block-key", "flow-key", "flow-in", "flow-in", "flow-key", "flow-key", "flow-out", "flow-in")
 	}
 	{
-		closed220 = lang.NewVector(int64(45), int64(45), int64(48), int64(57), int64(65), int64(90), int64(97), int64(122))
+		closed224 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed221 = lang.NewChar(118)
+		closed225 = lang.NewVector(int64(32), int64(32))
 	}
 	{
-		closed222 = lang.NewChar(80)
+		closed226 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed223 = lang.NewChar(62)
+		closed227 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed224 = int(10)
+		closed228 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed225 = lang.NewVector(int64(44), int64(44), int64(91), int64(91), int64(93), int64(93), int64(123), int64(123), int64(125), int64(125))
+		closed229 = lang.NewVector(int64(9), int64(9), int64(32), int64(33), int64(35), int64(91), int64(93), int64(1114111))
 	}
 	{
-		closed226 = lang.NewChar(93)
+		closed230 = lang.NewChar(63)
 	}
 	{
-		closed227 = int(4)
+		closed231 = lang.NewChar(39)
 	}
 	{
-		closed228 = lang.NewVector(int64(10), int64(10), int64(13), int64(13))
+		closed232 = int(8)
 	}
 	{
-		closed229 = lang.NewChar(65279)
+		closed233 = lang.NewVector(int64(45), int64(45), int64(48), int64(57), int64(65), int64(90), int64(97), int64(122))
 	}
 	{
-		closed230 = lang.NewVector(int64(64), int64(64), int64(96), int64(96))
+		closed234 = lang.NewVector(int64(45), int64(45), int64(48), int64(57), int64(65), int64(90), int64(97), int64(122))
 	}
 	{
-		closed231 = lang.NewChar(125)
+		closed235 = lang.NewChar(118)
 	}
 	{
-		closed232 = lang.NewChar(58)
+		closed236 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed233 = lang.NewChar(95)
+		closed237 = int(10)
 	}
 	{
-		closed234 = lang.NewChar(110)
+		closed238 = lang.NewVector(int64(44), int64(44), int64(91), int64(91), int64(93), int64(93), int64(123), int64(123), int64(125), int64(125))
 	}
 	{
-		closed235 = lang.NewChar(102)
+		closed239 = lang.NewChar(80)
 	}
 	{
-		closed236 = lang.NewChar(76)
+		closed240 = lang.NewChar(62)
 	}
 	{
-		closed237 = lang.NewChar(92)
+		closed241 = lang.NewChar(93)
 	}
 	{
-		closed238 = lang.NewChar(97)
+		closed242 = int(4)
 	}
 	{
-		closed239 = int(14)
+		closed243 = lang.NewVector(int64(10), int64(10), int64(13), int64(13))
 	}
 	{
-		closed24 = lang.NewVolatile(lang.NewMap())
+		closed244 = lang.NewChar(65279)
 	}
 	{
-		closed240 = lang.NewVector(int64(9), int64(10), int64(13), int64(13), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65533), int64(65536), int64(1114111))
+		closed245 = lang.NewChar(58)
 	}
 	{
-		closed241 = lang.NewChar(45)
+		closed246 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
 	}
 	{
-		closed242 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed247 = lang.NewVector(int64(64), int64(64), int64(96), int64(96))
 	}
 	{
-		closed243 = lang.NewVector(int64(36), int64(36), int64(40), int64(41), int64(43), int64(43), int64(46), int64(57), int64(59), int64(61), int64(65), int64(90), int64(92), int64(92), int64(94), int64(95), int64(97), int64(122), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed248 = lang.NewChar(125)
 	}
 	{
-		closed244 = int(30)
-	}
-	{
-		closed245 = lang.NewVector(int64(33), int64(43), int64(45), int64(90), int64(92), int64(92), int64(94), int64(122), int64(124), int64(124), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-	}
-	{
-		closed246 = int(22)
-	}
-	{
-		closed247 = lang.NewVector(int64(36), int64(36), int64(40), int64(41), int64(43), int64(43), int64(46), int64(57), int64(59), int64(61), int64(65), int64(90), int64(92), int64(92), int64(94), int64(95), int64(97), int64(122), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-	}
-	{
-		closed248 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-	}
-	{
-		closed249 = int(12)
+		closed249 = lang.NewChar(95)
 	}
 	{
 		closed25 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed250 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed250 = lang.NewChar(76)
 	}
 	{
-		closed251 = false
+		closed251 = lang.NewChar(110)
 	}
 	{
-		closed252 = lang.NewVector(int64(9), int64(9), int64(32), int64(32), int64(34), int64(34), int64(47), int64(48), int64(76), int64(76), int64(78), int64(78), int64(80), int64(80), int64(92), int64(92), int64(95), int64(95), int64(97), int64(98), int64(101), int64(102), int64(110), int64(110), int64(114), int64(114), int64(116), int64(116), int64(118), int64(118))
+		closed252 = lang.NewChar(102)
 	}
 	{
-		closed253 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
+		closed253 = lang.NewChar(92)
 	}
 	{
-		closed254 = int(6)
+		closed254 = lang.NewChar(45)
 	}
 	{
-		closed255 = lang.NewVector(int64(9), int64(9), int64(32), int64(33), int64(35), int64(91), int64(93), int64(1114111))
+		closed255 = lang.NewChar(97)
 	}
 	{
-		closed256 = true
+		closed256 = int(14)
 	}
 	{
-		closed257 = lang.NewVector(int64(9), int64(9), int64(32), int64(38), int64(40), int64(1114111))
+		closed257 = lang.NewVector(int64(9), int64(10), int64(13), int64(13), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed258 = lang.NewChar(34)
+		closed258 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed259 = lang.NewVector(int64(33), int64(43), int64(45), int64(90), int64(92), int64(92), int64(94), int64(122), int64(124), int64(124), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed259 = lang.NewVector(int64(36), int64(36), int64(40), int64(41), int64(43), int64(43), int64(46), int64(57), int64(59), int64(61), int64(65), int64(90), int64(92), int64(92), int64(94), int64(95), int64(97), int64(122), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed260 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed26 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed261 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed260 = int(30)
 	}
 	{
-		closed262 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed261 = lang.NewVector(int64(33), int64(43), int64(45), int64(90), int64(92), int64(92), int64(94), int64(122), int64(124), int64(124), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed263 = lang.NewChar(13)
+		closed262 = int(22)
 	}
 	{
-		closed264 = int(48)
+		closed263 = lang.NewVector(int64(36), int64(36), int64(40), int64(41), int64(43), int64(43), int64(46), int64(57), int64(59), int64(61), int64(65), int64(90), int64(92), int64(92), int64(94), int64(95), int64(97), int64(122), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed265 = int(57)
+		closed264 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed266 = lang.NewChar(38)
+		closed265 = int(12)
 	}
 	{
-		closed267 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed266 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed268 = lang.NewChar(124)
+		closed267 = lang.NewChar(34)
+	}
+	{
+		closed268 = false
 	}
 	{
 		closed269 = lang.NewVector(int64(9), int64(9), int64(32), int64(32), int64(34), int64(34), int64(47), int64(48), int64(76), int64(76), int64(78), int64(78), int64(80), int64(80), int64(92), int64(92), int64(95), int64(95), int64(97), int64(98), int64(101), int64(102), int64(110), int64(110), int64(114), int64(114), int64(116), int64(116), int64(118), int64(118))
@@ -2538,106 +2491,172 @@ func LoadNS() {
 		closed270 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
 	}
 	{
-		closed271 = lang.NewVector(int64(9), int64(9), int64(32), int64(33), int64(35), int64(91), int64(93), int64(1114111))
+		closed271 = int(6)
 	}
 	{
-		closed272 = lang.NewChar(78)
+		closed272 = lang.NewVector(int64(9), int64(9), int64(32), int64(33), int64(35), int64(91), int64(93), int64(1114111))
 	}
 	{
-		closed273 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
+		closed273 = true
 	}
 	{
-		closed274 = lang.NewVector(int64(9), int64(9), int64(32), int64(1114111))
+		closed274 = lang.NewVector(int64(9), int64(9), int64(32), int64(38), int64(40), int64(1114111))
 	}
 	{
-		closed275 = lang.NewVector(int64(9), int64(9), int64(32), int64(32))
+		closed275 = lang.NewVector(int64(33), int64(43), int64(45), int64(90), int64(92), int64(92), int64(94), int64(122), int64(124), int64(124), int64(126), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed276 = lang.NewChar(42)
+		closed276 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed277 = lang.NewVector(int64(65), int64(90), int64(97), int64(122))
+		closed277 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed278 = lang.NewChar(37)
+		closed278 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed279 = lang.NewChar(48)
+		closed279 = lang.NewChar(13)
 	}
 	{
-		closed28 = lang.NewVolatile(lang.NewMap())
+		closed280 = int(48)
 	}
 	{
-		closed280 = lang.NewChar(44)
+		closed281 = int(57)
 	}
 	{
-		closed281 = lang.NewChar(9)
+		closed282 = lang.NewChar(38)
 	}
 	{
-		closed282 = lang.NewChar(32)
+		closed283 = lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
 	}
 	{
-		closed283 = lang.NewChar(33)
+		closed284 = lang.NewChar(124)
 	}
 	{
-		closed284 = lang.NewChar(35)
+		closed285 = lang.NewVector(int64(9), int64(9), int64(32), int64(32), int64(34), int64(34), int64(47), int64(48), int64(76), int64(76), int64(78), int64(78), int64(80), int64(80), int64(92), int64(92), int64(95), int64(95), int64(97), int64(98), int64(101), int64(102), int64(110), int64(110), int64(114), int64(114), int64(116), int64(116), int64(118), int64(118))
 	}
 	{
-		closed285 = int(20)
+		closed286 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
 	}
 	{
-		closed286 = lang.NewVector(int64(33), int64(35), int64(37), int64(39), int64(42), int64(42), int64(44), int64(45), int64(58), int64(58), int64(62), int64(64), int64(91), int64(91), int64(93), int64(93), int64(96), int64(96), int64(123), int64(125))
+		closed287 = lang.NewVector(int64(9), int64(9), int64(32), int64(33), int64(35), int64(91), int64(93), int64(1114111))
 	}
 	{
-		closed287 = lang.NewChar(101)
+		closed288 = lang.NewChar(78)
 	}
 	{
-		closed288 = lang.NewVector(int64(9), int64(9), int64(32), int64(38), int64(40), int64(1114111))
+		closed289 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
 	}
 	{
-		closed289 = lang.NewChar(47)
+		closed29 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed290 = lang.NewVector(int64(9), int64(9), int64(116), int64(116))
+		closed290 = lang.NewVector(int64(9), int64(9), int64(32), int64(1114111))
 	}
 	{
-		closed291 = lang.NewChar(98)
+		closed291 = lang.NewVector(int64(9), int64(9), int64(32), int64(32))
 	}
 	{
-		closed292 = lang.NewChar(123)
+		closed292 = lang.NewChar(42)
 	}
 	{
-		closed293 = lang.NewChar(114)
+		closed293 = lang.NewVector(int64(65), int64(90), int64(97), int64(122))
 	}
 	{
-		closed294 = lang.NewChar(91)
+		closed294 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
 	}
 	{
-		closed295 = lang.NewChar(10)
+		closed295 = lang.NewChar(37)
+	}
+	{
+		closed296 = lang.NewChar(44)
+	}
+	{
+		closed297 = lang.NewChar(48)
+	}
+	{
+		closed298 = lang.NewChar(9)
+	}
+	{
+		closed299 = lang.NewChar(32)
 	}
 	{
 		closed3 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed30 = lang.NewVolatile(lang.NewMap())
+		closed300 = lang.NewChar(33)
 	}
 	{
-		closed31 = lang.NewVector(int64(33), int64(33))
+		closed301 = lang.NewChar(35)
 	}
 	{
-		closed33 = lang.NewVolatile(lang.NewMap())
+		closed302 = int(20)
 	}
 	{
-		closed34 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+		closed303 = lang.NewVector(int64(33), int64(35), int64(37), int64(39), int64(42), int64(42), int64(44), int64(45), int64(58), int64(58), int64(62), int64(64), int64(91), int64(91), int64(93), int64(93), int64(96), int64(96), int64(123), int64(125))
 	}
 	{
-		closed35 = lang.NewVolatile(lang.NewMap())
+		closed304 = lang.NewChar(101)
 	}
 	{
-		closed37 = lang.NewVector(int64(45), int64(45))
+		closed305 = lang.NewVector(int64(9), int64(9), int64(32), int64(38), int64(40), int64(1114111))
 	}
 	{
-		closed38 = lang.NewVolatile(lang.NewMap())
+		closed306 = lang.NewVector(int64(48), int64(57))
+	}
+	{
+		closed307 = lang.NewVector(int64(48), int64(57))
+	}
+	{
+		closed308 = lang.NewVector(int64(9), int64(9), int64(32), int64(38), int64(40), int64(1114111))
+	}
+	{
+		closed309 = lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
+	}
+	{
+		closed31 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed310 = lang.NewVector(int64(65279), int64(65279))
+	}
+	{
+		closed311 = lang.NewChar(47)
+	}
+	{
+		closed312 = lang.NewVector(int64(9), int64(9), int64(116), int64(116))
+	}
+	{
+		closed313 = lang.NewChar(98)
+	}
+	{
+		closed314 = lang.NewChar(123)
+	}
+	{
+		closed315 = lang.NewChar(114)
+	}
+	{
+		closed316 = lang.NewChar(91)
+	}
+	{
+		closed317 = lang.NewChar(10)
+	}
+	{
+		closed32 = lang.NewVector(int64(33), int64(33))
+	}
+	{
+		closed34 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed35 = lang.NewVector(int64(33), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
+	}
+	{
+		closed36 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed38 = lang.NewVector(int64(45), int64(45))
+	}
+	{
+		closed39 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2656,48 +2675,10 @@ func LoadNS() {
 					tmp8 := aotKeywordSite129.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed279)
+					tmp11 := lang.Equals(tmp10, closed296)
 					if tmp11 {
 						tmp12 := aotKeywordSite130.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite131.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(0)", "chr(0)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed39 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite132.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed280)
-					if tmp11 {
-						tmp12 := aotKeywordSite133.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite134.Get(kw_pos, v3, nil)
 						tmp14 := tmp13.(interface{ Deref() any }).Deref()
 						tmp15 := lang.Numbers.Inc(tmp14)
 						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
@@ -2716,10 +2697,48 @@ func LoadNS() {
 		closed4 = tmp1
 	}
 	{
-		closed42 = lang.NewVolatile(lang.NewMap())
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite132.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed297)
+					if tmp11 {
+						tmp12 := aotKeywordSite133.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite134.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(0)", "chr(0)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed40 = tmp1
 	}
 	{
 		closed43 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed44 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2738,7 +2757,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite135.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed281)
+					tmp11 := lang.Equals(tmp10, closed298)
 					if tmp11 {
 						tmp12 := aotKeywordSite136.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite137.Get(kw_pos, v3, nil)
@@ -2757,7 +2776,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed44 = tmp1
+		closed45 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2776,7 +2795,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite138.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed282)
+					tmp11 := lang.Equals(tmp10, closed299)
 					if tmp11 {
 						tmp12 := aotKeywordSite139.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite140.Get(kw_pos, v3, nil)
@@ -2795,13 +2814,13 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed45 = tmp1
-	}
-	{
-		closed46 = lang.NewVolatile(lang.NewMap())
+		closed46 = tmp1
 	}
 	{
 		closed47 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed48 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2820,7 +2839,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite141.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed283)
+					tmp11 := lang.Equals(tmp10, closed300)
 					if tmp11 {
 						tmp12 := aotKeywordSite142.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite143.Get(kw_pos, v3, nil)
@@ -2839,7 +2858,10 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed48 = tmp1
+		closed49 = tmp1
+	}
+	{
+		closed5 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2858,7 +2880,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite144.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed284)
+					tmp11 := lang.Equals(tmp10, closed301)
 					if tmp11 {
 						tmp12 := aotKeywordSite145.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite146.Get(kw_pos, v3, nil)
@@ -2877,10 +2899,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed49 = tmp1
-	}
-	{
-		closed5 = lang.NewVolatile(lang.NewMap())
+		closed50 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2917,16 +2936,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed285)
+								tmp18 := lang.Numbers.Lt(v16, closed302)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed286, v16)
+									tmp20 := aotExternalFn49(closed303, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed286, tmp23)
+										tmp24 := aotExternalFn49(closed303, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite148.Get(kw_pos, v3, nil)
@@ -2959,19 +2978,19 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed50 = tmp1
+		closed51 = tmp1
 	}
 	{
-		closed51 = lang.NewVector(int64(63), int64(63))
-	}
-	{
-		closed52 = lang.NewVolatile(lang.NewMap())
+		closed52 = lang.NewVector(int64(63), int64(63))
 	}
 	{
 		closed53 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed54 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed55 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -2990,7 +3009,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite149.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed287)
+					tmp11 := lang.Equals(tmp10, closed304)
 					if tmp11 {
 						tmp12 := aotKeywordSite150.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite151.Get(kw_pos, v3, nil)
@@ -3009,19 +3028,19 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed55 = tmp1
-	}
-	{
-		closed57 = lang.NewVolatile(lang.NewMap())
+		closed56 = tmp1
 	}
 	{
 		closed58 = lang.NewVolatile(lang.NewMap())
 	}
 	{
+		closed59 = lang.NewVolatile(lang.NewMap())
+	}
+	{
 		closed6 = lang.NewVector(int64(33), int64(33), int64(38), int64(38))
 	}
 	{
-		closed60 = lang.NewVolatile(lang.NewMap())
+		closed61 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -3031,17 +3050,15 @@ func LoadNS() {
 				// let binding "parser"
 				var v2 any = nil
 				_ = v2
-				tmp3 := lang.NewVector(int64(48), int64(57))
-				tmp4 := aotExternalFn32(v2, int64(1), nil, tmp3)
-				tmp5 := aotExternalFn21(v2, ".")
-				tmp6 := lang.NewVector(int64(48), int64(57))
-				tmp7 := aotExternalFn32(v2, int64(1), nil, tmp6)
-				tmp8 := aotExternalFn7(v2, tmp4, tmp5, tmp7)
-				tmp1 = tmp8
+				tmp3 := aotExternalFn32(v2, int64(1), nil, closed306)
+				tmp4 := aotExternalFn21(v2, ".")
+				tmp5 := aotExternalFn32(v2, int64(1), nil, closed307)
+				tmp6 := aotExternalFn7(v2, tmp3, tmp4, tmp5)
+				tmp1 = tmp6
 			} // end let
 			return tmp1
 		})
-		closed62 = lang.NewDelay(tmp0)
+		closed63 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3130,7 +3147,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed63 = tmp1
+		closed64 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3166,7 +3183,7 @@ func LoadNS() {
 						_ = v16
 						tmp17 := aotKeywordSite162.Get(kw_pos, v3, nil)
 						var tmp18 any
-						if lang.IsTruthy(closed251) {
+						if lang.IsTruthy(closed268) {
 							tmp18 = v15
 						} else {
 							tmp18 = v16
@@ -3298,7 +3315,7 @@ func LoadNS() {
 										tmp31 = tmp33
 									} else {
 										var tmp40 any
-										tmp41 := aotExternalFn51(v30, closed288, closed254)
+										tmp41 := aotExternalFn51(v30, closed308, closed271)
 										if lang.IsTruthy(tmp41) {
 											var tmp42 any
 											{ // let
@@ -3310,7 +3327,7 @@ func LoadNS() {
 												var tmp46 any
 												{ // let
 													// let binding "or__0__auto__"
-													var v47 any = closed251
+													var v47 any = closed268
 													_ = v47
 													var tmp48 any
 													if lang.IsTruthy(v47) {
@@ -3374,10 +3391,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed64 = tmp1
-	}
-	{
-		closed65 = lang.NewVolatile(lang.NewMap())
+		closed65 = tmp1
 	}
 	{
 		closed66 = lang.NewVolatile(lang.NewMap())
@@ -3393,6 +3407,9 @@ func LoadNS() {
 	}
 	{
 		closed7 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed70 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3522,7 +3539,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed70 = tmp1
+		closed71 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -3533,32 +3550,31 @@ func LoadNS() {
 				var v2 any = nil
 				_ = v2
 				tmp3 := aotExternalFn21(v2, "x")
-				tmp4 := lang.NewVector(int64(48), int64(57), int64(65), int64(70), int64(97), int64(102))
-				tmp5 := aotExternalFn32(v2, int64(2), int64(2), tmp4)
-				tmp6 := aotExternalFn9(v2, tmp3, tmp5)
-				tmp1 = tmp6
+				tmp4 := aotExternalFn32(v2, int64(2), int64(2), closed309)
+				tmp5 := aotExternalFn9(v2, tmp3, tmp4)
+				tmp1 = tmp5
 			} // end let
 			return tmp1
 		})
-		closed71 = lang.NewDelay(tmp0)
+		closed72 = lang.NewDelay(tmp0)
 	}
 	{
-		closed72 = lang.NewVolatile(lang.NewMap())
+		closed73 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed75 = lang.NewVolatile(lang.NewMap())
+		closed76 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed77 = lang.NewVector(int64(34), int64(34), int64(39), int64(39), int64(91), int64(91), int64(123), int64(123))
-	}
-	{
-		closed78 = lang.NewVolatile(lang.NewMap())
+		closed78 = lang.NewVector(int64(34), int64(34), int64(39), int64(39), int64(91), int64(91), int64(123), int64(123))
 	}
 	{
 		closed79 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed8 = lang.NewVolatile(lang.NewMap())
+	}
+	{
+		closed80 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3577,7 +3593,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite168.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed289)
+					tmp11 := lang.Equals(tmp10, closed311)
 					if tmp11 {
 						tmp12 := aotKeywordSite169.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite170.Get(kw_pos, v3, nil)
@@ -3596,10 +3612,10 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed82 = tmp1
+		closed83 = tmp1
 	}
 	{
-		closed83 = lang.NewVolatile(lang.NewMap())
+		closed84 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3636,16 +3652,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed227)
+								tmp18 := lang.Numbers.Lt(v16, closed242)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed290, v16)
+									tmp20 := aotExternalFn49(closed312, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed290, tmp23)
+										tmp24 := aotExternalFn49(closed312, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite172.Get(kw_pos, v3, nil)
@@ -3678,16 +3694,16 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed87 = tmp1
+		closed88 = tmp1
 	}
 	{
-		closed88 = lang.NewVolatile(lang.NewMap())
+		closed89 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		closed9 = lang.NewVolatile(lang.NewMap())
 	}
 	{
-		closed90 = lang.NewVolatile(lang.NewMap())
+		closed91 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3706,7 +3722,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite173.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed291)
+					tmp11 := lang.Equals(tmp10, closed313)
 					if tmp11 {
 						tmp12 := aotKeywordSite174.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite175.Get(kw_pos, v3, nil)
@@ -3722,44 +3738,6 @@ func LoadNS() {
 				return tmp4
 			})
 			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(b)", "chr(b)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed91 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite176.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed292)
-					if tmp11 {
-						tmp12 := aotKeywordSite177.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite178.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr({)", "chr({)", int64(0), nil, true))
 			v2 = tmp0
 			_ = v2
 		}
@@ -3779,10 +3757,48 @@ func LoadNS() {
 				} else {
 					var tmp6 any
 					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite176.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed314)
+					if tmp11 {
+						tmp12 := aotKeywordSite177.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite178.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr({)", "chr({)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed93 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
 					tmp8 := aotKeywordSite179.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed293)
+					tmp11 := lang.Equals(tmp10, closed315)
 					if tmp11 {
 						tmp12 := aotKeywordSite180.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite181.Get(kw_pos, v3, nil)
@@ -3801,7 +3817,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed95 = tmp1
+		closed96 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3820,7 +3836,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite182.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed294)
+					tmp11 := lang.Equals(tmp10, closed316)
 					if tmp11 {
 						tmp12 := aotKeywordSite183.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite184.Get(kw_pos, v3, nil)
@@ -3839,10 +3855,10 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed96 = tmp1
+		closed97 = tmp1
 	}
 	{
-		closed97 = lang.NewVolatile(lang.NewMap())
+		closed98 = lang.NewVolatile(lang.NewMap())
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3861,7 +3877,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite185.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed295)
+					tmp11 := lang.Equals(tmp10, closed317)
 					if tmp11 {
 						tmp12 := aotKeywordSite186.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite187.Get(kw_pos, v3, nil)
@@ -3880,10 +3896,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed98 = tmp1
-	}
-	{
-		closed99 = lang.NewVolatile(lang.NewMap())
+		closed99 = tmp1
 	}
 	// auto_detect
 	{
@@ -3900,7 +3913,7 @@ func LoadNS() {
 		aotDirectFn1 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_auto_detect = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_grammar_auto_detect.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(20), kw_column, int(7), kw_end_DASH_line, int(20), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/grammar.clj", kw_line, int(20), kw_column, int(7), kw_end_DASH_line, int(20), kw_end_DASH_column, int(17), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_auto_detect)
 		}, false)
 	}
 	// auto_detect_indent
@@ -3918,7 +3931,7 @@ func LoadNS() {
 		aotDirectFn2 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_auto_detect_indent = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_grammar_auto_detect_indent.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(23), kw_column, int(7), kw_end_DASH_line, int(23), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/grammar.clj", kw_line, int(23), kw_column, int(7), kw_end_DASH_line, int(23), kw_end_DASH_column, int(24), kw_arglists, lang.NewList(lang.NewVector(sym_parser, sym_n)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_auto_detect_indent)
 		}, false)
 	}
 	// empty
@@ -3934,7 +3947,7 @@ func LoadNS() {
 		aotDirectFn80 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_empty = ns.InternWithValue(tmp0, tmp1, true)
 		var_yaml_DASH_parser_DOT_grammar_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(26), kw_column, int(7), kw_end_DASH_line, int(26), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_parser)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMapUniqueKeys(kw_file, "yaml_parser/grammar.clj", kw_line, int(26), kw_column, int(7), kw_end_DASH_line, int(26), kw_end_DASH_column, int(11), kw_arglists, lang.NewList(lang.NewVector(sym_parser)), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_empty)
 		}, false)
 	}
 	{
@@ -3959,7 +3972,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed103 = lang.NewDelay(tmp0)
+		closed104 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -3978,7 +3991,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite0.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed217)
+					tmp11 := lang.Equals(tmp10, closed230)
 					if tmp11 {
 						tmp12 := aotKeywordSite1.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite2.Get(kw_pos, v3, nil)
@@ -3997,7 +4010,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed105 = tmp1
+		closed107 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4016,7 +4029,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite3.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed218)
+					tmp11 := lang.Equals(tmp10, closed231)
 					if tmp11 {
 						tmp12 := aotKeywordSite4.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite5.Get(kw_pos, v3, nil)
@@ -4035,7 +4048,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed108 = tmp1
+		closed110 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4072,16 +4085,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed219)
+								tmp18 := lang.Numbers.Lt(v16, closed232)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed220, v16)
+									tmp20 := aotExternalFn49(closed233, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed220, tmp23)
+										tmp24 := aotExternalFn49(closed233, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite7.Get(kw_pos, v3, nil)
@@ -4114,7 +4127,25 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed113 = tmp1
+		closed115 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc0
+		tmp0 = lang.FnFunc0(func() any {
+			var tmp1 any
+			{ // let
+				// let binding "parser"
+				var v2 any = nil
+				_ = v2
+				tmp3 := aotExternalFn21(v2, "!")
+				tmp4 := aotExternalFn32(v2, int64(1), nil, closed234)
+				tmp5 := aotExternalFn21(v2, "!")
+				tmp6 := aotExternalFn7(v2, tmp3, tmp4, tmp5)
+				tmp1 = tmp6
+			} // end let
+			return tmp1
+		})
+		closed118 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4133,7 +4164,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite8.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed221)
+					tmp11 := lang.Equals(tmp10, closed235)
 					if tmp11 {
 						tmp12 := aotKeywordSite9.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite10.Get(kw_pos, v3, nil)
@@ -4155,80 +4186,21 @@ func LoadNS() {
 		closed13 = tmp1
 	}
 	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite11.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed222)
-					if tmp11 {
-						tmp12 := aotKeywordSite12.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite13.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(P)", "chr(P)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed138 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite14.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed223)
-					if tmp11 {
-						tmp12 := aotKeywordSite15.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite16.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(>)", "chr(>)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed139 = tmp1
+		var tmp0 lang.FnFunc0
+		tmp0 = lang.FnFunc0(func() any {
+			var tmp1 any
+			{ // let
+				// let binding "parser"
+				var v2 any = nil
+				_ = v2
+				tmp3 := aotExternalFn21(v2, "#")
+				tmp4 := aotExternalFn32(v2, int64(0), nil, closed236)
+				tmp5 := aotExternalFn9(v2, tmp3, tmp4)
+				tmp1 = tmp5
+			} // end let
+			return tmp1
+		})
+		closed133 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4249,7 +4221,7 @@ func LoadNS() {
 						var v8 any = tmp7
 						_ = v8
 						// let binding "pos"
-						tmp9 := aotKeywordSite17.Get(kw_pos, v3, nil)
+						tmp9 := aotKeywordSite11.Get(kw_pos, v3, nil)
 						tmp10 := lang.DerefValue(tmp9)
 						tmp11 := lang.LongCastBoxed(tmp10)
 						var v12 any = tmp11
@@ -4265,19 +4237,19 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed224)
+								tmp18 := lang.Numbers.Lt(v16, closed237)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed225, v16)
+									tmp20 := aotExternalFn49(closed238, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed225, tmp23)
+										tmp24 := aotExternalFn49(closed238, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
-											tmp26 := aotKeywordSite18.Get(kw_pos, v3, nil)
+											tmp26 := aotKeywordSite12.Get(kw_pos, v3, nil)
 											tmp27 := lang.Numbers.Add(v12, int64(1))
 											tmp28 := lang.VReset(tmp26, tmp27)
 											_ = tmp28
@@ -4323,10 +4295,86 @@ func LoadNS() {
 				} else {
 					var tmp6 any
 					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite13.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed239)
+					if tmp11 {
+						tmp12 := aotKeywordSite14.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite15.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(P)", "chr(P)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed140 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite16.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed240)
+					if tmp11 {
+						tmp12 := aotKeywordSite17.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite18.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(>)", "chr(>)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed141 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
 					tmp8 := aotKeywordSite19.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed226)
+					tmp11 := lang.Equals(tmp10, closed241)
 					if tmp11 {
 						tmp12 := aotKeywordSite20.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite21.Get(kw_pos, v3, nil)
@@ -4345,7 +4393,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed142 = tmp1
+		closed145 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4382,16 +4430,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed227)
+								tmp18 := lang.Numbers.Lt(v16, closed242)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed228, v16)
+									tmp20 := aotExternalFn49(closed243, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed228, tmp23)
+										tmp24 := aotExternalFn49(closed243, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite23.Get(kw_pos, v3, nil)
@@ -4424,7 +4472,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed143 = tmp1
+		closed146 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4443,7 +4491,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite24.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed229)
+					tmp11 := lang.Equals(tmp10, closed244)
 					if tmp11 {
 						tmp12 := aotKeywordSite25.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite26.Get(kw_pos, v3, nil)
@@ -4462,7 +4510,62 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed145 = tmp1
+		closed148 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite27.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed245)
+					if tmp11 {
+						tmp12 := aotKeywordSite28.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite29.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(:)", "chr(:)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed15 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc0
+		tmp0 = lang.FnFunc0(func() any {
+			var tmp1 any
+			{ // let
+				// let binding "parser"
+				var v2 any = nil
+				_ = v2
+				tmp3 := aotExternalFn21(v2, "u")
+				tmp4 := aotExternalFn32(v2, int64(4), int64(4), closed246)
+				tmp5 := aotExternalFn9(v2, tmp3, tmp4)
+				tmp1 = tmp5
+			} // end let
+			return tmp1
+		})
+		closed151 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4483,7 +4586,7 @@ func LoadNS() {
 						var v8 any = tmp7
 						_ = v8
 						// let binding "pos"
-						tmp9 := aotKeywordSite27.Get(kw_pos, v3, nil)
+						tmp9 := aotKeywordSite30.Get(kw_pos, v3, nil)
 						tmp10 := lang.DerefValue(tmp9)
 						tmp11 := lang.LongCastBoxed(tmp10)
 						var v12 any = tmp11
@@ -4499,19 +4602,19 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed227)
+								tmp18 := lang.Numbers.Lt(v16, closed242)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed230, v16)
+									tmp20 := aotExternalFn49(closed247, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed230, tmp23)
+										tmp24 := aotExternalFn49(closed247, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
-											tmp26 := aotKeywordSite28.Get(kw_pos, v3, nil)
+											tmp26 := aotKeywordSite31.Get(kw_pos, v3, nil)
 											tmp27 := lang.Numbers.Add(v12, int64(1))
 											tmp28 := lang.VReset(tmp26, tmp27)
 											_ = tmp28
@@ -4541,45 +4644,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed148 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite29.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed231)
-					if tmp11 {
-						tmp12 := aotKeywordSite30.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite31.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(})", "chr(})", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed149 = tmp1
+		closed152 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4598,7 +4663,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite32.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed232)
+					tmp11 := lang.Equals(tmp10, closed248)
 					if tmp11 {
 						tmp12 := aotKeywordSite33.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite34.Get(kw_pos, v3, nil)
@@ -4613,11 +4678,11 @@ func LoadNS() {
 				}
 				return tmp4
 			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(:)", "chr(:)", int64(0), nil, true))
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(})", "chr(})", int64(0), nil, true))
 			v2 = tmp0
 			_ = v2
 		}
-		closed15 = tmp1
+		closed153 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4636,7 +4701,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite35.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed233)
+					tmp11 := lang.Equals(tmp10, closed249)
 					if tmp11 {
 						tmp12 := aotKeywordSite36.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite37.Get(kw_pos, v3, nil)
@@ -4655,7 +4720,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed150 = tmp1
+		closed154 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4674,86 +4739,10 @@ func LoadNS() {
 					tmp8 := aotKeywordSite38.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed234)
+					tmp11 := lang.Equals(tmp10, closed250)
 					if tmp11 {
 						tmp12 := aotKeywordSite39.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite40.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(n)", "chr(n)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed155 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite41.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed235)
-					if tmp11 {
-						tmp12 := aotKeywordSite42.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite43.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(f)", "chr(f)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed157 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite44.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed236)
-					if tmp11 {
-						tmp12 := aotKeywordSite45.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite46.Get(kw_pos, v3, nil)
 						tmp14 := tmp13.(interface{ Deref() any }).Deref()
 						tmp15 := lang.Numbers.Inc(tmp14)
 						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
@@ -4785,13 +4774,13 @@ func LoadNS() {
 				} else {
 					var tmp6 any
 					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite47.Get(kw_pos, v3, nil)
+					tmp8 := aotKeywordSite41.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed237)
+					tmp11 := lang.Equals(tmp10, closed251)
 					if tmp11 {
-						tmp12 := aotKeywordSite48.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite49.Get(kw_pos, v3, nil)
+						tmp12 := aotKeywordSite42.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite43.Get(kw_pos, v3, nil)
 						tmp14 := tmp13.(interface{ Deref() any }).Deref()
 						tmp15 := lang.Numbers.Inc(tmp14)
 						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
@@ -4803,7 +4792,7 @@ func LoadNS() {
 				}
 				return tmp4
 			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(\\)", "chr(\\)", int64(0), nil, true))
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(n)", "chr(n)", int64(0), nil, true))
 			v2 = tmp0
 			_ = v2
 		}
@@ -4823,13 +4812,127 @@ func LoadNS() {
 				} else {
 					var tmp6 any
 					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite44.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed252)
+					if tmp11 {
+						tmp12 := aotKeywordSite45.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite46.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(f)", "chr(f)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed162 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite47.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed253)
+					if tmp11 {
+						tmp12 := aotKeywordSite48.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite49.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(\\)", "chr(\\)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed165 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
 					tmp8 := aotKeywordSite50.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed238)
+					tmp11 := lang.Equals(tmp10, closed254)
 					if tmp11 {
 						tmp12 := aotKeywordSite51.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite52.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(-)", "chr(-)", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed17 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite53.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed255)
+					if tmp11 {
+						tmp12 := aotKeywordSite54.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite55.Get(kw_pos, v3, nil)
 						tmp14 := tmp13.(interface{ Deref() any }).Deref()
 						tmp15 := lang.Numbers.Inc(tmp14)
 						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
@@ -4845,7 +4948,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed165 = tmp1
+		closed170 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4866,7 +4969,7 @@ func LoadNS() {
 						var v8 any = tmp7
 						_ = v8
 						// let binding "pos"
-						tmp9 := aotKeywordSite53.Get(kw_pos, v3, nil)
+						tmp9 := aotKeywordSite56.Get(kw_pos, v3, nil)
 						tmp10 := lang.DerefValue(tmp9)
 						tmp11 := lang.LongCastBoxed(tmp10)
 						var v12 any = tmp11
@@ -4882,19 +4985,19 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed239)
+								tmp18 := lang.Numbers.Lt(v16, closed256)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed240, v16)
+									tmp20 := aotExternalFn49(closed257, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed240, tmp23)
+										tmp24 := aotExternalFn49(closed257, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
-											tmp26 := aotKeywordSite54.Get(kw_pos, v3, nil)
+											tmp26 := aotKeywordSite57.Get(kw_pos, v3, nil)
 											tmp27 := lang.Numbers.Add(v12, int64(1))
 											tmp28 := lang.VReset(tmp26, tmp27)
 											_ = tmp28
@@ -4924,45 +5027,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed168 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite55.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed241)
-					if tmp11 {
-						tmp12 := aotKeywordSite56.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite57.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(-)", "chr(-)", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed17 = tmp1
+		closed173 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -4999,16 +5064,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed239)
+								tmp18 := lang.Numbers.Lt(v16, closed256)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed242, v16)
+									tmp20 := aotExternalFn49(closed258, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed242, tmp23)
+										tmp24 := aotExternalFn49(closed258, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite59.Get(kw_pos, v3, nil)
@@ -5041,7 +5106,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed170 = tmp1
+		closed175 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -5078,7 +5143,7 @@ func LoadNS() {
 						var v18 any = tmp17
 						_ = v18
 						var tmp19 any
-						tmp20 := aotExternalFn51(v18, closed243, closed244)
+						tmp20 := aotExternalFn51(v18, closed259, closed260)
 						if lang.IsTruthy(tmp20) {
 							tmp21 := aotKeywordSite62.Get(kw_pos, v3, nil)
 							tmp22 := lang.Numbers.Add(v16, int64(1))
@@ -5134,7 +5199,7 @@ func LoadNS() {
 										if lang.IsTruthy(v32) {
 											tmp34 := lang.Numbers.Inc(v16)
 											tmp35 := aotExternalFn48(v8, tmp34)
-											tmp36 := aotExternalFn51(tmp35, closed245, closed246)
+											tmp36 := aotExternalFn51(tmp35, closed261, closed262)
 											tmp33 = tmp36
 										} else {
 											tmp33 = v32
@@ -5168,7 +5233,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed171 = tmp1
+		closed176 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -5205,7 +5270,7 @@ func LoadNS() {
 						var v18 any = tmp17
 						_ = v18
 						var tmp19 any
-						tmp20 := aotExternalFn51(v18, closed247, closed244)
+						tmp20 := aotExternalFn51(v18, closed263, closed260)
 						if lang.IsTruthy(tmp20) {
 							tmp21 := aotKeywordSite66.Get(kw_pos, v3, nil)
 							tmp22 := lang.Numbers.Add(v16, int64(1))
@@ -5261,7 +5326,7 @@ func LoadNS() {
 										if lang.IsTruthy(v32) {
 											tmp34 := lang.Numbers.Inc(v16)
 											tmp35 := aotExternalFn48(v8, tmp34)
-											tmp36 := aotExternalFn51(tmp35, closed248, closed249)
+											tmp36 := aotExternalFn51(tmp35, closed264, closed265)
 											tmp33 = tmp36
 										} else {
 											tmp33 = v32
@@ -5295,7 +5360,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed172 = tmp1
+		closed177 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -5332,16 +5397,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed249)
+								tmp18 := lang.Numbers.Lt(v16, closed265)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed250, v16)
+									tmp20 := aotExternalFn49(closed266, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed250, tmp23)
+										tmp24 := aotExternalFn49(closed266, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite69.Get(kw_pos, v3, nil)
@@ -5374,7 +5439,45 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed174 = tmp1
+		closed179 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc1
+		var tmp1 any
+		{ // function chr-fn
+			var v2 lang.FnFunc1
+			tmp0 = lang.FnFunc1(func(p0 any) any {
+				v3 := p0
+				_ = v3
+				var tmp4 any
+				tmp5 := aotExternalFn43(v3)
+				if lang.IsTruthy(tmp5) {
+				} else {
+					var tmp6 any
+					tmp7 := aotExternalFn46(v3)
+					tmp8 := aotKeywordSite70.Get(kw_pos, v3, nil)
+					tmp9 := lang.DerefValue(tmp8)
+					tmp10 := aotExternalFn45(tmp7, tmp9)
+					tmp11 := lang.Equals(tmp10, closed267)
+					if tmp11 {
+						tmp12 := aotKeywordSite71.Get(kw_pos, v3, nil)
+						tmp13 := aotKeywordSite72.Get(kw_pos, v3, nil)
+						tmp14 := tmp13.(interface{ Deref() any }).Deref()
+						tmp15 := lang.Numbers.Inc(tmp14)
+						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
+						_ = tmp16
+						tmp6 = true
+					} else {
+					}
+					tmp4 = tmp6
+				}
+				return tmp4
+			})
+			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(\")", "chr(\")", int64(0), nil, true))
+			v2 = tmp0
+			_ = v2
+		}
+		closed18 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -5391,14 +5494,14 @@ func LoadNS() {
 					var v6 any = tmp5
 					_ = v6
 					// let binding "end"
-					tmp7 := aotKeywordSite75.Get(kw_end, v3, nil)
+					tmp7 := aotKeywordSite78.Get(kw_end, v3, nil)
 					tmp8 := lang.DerefValue(tmp7)
 					tmp9 := lang.LongCastBoxed(tmp8)
 					var v10 any = tmp9
 					_ = v10
 					// let binding "doc"
 					tmp11 := aotExternalFn52(v3)
-					tmp12 := aotKeywordSite76.Get(kw_doc, tmp11, nil)
+					tmp12 := aotKeywordSite79.Get(kw_doc, tmp11, nil)
 					var v13 any = tmp12
 					_ = v13
 					// let binding "finish"
@@ -5408,9 +5511,9 @@ func LoadNS() {
 						_ = v15
 						v16 := p1
 						_ = v16
-						tmp17 := aotKeywordSite77.Get(kw_pos, v3, nil)
+						tmp17 := aotKeywordSite80.Get(kw_pos, v3, nil)
 						var tmp18 any
-						if lang.IsTruthy(closed256) {
+						if lang.IsTruthy(closed273) {
 							tmp18 = v15
 						} else {
 							tmp18 = v16
@@ -5424,13 +5527,13 @@ func LoadNS() {
 					var tmp16 any
 					{ // let
 						// let binding "commit"
-						tmp17 := aotKeywordSite78.Get(kw_pos, v3, nil)
+						tmp17 := aotKeywordSite81.Get(kw_pos, v3, nil)
 						tmp18 := lang.DerefValue(tmp17)
 						tmp19 := lang.LongCastBoxed(tmp18)
 						var v20 any = tmp19
 						_ = v20
 						// let binding "cur"
-						tmp21 := aotKeywordSite79.Get(kw_pos, v3, nil)
+						tmp21 := aotKeywordSite82.Get(kw_pos, v3, nil)
 						tmp22 := lang.DerefValue(tmp21)
 						tmp23 := lang.LongCastBoxed(tmp22)
 						var v24 any = tmp23
@@ -5542,7 +5645,7 @@ func LoadNS() {
 										tmp31 = tmp33
 									} else {
 										var tmp40 any
-										tmp41 := aotExternalFn51(v30, closed257, closed254)
+										tmp41 := aotExternalFn51(v30, closed274, closed271)
 										if lang.IsTruthy(tmp41) {
 											var tmp42 any
 											{ // let
@@ -5554,7 +5657,7 @@ func LoadNS() {
 												var tmp46 any
 												{ // let
 													// let binding "or__0__auto__"
-													var v47 any = closed256
+													var v47 any = closed273
 													_ = v47
 													var tmp48 any
 													if lang.IsTruthy(v47) {
@@ -5618,45 +5721,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed177 = tmp1
-	}
-	{
-		var tmp0 lang.FnFunc1
-		var tmp1 any
-		{ // function chr-fn
-			var v2 lang.FnFunc1
-			tmp0 = lang.FnFunc1(func(p0 any) any {
-				v3 := p0
-				_ = v3
-				var tmp4 any
-				tmp5 := aotExternalFn43(v3)
-				if lang.IsTruthy(tmp5) {
-				} else {
-					var tmp6 any
-					tmp7 := aotExternalFn46(v3)
-					tmp8 := aotKeywordSite80.Get(kw_pos, v3, nil)
-					tmp9 := lang.DerefValue(tmp8)
-					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed258)
-					if tmp11 {
-						tmp12 := aotKeywordSite81.Get(kw_pos, v3, nil)
-						tmp13 := aotKeywordSite82.Get(kw_pos, v3, nil)
-						tmp14 := tmp13.(interface{ Deref() any }).Deref()
-						tmp15 := lang.Numbers.Inc(tmp14)
-						tmp16 := tmp12.(interface{ Reset(any) any }).Reset(tmp15)
-						_ = tmp16
-						tmp6 = true
-					} else {
-					}
-					tmp4 = tmp6
-				}
-				return tmp4
-			})
-			tmp1 = tmp0.WithMeta(aotKeywordMapNew2("chr(\")", "chr(\")", int64(0), nil, true))
-			v2 = tmp0
-			_ = v2
-		}
-		closed18 = tmp1
+		closed183 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -5820,7 +5885,7 @@ func LoadNS() {
 										var tmp29 any
 										{ // let
 											// let binding "and__0__auto__"
-											tmp30 := aotExternalFn51(v27, closed259, closed246)
+											tmp30 := aotExternalFn51(v27, closed275, closed262)
 											var v31 any = tmp30
 											_ = v31
 											var tmp32 any
@@ -5865,7 +5930,7 @@ func LoadNS() {
 													if lang.IsTruthy(v35) {
 														tmp37 := lang.Numbers.Dec(v22)
 														tmp38 := aotExternalFn48(v6, tmp37)
-														tmp39 := aotExternalFn51(tmp38, closed260, closed249)
+														tmp39 := aotExternalFn51(tmp38, closed276, closed265)
 														tmp36 = tmp39
 													} else {
 														tmp36 = v35
@@ -5894,7 +5959,7 @@ func LoadNS() {
 														if lang.IsTruthy(v40) {
 															tmp42 := lang.Numbers.Inc(v22)
 															tmp43 := aotExternalFn48(v6, tmp42)
-															tmp44 := aotExternalFn51(tmp43, closed259, closed246)
+															tmp44 := aotExternalFn51(tmp43, closed275, closed262)
 															tmp41 = tmp44
 														} else {
 															tmp41 = v40
@@ -5948,7 +6013,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed180 = tmp1
+		closed186 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6112,7 +6177,7 @@ func LoadNS() {
 										var tmp29 any
 										{ // let
 											// let binding "and__0__auto__"
-											tmp30 := aotExternalFn51(v27, closed261, closed249)
+											tmp30 := aotExternalFn51(v27, closed277, closed265)
 											var v31 any = tmp30
 											_ = v31
 											var tmp32 any
@@ -6157,7 +6222,7 @@ func LoadNS() {
 													if lang.IsTruthy(v35) {
 														tmp37 := lang.Numbers.Dec(v22)
 														tmp38 := aotExternalFn48(v6, tmp37)
-														tmp39 := aotExternalFn51(tmp38, closed262, closed249)
+														tmp39 := aotExternalFn51(tmp38, closed278, closed265)
 														tmp36 = tmp39
 													} else {
 														tmp36 = v35
@@ -6186,7 +6251,7 @@ func LoadNS() {
 														if lang.IsTruthy(v40) {
 															tmp42 := lang.Numbers.Inc(v22)
 															tmp43 := aotExternalFn48(v6, tmp42)
-															tmp44 := aotExternalFn51(tmp43, closed261, closed249)
+															tmp44 := aotExternalFn51(tmp43, closed277, closed265)
 															tmp41 = tmp44
 														} else {
 															tmp41 = v40
@@ -6240,7 +6305,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed181 = tmp1
+		closed187 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6259,7 +6324,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite91.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed263)
+					tmp11 := lang.Equals(tmp10, closed279)
 					if tmp11 {
 						tmp12 := aotKeywordSite92.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite93.Get(kw_pos, v3, nil)
@@ -6278,7 +6343,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed182 = tmp1
+		closed188 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6311,12 +6376,12 @@ func LoadNS() {
 						var tmp15 any
 						{ // let
 							// let binding "and__0__auto__"
-							tmp16 := lang.Numbers.Gte(v13, closed264)
+							tmp16 := lang.Numbers.Gte(v13, closed280)
 							var v17 any = tmp16
 							_ = v17
 							var tmp18 any
 							if lang.IsTruthy(v17) {
-								tmp19 := lang.Numbers.Lte(v13, closed265)
+								tmp19 := lang.Numbers.Lte(v13, closed281)
 								tmp18 = tmp19
 							} else {
 								tmp18 = v17
@@ -6343,7 +6408,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed183 = tmp1
+		closed189 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6362,7 +6427,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite97.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed266)
+					tmp11 := lang.Equals(tmp10, closed282)
 					if tmp11 {
 						tmp12 := aotKeywordSite98.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite99.Get(kw_pos, v3, nil)
@@ -6381,7 +6446,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed186 = tmp1
+		closed192 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6400,7 +6465,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite104.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed268)
+					tmp11 := lang.Equals(tmp10, closed284)
 					if tmp11 {
 						tmp12 := aotKeywordSite105.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite106.Get(kw_pos, v3, nil)
@@ -6419,7 +6484,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed191 = tmp1
+		closed197 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6438,7 +6503,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite112.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed272)
+					tmp11 := lang.Equals(tmp10, closed288)
 					if tmp11 {
 						tmp12 := aotKeywordSite113.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite114.Get(kw_pos, v3, nil)
@@ -6457,7 +6522,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed196 = tmp1
+		closed202 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6494,16 +6559,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed254)
+								tmp18 := lang.Numbers.Lt(v16, closed271)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed273, v16)
+									tmp20 := aotExternalFn49(closed289, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed273, tmp23)
+										tmp24 := aotExternalFn49(closed289, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite116.Get(kw_pos, v3, nil)
@@ -6536,7 +6601,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed20 = tmp1
+		closed21 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6573,16 +6638,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed227)
+								tmp18 := lang.Numbers.Lt(v16, closed242)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed274, v16)
+									tmp20 := aotExternalFn49(closed290, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed274, tmp23)
+										tmp24 := aotExternalFn49(closed290, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite118.Get(kw_pos, v3, nil)
@@ -6615,7 +6680,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed204 = tmp1
+		closed210 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6652,16 +6717,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed227)
+								tmp18 := lang.Numbers.Lt(v16, closed242)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed275, v16)
+									tmp20 := aotExternalFn49(closed291, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed275, tmp23)
+										tmp24 := aotExternalFn49(closed291, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite120.Get(kw_pos, v3, nil)
@@ -6694,7 +6759,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed205 = tmp1
+		closed211 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6713,7 +6778,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite121.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed276)
+					tmp11 := lang.Equals(tmp10, closed292)
 					if tmp11 {
 						tmp12 := aotKeywordSite122.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite123.Get(kw_pos, v3, nil)
@@ -6732,7 +6797,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed210 = tmp1
+		closed216 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6769,16 +6834,16 @@ func LoadNS() {
 							_ = v16
 							for {
 								var tmp17 any
-								tmp18 := lang.Numbers.Lt(v16, closed227)
+								tmp18 := lang.Numbers.Lt(v16, closed242)
 								if lang.IsTruthy(tmp18) {
 									var tmp19 any
-									tmp20 := aotExternalFn49(closed277, v16)
+									tmp20 := aotExternalFn49(closed293, v16)
 									tmp21 := lang.Numbers.Lt(v14, tmp20)
 									if lang.IsTruthy(tmp21) {
 									} else {
 										var tmp22 any
 										tmp23 := lang.Numbers.Add(v16, int64(1))
-										tmp24 := aotExternalFn49(closed277, tmp23)
+										tmp24 := aotExternalFn49(closed293, tmp23)
 										tmp25 := lang.Numbers.Lte(v14, tmp24)
 										if lang.IsTruthy(tmp25) {
 											tmp26 := aotKeywordSite125.Get(kw_pos, v3, nil)
@@ -6811,7 +6876,24 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed215 = tmp1
+		closed221 = tmp1
+	}
+	{
+		var tmp0 lang.FnFunc0
+		tmp0 = lang.FnFunc0(func() any {
+			var tmp1 any
+			{ // let
+				// let binding "parser"
+				var v2 any = nil
+				_ = v2
+				tmp3 := aotExternalFn21(v2, "U")
+				tmp4 := aotExternalFn32(v2, int64(8), int64(8), closed294)
+				tmp5 := aotExternalFn9(v2, tmp3, tmp4)
+				tmp1 = tmp5
+			} // end let
+			return tmp1
+		})
+		closed23 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -6830,7 +6912,7 @@ func LoadNS() {
 					tmp8 := aotKeywordSite126.Get(kw_pos, v3, nil)
 					tmp9 := lang.DerefValue(tmp8)
 					tmp10 := aotExternalFn45(tmp7, tmp9)
-					tmp11 := lang.Equals(tmp10, closed278)
+					tmp11 := lang.Equals(tmp10, closed295)
 					if tmp11 {
 						tmp12 := aotKeywordSite127.Get(kw_pos, v3, nil)
 						tmp13 := aotKeywordSite128.Get(kw_pos, v3, nil)
@@ -6849,7 +6931,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed23 = tmp1
+		closed24 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6864,7 +6946,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed89 = lang.NewDelay(tmp0)
+		closed90 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6875,10 +6957,9 @@ func LoadNS() {
 				var v2 any = nil
 				_ = v2
 				tmp3 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_esc_char)
-				tmp4 := lang.NewVector(int64(9), int64(9), int64(32), int64(33), int64(35), int64(91), int64(93), int64(1114111))
-				tmp5 := aotExternalFn42(v2, tmp4)
-				tmp6 := aotExternalFn11(v2, tmp3, tmp5)
-				tmp1 = tmp6
+				tmp4 := aotExternalFn42(v2, closed229)
+				tmp5 := aotExternalFn11(v2, tmp3, tmp4)
+				tmp1 = tmp5
 			} // end let
 			return tmp1
 		})
@@ -6899,7 +6980,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed101 = lang.NewDelay(tmp0)
+		closed102 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6917,7 +6998,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed102 = lang.NewDelay(tmp0)
+		closed103 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6935,7 +7016,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed114 = lang.NewDelay(tmp0)
+		closed116 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6953,7 +7034,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed119 = lang.NewDelay(tmp0)
+		closed121 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6973,7 +7054,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed126 = lang.NewDelay(tmp0)
+		closed128 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -6994,7 +7075,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed130 = lang.NewDelay(tmp0)
+		closed132 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7017,7 +7098,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed135 = lang.NewDelay(tmp0)
+		closed137 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7034,7 +7115,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed137 = lang.NewDelay(tmp0)
+		closed139 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7055,7 +7136,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed151 = lang.NewDelay(tmp0)
+		closed155 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7093,7 +7174,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed153 = lang.NewDelay(tmp0)
+		closed157 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7117,7 +7198,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed164 = lang.NewDelay(tmp0)
+		closed169 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7159,7 +7240,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed167 = lang.NewDelay(tmp0)
+		closed172 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -7176,14 +7257,14 @@ func LoadNS() {
 					var v6 any = tmp5
 					_ = v6
 					// let binding "end"
-					tmp7 := aotKeywordSite70.Get(kw_end, v3, nil)
+					tmp7 := aotKeywordSite73.Get(kw_end, v3, nil)
 					tmp8 := lang.DerefValue(tmp7)
 					tmp9 := lang.LongCastBoxed(tmp8)
 					var v10 any = tmp9
 					_ = v10
 					// let binding "doc"
 					tmp11 := aotExternalFn52(v3)
-					tmp12 := aotKeywordSite71.Get(kw_doc, tmp11, nil)
+					tmp12 := aotKeywordSite74.Get(kw_doc, tmp11, nil)
 					var v13 any = tmp12
 					_ = v13
 					// let binding "finish"
@@ -7193,9 +7274,9 @@ func LoadNS() {
 						_ = v15
 						v16 := p1
 						_ = v16
-						tmp17 := aotKeywordSite72.Get(kw_pos, v3, nil)
+						tmp17 := aotKeywordSite75.Get(kw_pos, v3, nil)
 						var tmp18 any
-						if lang.IsTruthy(closed251) {
+						if lang.IsTruthy(closed268) {
 							tmp18 = v15
 						} else {
 							tmp18 = v16
@@ -7209,13 +7290,13 @@ func LoadNS() {
 					var tmp16 any
 					{ // let
 						// let binding "commit"
-						tmp17 := aotKeywordSite73.Get(kw_pos, v3, nil)
+						tmp17 := aotKeywordSite76.Get(kw_pos, v3, nil)
 						tmp18 := lang.DerefValue(tmp17)
 						tmp19 := lang.LongCastBoxed(tmp18)
 						var v20 any = tmp19
 						_ = v20
 						// let binding "cur"
-						tmp21 := aotKeywordSite74.Get(kw_pos, v3, nil)
+						tmp21 := aotKeywordSite77.Get(kw_pos, v3, nil)
 						tmp22 := lang.DerefValue(tmp21)
 						tmp23 := lang.LongCastBoxed(tmp22)
 						var v24 any = tmp23
@@ -7316,7 +7397,7 @@ func LoadNS() {
 												tmp40 = int64(0)
 											} else {
 												var tmp42 any
-												tmp43 := aotExternalFn51(v39, closed252, closed244)
+												tmp43 := aotExternalFn51(v39, closed269, closed260)
 												if lang.IsTruthy(tmp43) {
 													tmp42 = int64(2)
 												} else {
@@ -7331,7 +7412,7 @@ func LoadNS() {
 														if lang.IsTruthy(v47) {
 															tmp49 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_range_DASH_run_QMARK_)
 															tmp50 := lang.Numbers.Inc(v35)
-															tmp51 := lang.Apply6(tmp49, v6, tmp50, int64(2), v10, closed253, closed254)
+															tmp51 := lang.Apply6(tmp49, v6, tmp50, int64(2), v10, closed270, closed271)
 															tmp48 = tmp51
 														} else {
 															tmp48 = v47
@@ -7352,7 +7433,7 @@ func LoadNS() {
 															if lang.IsTruthy(v49) {
 																tmp51 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_range_DASH_run_QMARK_)
 																tmp52 := lang.Numbers.Inc(v35)
-																tmp53 := lang.Apply6(tmp51, v6, tmp52, int64(4), v10, closed253, closed254)
+																tmp53 := lang.Apply6(tmp51, v6, tmp52, int64(4), v10, closed270, closed271)
 																tmp50 = tmp53
 															} else {
 																tmp50 = v49
@@ -7373,7 +7454,7 @@ func LoadNS() {
 																if lang.IsTruthy(v51) {
 																	tmp53 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_range_DASH_run_QMARK_)
 																	tmp54 := lang.Numbers.Inc(v35)
-																	tmp55 := lang.Apply6(tmp53, v6, tmp54, int64(8), v10, closed253, closed254)
+																	tmp55 := lang.Apply6(tmp53, v6, tmp54, int64(8), v10, closed270, closed271)
 																	tmp52 = tmp55
 																} else {
 																	tmp52 = v51
@@ -7421,7 +7502,7 @@ func LoadNS() {
 										tmp31 = tmp33
 									} else {
 										var tmp34 any
-										tmp35 := aotExternalFn51(v30, closed255, closed219)
+										tmp35 := aotExternalFn51(v30, closed272, closed232)
 										if lang.IsTruthy(tmp35) {
 											var tmp36 any
 											{ // let
@@ -7433,7 +7514,7 @@ func LoadNS() {
 												var tmp40 any
 												{ // let
 													// let binding "or__0__auto__"
-													var v41 any = closed251
+													var v41 any = closed268
 													_ = v41
 													var tmp42 any
 													if lang.IsTruthy(v41) {
@@ -7497,7 +7578,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed176 = tmp1
+		closed182 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7513,7 +7594,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed179 = lang.NewDelay(tmp0)
+		closed185 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7543,7 +7624,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed185 = lang.NewDelay(tmp0)
+		closed191 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -7564,7 +7645,7 @@ func LoadNS() {
 					tmp10 := aotKeywordSite101.Get(kw_doc, tmp9, nil)
 					tmp11 := aotKeywordSite102.Get(kw_pos, v3, nil)
 					tmp12 := lang.DerefValue(tmp11)
-					tmp13 := lang.Apply6(tmp5, tmp6, tmp8, tmp10, closed267, closed239, tmp12)
+					tmp13 := lang.Apply6(tmp5, tmp6, tmp8, tmp10, closed283, closed256, tmp12)
 					var v14 any = tmp13
 					_ = v14
 					var tmp15 any
@@ -7590,7 +7671,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed189 = tmp1
+		closed195 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7609,7 +7690,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed192 = lang.NewDelay(tmp0)
+		closed198 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7627,7 +7708,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed194 = lang.NewDelay(tmp0)
+		closed200 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc1
@@ -7663,7 +7744,7 @@ func LoadNS() {
 						_ = v16
 						tmp17 := aotKeywordSite109.Get(kw_pos, v3, nil)
 						var tmp18 any
-						if lang.IsTruthy(closed256) {
+						if lang.IsTruthy(closed273) {
 							tmp18 = v15
 						} else {
 							tmp18 = v16
@@ -7784,7 +7865,7 @@ func LoadNS() {
 												tmp40 = int64(0)
 											} else {
 												var tmp42 any
-												tmp43 := aotExternalFn51(v39, closed269, closed244)
+												tmp43 := aotExternalFn51(v39, closed285, closed260)
 												if lang.IsTruthy(tmp43) {
 													tmp42 = int64(2)
 												} else {
@@ -7799,7 +7880,7 @@ func LoadNS() {
 														if lang.IsTruthy(v47) {
 															tmp49 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_range_DASH_run_QMARK_)
 															tmp50 := lang.Numbers.Inc(v35)
-															tmp51 := lang.Apply6(tmp49, v6, tmp50, int64(2), v10, closed270, closed254)
+															tmp51 := lang.Apply6(tmp49, v6, tmp50, int64(2), v10, closed286, closed271)
 															tmp48 = tmp51
 														} else {
 															tmp48 = v47
@@ -7820,7 +7901,7 @@ func LoadNS() {
 															if lang.IsTruthy(v49) {
 																tmp51 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_range_DASH_run_QMARK_)
 																tmp52 := lang.Numbers.Inc(v35)
-																tmp53 := lang.Apply6(tmp51, v6, tmp52, int64(4), v10, closed270, closed254)
+																tmp53 := lang.Apply6(tmp51, v6, tmp52, int64(4), v10, closed286, closed271)
 																tmp50 = tmp53
 															} else {
 																tmp50 = v49
@@ -7841,7 +7922,7 @@ func LoadNS() {
 																if lang.IsTruthy(v51) {
 																	tmp53 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_range_DASH_run_QMARK_)
 																	tmp54 := lang.Numbers.Inc(v35)
-																	tmp55 := lang.Apply6(tmp53, v6, tmp54, int64(8), v10, closed270, closed254)
+																	tmp55 := lang.Apply6(tmp53, v6, tmp54, int64(8), v10, closed286, closed271)
 																	tmp52 = tmp55
 																} else {
 																	tmp52 = v51
@@ -7889,7 +7970,7 @@ func LoadNS() {
 										tmp31 = tmp33
 									} else {
 										var tmp34 any
-										tmp35 := aotExternalFn51(v30, closed271, closed219)
+										tmp35 := aotExternalFn51(v30, closed287, closed232)
 										if lang.IsTruthy(tmp35) {
 											var tmp36 any
 											{ // let
@@ -7901,7 +7982,7 @@ func LoadNS() {
 												var tmp40 any
 												{ // let
 													// let binding "or__0__auto__"
-													var v41 any = closed256
+													var v41 any = closed273
 													_ = v41
 													var tmp42 any
 													if lang.IsTruthy(v41) {
@@ -7965,7 +8046,7 @@ func LoadNS() {
 			v2 = tmp0
 			_ = v2
 		}
-		closed195 = tmp1
+		closed201 = tmp1
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -7982,7 +8063,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed199 = lang.NewDelay(tmp0)
+		closed205 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8001,7 +8082,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed201 = lang.NewDelay(tmp0)
+		closed207 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8018,7 +8099,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed208 = lang.NewDelay(tmp0)
+		closed214 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8036,7 +8117,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed209 = lang.NewDelay(tmp0)
+		closed215 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8053,7 +8134,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed211 = lang.NewDelay(tmp0)
+		closed217 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8072,7 +8153,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed216 = lang.NewDelay(tmp0)
+		closed222 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8089,7 +8170,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed26 = lang.NewDelay(tmp0)
+		closed27 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8107,7 +8188,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed27 = lang.NewDelay(tmp0)
+		closed28 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8125,7 +8206,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed29 = lang.NewDelay(tmp0)
+		closed30 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8143,7 +8224,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed32 = lang.NewDelay(tmp0)
+		closed33 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8160,7 +8241,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed36 = lang.NewDelay(tmp0)
+		closed37 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8176,7 +8257,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed40 = lang.NewDelay(tmp0)
+		closed41 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8192,7 +8273,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed41 = lang.NewDelay(tmp0)
+		closed42 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8213,7 +8294,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed56 = lang.NewDelay(tmp0)
+		closed57 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8224,14 +8305,13 @@ func LoadNS() {
 				var v2 any = nil
 				_ = v2
 				tmp3 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_quoted_quote)
-				tmp4 := lang.NewVector(int64(9), int64(9), int64(32), int64(38), int64(40), int64(1114111))
-				tmp5 := aotExternalFn42(v2, tmp4)
-				tmp6 := aotExternalFn11(v2, tmp3, tmp5)
-				tmp1 = tmp6
+				tmp4 := aotExternalFn42(v2, closed305)
+				tmp5 := aotExternalFn11(v2, tmp3, tmp4)
+				tmp1 = tmp5
 			} // end let
 			return tmp1
 		})
-		closed59 = lang.NewDelay(tmp0)
+		closed60 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8246,7 +8326,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed61 = lang.NewDelay(tmp0)
+		closed62 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8263,7 +8343,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed73 = lang.NewDelay(tmp0)
+		closed74 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8273,16 +8353,15 @@ func LoadNS() {
 				// let binding "parser"
 				var v2 any = nil
 				_ = v2
-				tmp3 := lang.NewVector(int64(65279), int64(65279))
-				tmp4 := aotExternalFn32(v2, int64(0), int64(1), tmp3)
-				tmp5 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_comment)
-				tmp6 := aotExternalFn20(v2, int64(0), nil, tmp5)
-				tmp7 := aotExternalFn9(v2, tmp4, tmp6)
-				tmp1 = tmp7
+				tmp3 := aotExternalFn32(v2, int64(0), int64(1), closed310)
+				tmp4 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_comment)
+				tmp5 := aotExternalFn20(v2, int64(0), nil, tmp4)
+				tmp6 := aotExternalFn9(v2, tmp3, tmp5)
+				tmp1 = tmp6
 			} // end let
 			return tmp1
 		})
-		closed74 = lang.NewDelay(tmp0)
+		closed75 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8297,7 +8376,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed76 = lang.NewDelay(tmp0)
+		closed77 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8320,7 +8399,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed80 = lang.NewDelay(tmp0)
+		closed81 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8342,7 +8421,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed81 = lang.NewDelay(tmp0)
+		closed82 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8357,7 +8436,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed84 = lang.NewDelay(tmp0)
+		closed85 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8374,7 +8453,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed85 = lang.NewDelay(tmp0)
+		closed86 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8389,7 +8468,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed86 = lang.NewDelay(tmp0)
+		closed87 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8410,7 +8489,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed93 = lang.NewDelay(tmp0)
+		closed94 = lang.NewDelay(tmp0)
 	}
 	{
 		var tmp0 lang.FnFunc0
@@ -8425,7 +8504,7 @@ func LoadNS() {
 			} // end let
 			return tmp1
 		})
-		closed94 = lang.NewDelay(tmp0)
+		closed95 = lang.NewDelay(tmp0)
 	}
 	// PRODUCTIONS
 	{
@@ -9111,10 +9190,9 @@ func LoadNS() {
 					if lang.IsTruthy(v45) {
 						tmp46 = v45
 					} else {
-						tmp47 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp48 := aotExternalFn16(v38, v39, tmp47)
-						tmp49 := aotExternalFn14(closed19, v39, tmp48)
-						tmp46 = tmp49
+						tmp47 := aotExternalFn16(v38, v39, closed20)
+						tmp48 := aotExternalFn14(closed19, v39, tmp47)
+						tmp46 = tmp48
 					}
 					tmp43 = tmp46
 				} // end let
@@ -9139,7 +9217,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp41
-				tmp44 := lang.Apply1(closed20, v40)
+				tmp44 := lang.Apply1(closed21, v40)
 				return tmp44
 			})
 			tmp38 = tmp37.WithMeta(aotKeywordMapNew2("ns_hex_digit", "ns_hex_digit", int64(1), nil, true))
@@ -9190,7 +9268,7 @@ func LoadNS() {
 						var tmp54 any
 						{ // let
 							// let binding "or__0__auto__"
-							tmp55 := aotExternalFn1(closed21, v43, v48)
+							tmp55 := aotExternalFn1(closed22, v43, v48)
 							var v56 any = tmp55
 							_ = v56
 							var tmp57 any
@@ -9206,7 +9284,7 @@ func LoadNS() {
 								tmp64 := aotExternalFn9(v42, tmp60, tmp63)
 								tmp65 := aotExternalFn8(v42, int64(1), nil, tmp64)
 								tmp66 := aotExternalFn18(v42, tmp65)
-								tmp67 := aotExternalFn2(closed21, v43, v48, tmp66)
+								tmp67 := aotExternalFn2(closed22, v43, v48, tmp66)
 								tmp57 = tmp67
 							}
 							tmp54 = tmp57
@@ -9238,7 +9316,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp45
-				tmp48 := lang.DerefValue(closed22)
+				tmp48 := lang.DerefValue(closed23)
 				return tmp48
 			})
 			tmp42 = tmp41.WithMeta(aotKeywordMapNew0("ns_esc_32_bit", "ns_esc_32_bit", int64(1), nil))
@@ -9260,7 +9338,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp47
-				tmp50 := lang.Apply1(closed23, v46)
+				tmp50 := lang.Apply1(closed24, v46)
 				return tmp50
 			})
 			tmp44 = tmp43.WithMeta(aotKeywordMapNew2("c_directive", "c_directive", int64(1), nil, true))
@@ -9287,7 +9365,7 @@ func LoadNS() {
 				var tmp53 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp54 := aotExternalFn13(closed24, v49)
+					tmp54 := aotExternalFn13(closed25, v49)
 					var v55 any = tmp54
 					_ = v55
 					var tmp56 any
@@ -9296,7 +9374,7 @@ func LoadNS() {
 					} else {
 						tmp57 := lang.Numbers.IsPos(v49)
 						tmp58 := aotExternalFn19(v48, tmp57)
-						tmp59 := aotExternalFn14(closed24, v49, tmp58)
+						tmp59 := aotExternalFn14(closed25, v49, tmp58)
 						tmp56 = tmp59
 					}
 					tmp53 = tmp56
@@ -9329,7 +9407,7 @@ func LoadNS() {
 				var tmp56 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp57 := aotExternalFn1(closed25, v51, v52)
+					tmp57 := aotExternalFn1(closed26, v51, v52)
 					var v58 any = tmp57
 					_ = v58
 					var tmp59 any
@@ -9351,7 +9429,7 @@ func LoadNS() {
 						tmp72 := aotExternalFn7(v50, tmp65, tmp68, tmp71)
 						tmp73 := aotExternalFn20(v50, int64(0), int64(1), tmp72)
 						tmp74 := aotExternalFn7(v50, tmp61, tmp64, tmp73)
-						tmp75 := aotExternalFn2(closed25, v51, v52, tmp74)
+						tmp75 := aotExternalFn2(closed26, v51, v52, tmp74)
 						tmp59 = tmp75
 					}
 					tmp56 = tmp59
@@ -9377,7 +9455,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp53
-				tmp56 := lang.DerefValue(closed26)
+				tmp56 := lang.DerefValue(closed27)
 				return tmp56
 			})
 			tmp50 = tmp49.WithMeta(aotKeywordMapNew0("ns_tag_prefix", "ns_tag_prefix", int64(65), nil))
@@ -9399,7 +9477,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp55
-				tmp58 := lang.DerefValue(closed27)
+				tmp58 := lang.DerefValue(closed28)
 				return tmp58
 			})
 			tmp52 = tmp51.WithMeta(aotKeywordMapNew0("ns_tag_char", "ns_tag_char", int64(1), nil))
@@ -9426,7 +9504,7 @@ func LoadNS() {
 				var tmp61 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp62 := aotExternalFn13(closed28, v57)
+					tmp62 := aotExternalFn13(closed29, v57)
 					var v63 any = tmp62
 					_ = v63
 					var tmp64 any
@@ -9441,7 +9519,7 @@ func LoadNS() {
 						tmp70 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_comment)
 						tmp71 := aotExternalFn8(v56, int64(0), nil, tmp70)
 						tmp72 := lang.Apply5(tmp65, v56, tmp67, tmp68, tmp69, tmp71)
-						tmp73 := aotExternalFn14(closed28, v57, tmp72)
+						tmp73 := aotExternalFn14(closed29, v57, tmp72)
 						tmp64 = tmp73
 					}
 					tmp61 = tmp64
@@ -9467,7 +9545,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp59
-				tmp62 := lang.DerefValue(closed29)
+				tmp62 := lang.DerefValue(closed30)
 				return tmp62
 			})
 			tmp56 = tmp55.WithMeta(aotKeywordMapNew0("l_directive_document", "l_directive_document", int64(1), nil))
@@ -9496,7 +9574,7 @@ func LoadNS() {
 				var tmp66 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp67 := aotExternalFn1(closed30, v61, v62)
+					tmp67 := aotExternalFn1(closed31, v61, v62)
 					var v68 any = tmp67
 					_ = v68
 					var tmp69 any
@@ -9511,7 +9589,7 @@ func LoadNS() {
 						tmp75 := lang.NewVector(tmp74, v61)
 						tmp76 := lang.NewMap("block-key", tmp70, "flow-in", tmp72, "flow-key", tmp73, "flow-out", tmp75)
 						tmp77 := aotExternalFn3(v60, v62, tmp76)
-						tmp78 := aotExternalFn2(closed30, v61, v62, tmp77)
+						tmp78 := aotExternalFn2(closed31, v61, v62, tmp77)
 						tmp69 = tmp78
 					}
 					tmp66 = tmp69
@@ -9538,9 +9616,9 @@ func LoadNS() {
 				}
 				_ = tmp63
 				var tmp66 any
-				tmp67 := aotExternalFn15(v62, closed31)
+				tmp67 := aotExternalFn15(v62, closed32)
 				if lang.IsTruthy(tmp67) {
-					tmp68 := lang.DerefValue(closed32)
+					tmp68 := lang.DerefValue(closed33)
 					tmp66 = tmp68
 				} else {
 					tmp66 = false
@@ -9551,7 +9629,7 @@ func LoadNS() {
 			tmp62 = lang.FnFunc1(func(p0 any) any {
 				v63 := p0
 				_ = v63
-				tmp64 := aotExternalFn15(v63, closed31)
+				tmp64 := aotExternalFn15(v63, closed32)
 				return tmp64
 			})
 			tmp60 = tmp59.WithMeta(aotKeywordMapNew1("c_ns_tag_property", "c_ns_tag_property", int64(65), nil, tmp62))
@@ -9578,7 +9656,7 @@ func LoadNS() {
 				var tmp69 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp70 := aotExternalFn13(closed33, v65)
+					tmp70 := aotExternalFn13(closed34, v65)
 					var v71 any = tmp70
 					_ = v71
 					var tmp72 any
@@ -9592,7 +9670,7 @@ func LoadNS() {
 						tmp77 := lang.NewVector(tmp76, v65)
 						tmp78 := aotExternalFn20(v64, int64(0), int64(1), tmp77)
 						tmp79 := aotExternalFn9(v64, tmp75, tmp78)
-						tmp80 := aotExternalFn14(closed33, v65, tmp79)
+						tmp80 := aotExternalFn14(closed34, v65, tmp79)
 						tmp72 = tmp80
 					}
 					tmp69 = tmp72
@@ -9623,12 +9701,12 @@ func LoadNS() {
 				}
 				_ = tmp69
 				var tmp72 any
-				tmp73 := aotExternalFn22(v66, v67, closed34)
+				tmp73 := aotExternalFn22(v66, v67, closed35)
 				if lang.IsTruthy(tmp73) {
 					var tmp74 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp75 := aotExternalFn1(closed35, v67, v68)
+						tmp75 := aotExternalFn1(closed36, v67, v68)
 						var v76 any = tmp75
 						_ = v76
 						var tmp77 any
@@ -9642,7 +9720,7 @@ func LoadNS() {
 							tmp82 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_nb_ns_plain_in_line)
 							tmp83 := lang.NewVector(tmp82, v68)
 							tmp84 := aotExternalFn7(v66, tmp79, tmp81, tmp83)
-							tmp85 := aotExternalFn2(closed35, v67, v68, tmp84)
+							tmp85 := aotExternalFn2(closed36, v67, v68, tmp84)
 							tmp77 = tmp85
 						}
 						tmp74 = tmp77
@@ -9672,7 +9750,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp69
-				tmp72 := lang.DerefValue(closed36)
+				tmp72 := lang.DerefValue(closed37)
 				return tmp72
 			})
 			tmp66 = tmp65.WithMeta(aotKeywordMapNew0("ns_single_char", "ns_single_char", int64(1), nil))
@@ -9697,12 +9775,12 @@ func LoadNS() {
 				}
 				_ = tmp72
 				var tmp75 any
-				tmp76 := aotExternalFn15(v70, closed37)
+				tmp76 := aotExternalFn15(v70, closed38)
 				if lang.IsTruthy(tmp76) {
 					var tmp77 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp78 := aotExternalFn13(closed38, v71)
+						tmp78 := aotExternalFn13(closed39, v71)
 						var v79 any = tmp78
 						_ = v79
 						var tmp80 any
@@ -9715,7 +9793,7 @@ func LoadNS() {
 							tmp84 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_indented)
 							tmp85 := lang.NewVector(tmp84, v71, "block-in")
 							tmp86 := aotExternalFn7(v70, tmp81, tmp83, tmp85)
-							tmp87 := aotExternalFn14(closed38, v71, tmp86)
+							tmp87 := aotExternalFn14(closed39, v71, tmp86)
 							tmp80 = tmp87
 						}
 						tmp77 = tmp80
@@ -9730,7 +9808,7 @@ func LoadNS() {
 			tmp70 = lang.FnFunc1(func(p0 any) any {
 				v71 := p0
 				_ = v71
-				tmp72 := aotExternalFn15(v71, closed37)
+				tmp72 := aotExternalFn15(v71, closed38)
 				return tmp72
 			})
 			tmp68 = tmp67.WithMeta(aotKeywordMapNew1("c_l_block_seq_entry", "c_l_block_seq_entry", int64(1), nil, tmp70))
@@ -9752,7 +9830,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp73
-				tmp76 := lang.Apply1(closed39, v72)
+				tmp76 := lang.Apply1(closed40, v72)
 				return tmp76
 			})
 			tmp70 = tmp69.WithMeta(aotKeywordMapNew2("ns_esc_null", "ns_esc_null", int64(1), nil, true))
@@ -9774,7 +9852,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp75
-				tmp78 := lang.DerefValue(closed40)
+				tmp78 := lang.DerefValue(closed41)
 				return tmp78
 			})
 			tmp72 = tmp71.WithMeta(aotKeywordMapNew0("ns_anchor_name", "ns_anchor_name", int64(1), nil))
@@ -9796,7 +9874,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp77
-				tmp80 := lang.DerefValue(closed41)
+				tmp80 := lang.DerefValue(closed42)
 				return tmp80
 			})
 			tmp74 = tmp73.WithMeta(aotKeywordMapNew0("ns_directive_parameter", "ns_directive_parameter", int64(1), nil))
@@ -9823,7 +9901,7 @@ func LoadNS() {
 				var tmp83 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp84 := aotExternalFn13(closed42, v79)
+					tmp84 := aotExternalFn13(closed43, v79)
 					var v85 any = tmp84
 					_ = v85
 					var tmp86 any
@@ -9838,7 +9916,7 @@ func LoadNS() {
 						tmp92 := aotExternalFn9(v78, tmp89, tmp91)
 						tmp93 := aotExternalFn8(v78, int64(0), nil, tmp92)
 						tmp94 := aotExternalFn9(v78, tmp88, tmp93)
-						tmp95 := aotExternalFn14(closed42, v79, tmp94)
+						tmp95 := aotExternalFn14(closed43, v79, tmp94)
 						tmp86 = tmp95
 					}
 					tmp83 = tmp86
@@ -9869,7 +9947,7 @@ func LoadNS() {
 				var tmp85 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp86 := aotExternalFn13(closed43, v81)
+					tmp86 := aotExternalFn13(closed44, v81)
 					var v87 any = tmp86
 					_ = v87
 					var tmp88 any
@@ -9887,7 +9965,7 @@ func LoadNS() {
 						tmp97 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_flow_line_prefix)
 						tmp98 := lang.NewVector(tmp97, v81)
 						tmp99 := lang.Apply6(tmp89, v80, tmp91, tmp92, tmp93, tmp96, tmp98)
-						tmp100 := aotExternalFn14(closed43, v81, tmp99)
+						tmp100 := aotExternalFn14(closed44, v81, tmp99)
 						tmp88 = tmp100
 					}
 					tmp85 = tmp88
@@ -9941,7 +10019,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp85
-				tmp88 := lang.Apply1(closed44, v84)
+				tmp88 := lang.Apply1(closed45, v84)
 				return tmp88
 			})
 			tmp82 = tmp81.WithMeta(aotKeywordMapNew2("s_tab", "s_tab", int64(1), nil, true))
@@ -9963,7 +10041,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp87
-				tmp90 := lang.Apply1(closed45, v86)
+				tmp90 := lang.Apply1(closed46, v86)
 				return tmp90
 			})
 			tmp84 = tmp83.WithMeta(aotKeywordMapNew2("ns_esc_space", "ns_esc_space", int64(1), nil, true))
@@ -9990,7 +10068,7 @@ func LoadNS() {
 				var tmp93 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp94 := aotExternalFn13(closed46, v89)
+					tmp94 := aotExternalFn13(closed47, v89)
 					var v95 any = tmp94
 					_ = v95
 					var tmp96 any
@@ -10006,7 +10084,7 @@ func LoadNS() {
 						tmp103 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_indented)
 						tmp104 := lang.NewVector(tmp103, v89, "block-out")
 						tmp105 := aotExternalFn7(v88, tmp97, tmp102, tmp104)
-						tmp106 := aotExternalFn14(closed46, v89, tmp105)
+						tmp106 := aotExternalFn14(closed47, v89, tmp105)
 						tmp96 = tmp106
 					}
 					tmp93 = tmp96
@@ -10037,7 +10115,7 @@ func LoadNS() {
 				var tmp95 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp96 := aotExternalFn13(closed47, v91)
+					tmp96 := aotExternalFn13(closed48, v91)
 					var v97 any = tmp96
 					_ = v97
 					var tmp98 any
@@ -10047,7 +10125,7 @@ func LoadNS() {
 						tmp99 := lang.Numbers.IsNeg(v91)
 						tmp100 := !lang.IsTruthy(tmp99)
 						tmp101 := aotExternalFn19(v90, tmp100)
-						tmp102 := aotExternalFn14(closed47, v91, tmp101)
+						tmp102 := aotExternalFn14(closed48, v91, tmp101)
 						tmp98 = tmp102
 					}
 					tmp95 = tmp98
@@ -10073,7 +10151,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp93
-				tmp96 := lang.Apply1(closed48, v92)
+				tmp96 := lang.Apply1(closed49, v92)
 				return tmp96
 			})
 			tmp90 = tmp89.WithMeta(aotKeywordMapNew2("c_primary_tag_handle", "c_primary_tag_handle", int64(1), nil, true))
@@ -10095,7 +10173,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp95
-				tmp98 := lang.Apply1(closed49, v94)
+				tmp98 := lang.Apply1(closed50, v94)
 				return tmp98
 			})
 			tmp92 = tmp91.WithMeta(aotKeywordMapNew2("c_comment", "c_comment", int64(1), nil, true))
@@ -10117,7 +10195,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp97
-				tmp100 := lang.Apply1(closed50, v96)
+				tmp100 := lang.Apply1(closed51, v96)
 				return tmp100
 			})
 			tmp94 = tmp93.WithMeta(aotKeywordMapNew2("c_indicator", "c_indicator", int64(1), nil, true))
@@ -10142,12 +10220,12 @@ func LoadNS() {
 				}
 				_ = tmp100
 				var tmp103 any
-				tmp104 := aotExternalFn15(v98, closed51)
+				tmp104 := aotExternalFn15(v98, closed52)
 				if lang.IsTruthy(tmp104) {
 					var tmp105 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp106 := aotExternalFn13(closed52, v99)
+						tmp106 := aotExternalFn13(closed53, v99)
 						var v107 any = tmp106
 						_ = v107
 						var tmp108 any
@@ -10161,7 +10239,7 @@ func LoadNS() {
 							tmp113 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 							tmp114 := aotExternalFn11(v98, tmp112, tmp113)
 							tmp115 := aotExternalFn9(v98, tmp110, tmp114)
-							tmp116 := aotExternalFn14(closed52, v99, tmp115)
+							tmp116 := aotExternalFn14(closed53, v99, tmp115)
 							tmp108 = tmp116
 						}
 						tmp105 = tmp108
@@ -10176,7 +10254,7 @@ func LoadNS() {
 			tmp98 = lang.FnFunc1(func(p0 any) any {
 				v99 := p0
 				_ = v99
-				tmp100 := aotExternalFn15(v99, closed51)
+				tmp100 := aotExternalFn15(v99, closed52)
 				return tmp100
 			})
 			tmp96 = tmp95.WithMeta(aotKeywordMapNew1("c_l_block_map_explicit_entry", "c_l_block_map_explicit_entry", int64(65), nil, tmp98))
@@ -10203,7 +10281,7 @@ func LoadNS() {
 				var tmp105 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp106 := aotExternalFn13(closed53, v101)
+					tmp106 := aotExternalFn13(closed54, v101)
 					var v107 any = tmp106
 					_ = v107
 					var tmp108 any
@@ -10225,7 +10303,7 @@ func LoadNS() {
 						tmp121 := aotExternalFn23(v100, "=", tmp120)
 						tmp122 := aotExternalFn9(v100, tmp118, tmp121)
 						tmp123 := aotExternalFn10(v100, tmp113, tmp117, tmp122)
-						tmp124 := aotExternalFn14(closed53, v101, tmp123)
+						tmp124 := aotExternalFn14(closed54, v101, tmp123)
 						tmp108 = tmp124
 					}
 					tmp105 = tmp108
@@ -10256,7 +10334,7 @@ func LoadNS() {
 				var tmp107 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp108 := aotExternalFn13(closed54, v103)
+					tmp108 := aotExternalFn13(closed55, v103)
 					var v109 any = tmp108
 					_ = v109
 					var tmp110 any
@@ -10272,7 +10350,7 @@ func LoadNS() {
 						tmp117 := aotExternalFn30(v102)
 						tmp118 := lang.NewVector(tmp114, tmp116, tmp117)
 						tmp119 := aotExternalFn7(v102, tmp111, tmp113, tmp118)
-						tmp120 := aotExternalFn14(closed54, v103, tmp119)
+						tmp120 := aotExternalFn14(closed55, v103, tmp119)
 						tmp110 = tmp120
 					}
 					tmp107 = tmp110
@@ -10298,7 +10376,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp105
-				tmp108 := lang.Apply1(closed55, v104)
+				tmp108 := lang.Apply1(closed56, v104)
 				return tmp108
 			})
 			tmp102 = tmp101.WithMeta(aotKeywordMapNew2("ns_esc_escape", "ns_esc_escape", int64(1), nil, true))
@@ -10320,7 +10398,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp107
-				tmp110 := lang.DerefValue(closed56)
+				tmp110 := lang.DerefValue(closed57)
 				return tmp110
 			})
 			tmp104 = tmp103.WithMeta(aotKeywordMapNew0("l_directive", "l_directive", int64(1), nil))
@@ -10347,7 +10425,7 @@ func LoadNS() {
 				var tmp113 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp114 := aotExternalFn13(closed57, v109)
+					tmp114 := aotExternalFn13(closed58, v109)
 					var v115 any = tmp114
 					_ = v115
 					var tmp116 any
@@ -10359,7 +10437,7 @@ func LoadNS() {
 						tmp119 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_nb_ns_plain_in_line)
 						tmp120 := lang.NewVector(tmp119, v109)
 						tmp121 := aotExternalFn9(v108, tmp118, tmp120)
-						tmp122 := aotExternalFn14(closed57, v109, tmp121)
+						tmp122 := aotExternalFn14(closed58, v109, tmp121)
 						tmp116 = tmp122
 					}
 					tmp113 = tmp116
@@ -10392,7 +10470,7 @@ func LoadNS() {
 				var tmp116 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp117 := aotExternalFn1(closed58, v111, v112)
+					tmp117 := aotExternalFn1(closed59, v111, v112)
 					var v118 any = tmp117
 					_ = v118
 					var tmp119 any
@@ -10406,7 +10484,7 @@ func LoadNS() {
 						tmp124 := aotExternalFn11(v110, tmp121, tmp123)
 						tmp125 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_b_as_line_feed)
 						tmp126 := aotExternalFn9(v110, tmp124, tmp125)
-						tmp127 := aotExternalFn2(closed58, v111, v112, tmp126)
+						tmp127 := aotExternalFn2(closed59, v111, v112, tmp126)
 						tmp119 = tmp127
 					}
 					tmp116 = tmp119
@@ -10432,7 +10510,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp113
-				tmp116 := lang.DerefValue(closed59)
+				tmp116 := lang.DerefValue(closed60)
 				return tmp116
 			})
 			tmp110 = tmp109.WithMeta(aotKeywordMapNew0("nb_single_char", "nb_single_char", int64(1), nil))
@@ -10459,7 +10537,7 @@ func LoadNS() {
 				var tmp119 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp120 := aotExternalFn13(closed60, v115)
+					tmp120 := aotExternalFn13(closed61, v115)
 					var v121 any = tmp120
 					_ = v121
 					var tmp122 any
@@ -10477,7 +10555,7 @@ func LoadNS() {
 						tmp131 := aotExternalFn11(v114, tmp129, tmp130)
 						tmp132 := lang.NewMap("clip", tmp125, "keep", tmp128, "strip", tmp131)
 						tmp133 := aotExternalFn3(v114, v115, tmp132)
-						tmp134 := aotExternalFn14(closed60, v115, tmp133)
+						tmp134 := aotExternalFn14(closed61, v115, tmp133)
 						tmp122 = tmp134
 					}
 					tmp119 = tmp122
@@ -10503,7 +10581,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp117
-				tmp120 := lang.DerefValue(closed61)
+				tmp120 := lang.DerefValue(closed62)
 				return tmp120
 			})
 			tmp114 = tmp113.WithMeta(aotKeywordMapNew0("e_node", "e_node", int64(1), nil))
@@ -10525,7 +10603,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp119
-				tmp122 := lang.DerefValue(closed62)
+				tmp122 := lang.DerefValue(closed63)
 				return tmp122
 			})
 			tmp116 = tmp115.WithMeta(aotKeywordMapNew0("ns_yaml_version", "ns_yaml_version", int64(65), nil))
@@ -10547,7 +10625,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp121
-				tmp124 := lang.Apply1(closed63, v120)
+				tmp124 := lang.Apply1(closed64, v120)
 				return tmp124
 			})
 			tmp118 = tmp117.WithMeta(aotKeywordMapNew2("b_break", "b_break", int64(1), nil, true))
@@ -10569,7 +10647,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp123
-				tmp126 := lang.Apply1(closed64, v122)
+				tmp126 := lang.Apply1(closed65, v122)
 				return tmp126
 			})
 			tmp120 = tmp119.WithMeta(aotKeywordMapNew2("nb_ns_single_in_line", "nb_ns_single_in_line", int64(1), nil, true))
@@ -10598,7 +10676,7 @@ func LoadNS() {
 				var tmp130 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp131 := aotExternalFn1(closed65, v125, v126)
+					tmp131 := aotExternalFn1(closed66, v125, v126)
 					var v132 any = tmp131
 					_ = v132
 					var tmp133 any
@@ -10620,7 +10698,7 @@ func LoadNS() {
 						tmp146 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_flow_pair_entry)
 						tmp147 := lang.NewVector(tmp146, v125, v126)
 						tmp148 := aotExternalFn11(v124, tmp145, tmp147)
-						tmp149 := aotExternalFn2(closed65, v125, v126, tmp148)
+						tmp149 := aotExternalFn2(closed66, v125, v126, tmp148)
 						tmp133 = tmp149
 					}
 					tmp130 = tmp133
@@ -10653,7 +10731,7 @@ func LoadNS() {
 				var tmp132 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp133 := aotExternalFn1(closed66, v127, v128)
+					tmp133 := aotExternalFn1(closed67, v127, v128)
 					var v134 any = tmp133
 					_ = v134
 					var tmp135 any
@@ -10669,7 +10747,7 @@ func LoadNS() {
 						tmp142 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_chomped_empty)
 						tmp143 := lang.NewVector(tmp142, v127, v128)
 						tmp144 := aotExternalFn9(v126, tmp141, tmp143)
-						tmp145 := aotExternalFn2(closed66, v127, v128, tmp144)
+						tmp145 := aotExternalFn2(closed67, v127, v128, tmp144)
 						tmp135 = tmp145
 					}
 					tmp132 = tmp135
@@ -10702,7 +10780,7 @@ func LoadNS() {
 				var tmp134 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp135 := aotExternalFn1(closed67, v129, v130)
+					tmp135 := aotExternalFn1(closed68, v129, v130)
 					var v136 any = tmp135
 					_ = v136
 					var tmp137 any
@@ -10717,7 +10795,7 @@ func LoadNS() {
 						tmp143 := lang.NewVector(tmp142, v129)
 						tmp144 := lang.NewMap("block-key", tmp138, "flow-in", tmp140, "flow-key", tmp141, "flow-out", tmp143)
 						tmp145 := aotExternalFn3(v128, v130, tmp144)
-						tmp146 := aotExternalFn2(closed67, v129, v130, tmp145)
+						tmp146 := aotExternalFn2(closed68, v129, v130, tmp145)
 						tmp137 = tmp146
 					}
 					tmp134 = tmp137
@@ -10748,7 +10826,7 @@ func LoadNS() {
 				var tmp135 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp136 := aotExternalFn13(closed68, v131)
+					tmp136 := aotExternalFn13(closed69, v131)
 					var v137 any = tmp136
 					_ = v137
 					var tmp138 any
@@ -10760,7 +10838,7 @@ func LoadNS() {
 						tmp141 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_separate_in_line)
 						tmp142 := aotExternalFn8(v130, int64(0), int64(1), tmp141)
 						tmp143 := aotExternalFn9(v130, tmp140, tmp142)
-						tmp144 := aotExternalFn14(closed68, v131, tmp143)
+						tmp144 := aotExternalFn14(closed69, v131, tmp143)
 						tmp138 = tmp144
 					}
 					tmp135 = tmp138
@@ -10793,7 +10871,7 @@ func LoadNS() {
 				var tmp138 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp139 := aotExternalFn1(closed69, v133, v134)
+					tmp139 := aotExternalFn1(closed70, v133, v134)
 					var v140 any = tmp139
 					_ = v140
 					var tmp141 any
@@ -10804,7 +10882,7 @@ func LoadNS() {
 						tmp143 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_separate_value)
 						tmp144 := lang.NewVector(tmp143, v133, v134)
 						tmp145 := aotExternalFn9(v132, tmp142, tmp144)
-						tmp146 := aotExternalFn2(closed69, v133, v134, tmp145)
+						tmp146 := aotExternalFn2(closed70, v133, v134, tmp145)
 						tmp141 = tmp146
 					}
 					tmp138 = tmp141
@@ -10830,7 +10908,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp135
-				tmp138 := lang.Apply1(closed70, v134)
+				tmp138 := lang.Apply1(closed71, v134)
 				return tmp138
 			})
 			tmp132 = tmp131.WithMeta(aotKeywordMapNew2("s_separate_in_line", "s_separate_in_line", int64(1), nil, true))
@@ -10852,7 +10930,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp137
-				tmp140 := lang.DerefValue(closed71)
+				tmp140 := lang.DerefValue(closed72)
 				return tmp140
 			})
 			tmp134 = tmp133.WithMeta(aotKeywordMapNew0("ns_esc_8_bit", "ns_esc_8_bit", int64(1), nil))
@@ -10881,7 +10959,7 @@ func LoadNS() {
 				var tmp144 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp145 := aotExternalFn1(closed72, v139, v140)
+					tmp145 := aotExternalFn1(closed73, v139, v140)
 					var v146 any = tmp145
 					_ = v146
 					var tmp147 any
@@ -10895,7 +10973,7 @@ func LoadNS() {
 						tmp152 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_pair_json_key_entry)
 						tmp153 := lang.NewVector(tmp152, v139, v140)
 						tmp154 := aotExternalFn10(v138, tmp149, tmp151, tmp153)
-						tmp155 := aotExternalFn2(closed72, v139, v140, tmp154)
+						tmp155 := aotExternalFn2(closed73, v139, v140, tmp154)
 						tmp147 = tmp155
 					}
 					tmp144 = tmp147
@@ -10921,7 +10999,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp141
-				tmp144 := lang.DerefValue(closed73)
+				tmp144 := lang.DerefValue(closed74)
 				return tmp144
 			})
 			tmp138 = tmp137.WithMeta(aotKeywordMapNew0("ns_plain_safe_in", "ns_plain_safe_in", int64(1), nil))
@@ -10965,7 +11043,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp145
-				tmp148 := lang.DerefValue(closed74)
+				tmp148 := lang.DerefValue(closed75)
 				return tmp148
 			})
 			tmp142 = tmp141.WithMeta(aotKeywordMapNew0("l_document_prefix", "l_document_prefix", int64(1), nil))
@@ -10994,7 +11072,7 @@ func LoadNS() {
 				var tmp152 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp153 := aotExternalFn1(closed75, v147, v148)
+					tmp153 := aotExternalFn1(closed76, v147, v148)
 					var v154 any = tmp153
 					_ = v154
 					var tmp155 any
@@ -11011,7 +11089,7 @@ func LoadNS() {
 						tmp163 := lang.NewVector(tmp162, v147)
 						tmp164 := lang.NewMap("block-in", tmp157, "block-out", tmp159, "flow-in", tmp161, "flow-out", tmp163)
 						tmp165 := aotExternalFn3(v146, v148, tmp164)
-						tmp166 := aotExternalFn2(closed75, v147, v148, tmp165)
+						tmp166 := aotExternalFn2(closed76, v147, v148, tmp165)
 						tmp155 = tmp166
 					}
 					tmp152 = tmp155
@@ -11037,7 +11115,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp149
-				tmp152 := lang.DerefValue(closed76)
+				tmp152 := lang.DerefValue(closed77)
 				return tmp152
 			})
 			tmp146 = tmp145.WithMeta(aotKeywordMapNew0("ns_plain_safe_out", "ns_plain_safe_out", int64(1), nil))
@@ -11064,12 +11142,12 @@ func LoadNS() {
 				}
 				_ = tmp153
 				var tmp156 any
-				tmp157 := aotExternalFn15(v150, closed77)
+				tmp157 := aotExternalFn15(v150, closed78)
 				if lang.IsTruthy(tmp157) {
 					var tmp158 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp159 := aotExternalFn1(closed78, v151, v152)
+						tmp159 := aotExternalFn1(closed79, v151, v152)
 						var v160 any = tmp159
 						_ = v160
 						var tmp161 any
@@ -11086,7 +11164,7 @@ func LoadNS() {
 							tmp169 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_double_quoted)
 							tmp170 := lang.NewVector(tmp169, v151, v152)
 							tmp171 := lang.Apply5(tmp162, v150, tmp164, tmp166, tmp168, tmp170)
-							tmp172 := aotExternalFn2(closed78, v151, v152, tmp171)
+							tmp172 := aotExternalFn2(closed79, v151, v152, tmp171)
 							tmp161 = tmp172
 						}
 						tmp158 = tmp161
@@ -11101,7 +11179,7 @@ func LoadNS() {
 			tmp150 = lang.FnFunc1(func(p0 any) any {
 				v151 := p0
 				_ = v151
-				tmp152 := aotExternalFn15(v151, closed77)
+				tmp152 := aotExternalFn15(v151, closed78)
 				return tmp152
 			})
 			tmp148 = tmp147.WithMeta(aotKeywordMapNew1("c_flow_json_content", "c_flow_json_content", int64(7), int64(1), tmp150))
@@ -11128,7 +11206,7 @@ func LoadNS() {
 				var tmp157 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp158 := aotExternalFn13(closed79, v153)
+					tmp158 := aotExternalFn13(closed80, v153)
 					var v159 any = tmp158
 					_ = v159
 					var tmp160 any
@@ -11147,7 +11225,7 @@ func LoadNS() {
 						tmp170 := aotExternalFn7(v152, tmp163, tmp164, tmp169)
 						tmp171 := aotExternalFn8(v152, int64(0), int64(1), tmp170)
 						tmp172 := aotExternalFn9(v152, tmp162, tmp171)
-						tmp173 := aotExternalFn14(closed79, v153, tmp172)
+						tmp173 := aotExternalFn14(closed80, v153, tmp172)
 						tmp160 = tmp173
 					}
 					tmp157 = tmp160
@@ -11173,7 +11251,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp155
-				tmp158 := lang.DerefValue(closed80)
+				tmp158 := lang.DerefValue(closed81)
 				return tmp158
 			})
 			tmp152 = tmp151.WithMeta(aotKeywordMapNew0("c_forbidden", "c_forbidden", int64(1), nil))
@@ -11195,7 +11273,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp157
-				tmp160 := lang.DerefValue(closed81)
+				tmp160 := lang.DerefValue(closed82)
 				return tmp160
 			})
 			tmp154 = tmp153.WithMeta(aotKeywordMapNew0("ns_yaml_directive", "ns_yaml_directive", int64(1), nil))
@@ -11217,7 +11295,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp159
-				tmp162 := lang.Apply1(closed82, v158)
+				tmp162 := lang.Apply1(closed83, v158)
 				return tmp162
 			})
 			tmp156 = tmp155.WithMeta(aotKeywordMapNew2("ns_esc_slash", "ns_esc_slash", int64(1), nil, true))
@@ -11244,7 +11322,7 @@ func LoadNS() {
 				var tmp165 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp166 := aotExternalFn13(closed83, v161)
+					tmp166 := aotExternalFn13(closed84, v161)
 					var v167 any = tmp166
 					_ = v167
 					var tmp168 any
@@ -11263,7 +11341,7 @@ func LoadNS() {
 						tmp178 := aotExternalFn7(v160, tmp171, tmp172, tmp177)
 						tmp179 := aotExternalFn8(v160, int64(0), int64(1), tmp178)
 						tmp180 := aotExternalFn9(v160, tmp170, tmp179)
-						tmp181 := aotExternalFn14(closed83, v161, tmp180)
+						tmp181 := aotExternalFn14(closed84, v161, tmp180)
 						tmp168 = tmp181
 					}
 					tmp165 = tmp168
@@ -11289,7 +11367,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp163
-				tmp166 := lang.DerefValue(closed84)
+				tmp166 := lang.DerefValue(closed85)
 				return tmp166
 			})
 			tmp160 = tmp159.WithMeta(aotKeywordMapNew0("b_non_content", "b_non_content", int64(1), nil))
@@ -11311,7 +11389,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp165
-				tmp168 := lang.DerefValue(closed85)
+				tmp168 := lang.DerefValue(closed86)
 				return tmp168
 			})
 			tmp162 = tmp161.WithMeta(aotKeywordMapNew0("ns_double_char", "ns_double_char", int64(1), nil))
@@ -11333,7 +11411,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp167
-				tmp170 := lang.DerefValue(closed86)
+				tmp170 := lang.DerefValue(closed87)
 				return tmp170
 			})
 			tmp164 = tmp163.WithMeta(aotKeywordMapNew0("b_as_space", "b_as_space", int64(1), nil))
@@ -11355,7 +11433,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp169
-				tmp172 := lang.Apply1(closed87, v168)
+				tmp172 := lang.Apply1(closed88, v168)
 				return tmp172
 			})
 			tmp166 = tmp165.WithMeta(aotKeywordMapNew2("ns_esc_horizontal_tab", "ns_esc_horizontal_tab", int64(1), nil, true))
@@ -11384,7 +11462,7 @@ func LoadNS() {
 				var tmp176 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp177 := aotExternalFn1(closed88, v171, v172)
+					tmp177 := aotExternalFn1(closed89, v171, v172)
 					var v178 any = tmp177
 					_ = v178
 					var tmp179 any
@@ -11401,7 +11479,7 @@ func LoadNS() {
 						tmp187 := lang.NewVector(tmp186, v171, v172)
 						tmp188 := lang.NewMap("block-key", tmp181, "flow-in", tmp183, "flow-key", tmp185, "flow-out", tmp187)
 						tmp189 := aotExternalFn3(v170, v172, tmp188)
-						tmp190 := aotExternalFn2(closed88, v171, v172, tmp189)
+						tmp190 := aotExternalFn2(closed89, v171, v172, tmp189)
 						tmp179 = tmp190
 					}
 					tmp176 = tmp179
@@ -11427,7 +11505,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp173
-				tmp176 := lang.DerefValue(closed89)
+				tmp176 := lang.DerefValue(closed90)
 				return tmp176
 			})
 			tmp170 = tmp169.WithMeta(aotKeywordMapNew0("e_scalar", "e_scalar", int64(65), nil))
@@ -11454,7 +11532,7 @@ func LoadNS() {
 				var tmp179 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp180 := aotExternalFn13(closed90, v175)
+					tmp180 := aotExternalFn13(closed91, v175)
 					var v181 any = tmp180
 					_ = v181
 					var tmp182 any
@@ -11469,7 +11547,7 @@ func LoadNS() {
 						tmp188 := lang.NewVector(tmp186, tmp187, "flow-out")
 						tmp189 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_comments)
 						tmp190 := aotExternalFn7(v174, tmp185, tmp188, tmp189)
-						tmp191 := aotExternalFn14(closed90, v175, tmp190)
+						tmp191 := aotExternalFn14(closed91, v175, tmp190)
 						tmp182 = tmp191
 					}
 					tmp179 = tmp182
@@ -11495,7 +11573,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp177
-				tmp180 := lang.Apply1(closed91, v176)
+				tmp180 := lang.Apply1(closed92, v176)
 				return tmp180
 			})
 			tmp174 = tmp173.WithMeta(aotKeywordMapNew2("ns_esc_backspace", "ns_esc_backspace", int64(1), nil, true))
@@ -11517,7 +11595,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp179
-				tmp182 := lang.Apply1(closed92, v178)
+				tmp182 := lang.Apply1(closed93, v178)
 				return tmp182
 			})
 			tmp176 = tmp175.WithMeta(aotKeywordMapNew2("c_mapping_start", "c_mapping_start", int64(1), nil, true))
@@ -11539,7 +11617,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp181
-				tmp184 := lang.DerefValue(closed93)
+				tmp184 := lang.DerefValue(closed94)
 				return tmp184
 			})
 			tmp178 = tmp177.WithMeta(aotKeywordMapNew0("l_explicit_document", "l_explicit_document", int64(1), nil))
@@ -11561,7 +11639,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp183
-				tmp186 := lang.DerefValue(closed94)
+				tmp186 := lang.DerefValue(closed95)
 				return tmp186
 			})
 			tmp180 = tmp179.WithMeta(aotKeywordMapNew0("b_as_line_feed", "b_as_line_feed", int64(1), nil))
@@ -11583,7 +11661,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp185
-				tmp188 := lang.Apply1(closed95, v184)
+				tmp188 := lang.Apply1(closed96, v184)
 				return tmp188
 			})
 			tmp182 = tmp181.WithMeta(aotKeywordMapNew2("ns_esc_carriage_return", "ns_esc_carriage_return", int64(1), nil, true))
@@ -11605,7 +11683,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp187
-				tmp190 := lang.Apply1(closed96, v186)
+				tmp190 := lang.Apply1(closed97, v186)
 				return tmp190
 			})
 			tmp184 = tmp183.WithMeta(aotKeywordMapNew2("c_sequence_start", "c_sequence_start", int64(1), nil, true))
@@ -11632,7 +11710,7 @@ func LoadNS() {
 				var tmp193 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp194 := aotExternalFn13(closed97, v189)
+					tmp194 := aotExternalFn13(closed98, v189)
 					var v195 any = tmp194
 					_ = v195
 					var tmp196 any
@@ -11646,7 +11724,7 @@ func LoadNS() {
 						tmp201 := aotExternalFn8(v188, int64(0), nil, tmp200)
 						tmp202 := aotExternalFn11(v188, tmp199, tmp201)
 						tmp203 := aotExternalFn9(v188, tmp197, tmp202)
-						tmp204 := aotExternalFn14(closed97, v189, tmp203)
+						tmp204 := aotExternalFn14(closed98, v189, tmp203)
 						tmp196 = tmp204
 					}
 					tmp193 = tmp196
@@ -11672,7 +11750,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp191
-				tmp194 := lang.Apply1(closed98, v190)
+				tmp194 := lang.Apply1(closed99, v190)
 				return tmp194
 			})
 			tmp188 = tmp187.WithMeta(aotKeywordMapNew2("b_line_feed", "b_line_feed", int64(1), nil, true))
@@ -11701,7 +11779,7 @@ func LoadNS() {
 				var tmp198 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp199 := aotExternalFn1(closed99, v193, v194)
+					tmp199 := aotExternalFn1(closed100, v193, v194)
 					var v200 any = tmp199
 					_ = v200
 					var tmp201 any
@@ -11720,7 +11798,7 @@ func LoadNS() {
 						tmp211 := aotExternalFn20(v192, int64(0), int64(1), tmp210)
 						tmp212 := aotExternalFn21(v192, "}")
 						tmp213 := lang.Apply5(tmp202, v192, tmp203, tmp206, tmp211, tmp212)
-						tmp214 := aotExternalFn2(closed99, v193, v194, tmp213)
+						tmp214 := aotExternalFn2(closed100, v193, v194, tmp213)
 						tmp201 = tmp214
 					}
 					tmp198 = tmp201
@@ -11747,9 +11825,9 @@ func LoadNS() {
 				}
 				_ = tmp195
 				var tmp198 any
-				tmp199 := aotExternalFn15(v194, closed100)
+				tmp199 := aotExternalFn15(v194, closed101)
 				if lang.IsTruthy(tmp199) {
-					tmp200 := lang.DerefValue(closed101)
+					tmp200 := lang.DerefValue(closed102)
 					tmp198 = tmp200
 				} else {
 					tmp198 = false
@@ -11760,7 +11838,7 @@ func LoadNS() {
 			tmp194 = lang.FnFunc1(func(p0 any) any {
 				v195 := p0
 				_ = v195
-				tmp196 := aotExternalFn15(v195, closed100)
+				tmp196 := aotExternalFn15(v195, closed101)
 				return tmp196
 			})
 			tmp192 = tmp191.WithMeta(aotKeywordMapNew1("c_ns_alias_node", "c_ns_alias_node", int64(65), nil, tmp194))
@@ -11782,7 +11860,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp197
-				tmp200 := lang.DerefValue(closed102)
+				tmp200 := lang.DerefValue(closed103)
 				return tmp200
 			})
 			tmp194 = tmp193.WithMeta(aotKeywordMapNew0("l_any_document", "l_any_document", int64(1), nil))
@@ -11804,7 +11882,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp199
-				tmp202 := lang.DerefValue(closed103)
+				tmp202 := lang.DerefValue(closed104)
 				return tmp202
 			})
 			tmp196 = tmp195.WithMeta(aotKeywordMapNew0("c_chomping_indicator", "c_chomping_indicator", int64(1), nil))
@@ -11831,7 +11909,7 @@ func LoadNS() {
 				var tmp205 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp206 := aotExternalFn13(closed104, v201)
+					tmp206 := aotExternalFn13(closed105, v201)
 					var v207 any = tmp206
 					_ = v207
 					var tmp208 any
@@ -11842,11 +11920,10 @@ func LoadNS() {
 						tmp210 := lang.NewVector(tmp209, v201)
 						tmp211 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_white)
 						tmp212 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_chars_DASH_rep)
-						tmp213 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp214 := lang.Apply5(tmp212, v200, int64(0), nil, tmp213, "rep")
-						tmp215 := aotExternalFn7(v200, tmp210, tmp211, tmp214)
-						tmp216 := aotExternalFn14(closed104, v201, tmp215)
-						tmp208 = tmp216
+						tmp213 := lang.Apply5(tmp212, v200, int64(0), nil, closed106, "rep")
+						tmp214 := aotExternalFn7(v200, tmp210, tmp211, tmp213)
+						tmp215 := aotExternalFn14(closed105, v201, tmp214)
+						tmp208 = tmp215
 					}
 					tmp205 = tmp208
 				} // end let
@@ -11871,7 +11948,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp203
-				tmp206 := lang.Apply1(closed105, v202)
+				tmp206 := lang.Apply1(closed107, v202)
 				return tmp206
 			})
 			tmp200 = tmp199.WithMeta(aotKeywordMapNew2("c_mapping_key", "c_mapping_key", int64(1), nil, true))
@@ -11900,7 +11977,7 @@ func LoadNS() {
 				var tmp210 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp211 := aotExternalFn1(closed106, v205, v206)
+					tmp211 := aotExternalFn1(closed108, v205, v206)
 					var v212 any = tmp211
 					_ = v212
 					var tmp213 any
@@ -11917,7 +11994,7 @@ func LoadNS() {
 						tmp221 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp222 := aotExternalFn11(v204, tmp220, tmp221)
 						tmp223 := aotExternalFn9(v204, tmp214, tmp222)
-						tmp224 := aotExternalFn2(closed106, v205, v206, tmp223)
+						tmp224 := aotExternalFn2(closed108, v205, v206, tmp223)
 						tmp213 = tmp224
 					}
 					tmp210 = tmp213
@@ -11948,7 +12025,7 @@ func LoadNS() {
 				var tmp211 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp212 := aotExternalFn13(closed107, v207)
+					tmp212 := aotExternalFn13(closed109, v207)
 					var v213 any = tmp212
 					_ = v213
 					var tmp214 any
@@ -11961,7 +12038,7 @@ func LoadNS() {
 						tmp218 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_plain_safe_out)
 						tmp219 := lang.NewMap("block-key", tmp215, "flow-in", tmp216, "flow-key", tmp217, "flow-out", tmp218)
 						tmp220 := aotExternalFn3(v206, v207, tmp219)
-						tmp221 := aotExternalFn14(closed107, v207, tmp220)
+						tmp221 := aotExternalFn14(closed109, v207, tmp220)
 						tmp214 = tmp221
 					}
 					tmp211 = tmp214
@@ -11987,7 +12064,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp209
-				tmp212 := lang.Apply1(closed108, v208)
+				tmp212 := lang.Apply1(closed110, v208)
 				return tmp212
 			})
 			tmp206 = tmp205.WithMeta(aotKeywordMapNew2("c_single_quote", "c_single_quote", int64(1), nil, true))
@@ -12009,7 +12086,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp211
-				tmp214 := lang.DerefValue(closed109)
+				tmp214 := lang.DerefValue(closed111)
 				return tmp214
 			})
 			tmp208 = tmp207.WithMeta(aotKeywordMapNew0("c_quoted_quote", "c_quoted_quote", int64(1), nil))
@@ -12038,7 +12115,7 @@ func LoadNS() {
 				var tmp218 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp219 := aotExternalFn1(closed110, v213, v214)
+					tmp219 := aotExternalFn1(closed112, v213, v214)
 					var v220 any = tmp219
 					_ = v220
 					var tmp221 any
@@ -12056,7 +12133,7 @@ func LoadNS() {
 						tmp230 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp231 := aotExternalFn11(v212, tmp229, tmp230)
 						tmp232 := aotExternalFn9(v212, tmp223, tmp231)
-						tmp233 := aotExternalFn2(closed110, v213, v214, tmp232)
+						tmp233 := aotExternalFn2(closed112, v213, v214, tmp232)
 						tmp221 = tmp233
 					}
 					tmp218 = tmp221
@@ -12087,12 +12164,12 @@ func LoadNS() {
 				}
 				_ = tmp217
 				var tmp220 any
-				tmp221 := aotExternalFn31(v214, closed111)
+				tmp221 := aotExternalFn31(v214, closed113)
 				if lang.IsTruthy(tmp221) {
 					var tmp222 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp223 := aotExternalFn1(closed112, v215, v216)
+						tmp223 := aotExternalFn1(closed114, v215, v216)
 						var v224 any = tmp223
 						_ = v224
 						var tmp225 any
@@ -12116,7 +12193,7 @@ func LoadNS() {
 							tmp240 := lang.NewVector(tmp239, v215)
 							tmp241 := aotExternalFn11(v214, tmp238, tmp240)
 							tmp242 := aotExternalFn7(v214, tmp228, tmp236, tmp241)
-							tmp243 := aotExternalFn2(closed112, v215, v216, tmp242)
+							tmp243 := aotExternalFn2(closed114, v215, v216, tmp242)
 							tmp225 = tmp243
 						}
 						tmp222 = tmp225
@@ -12131,7 +12208,7 @@ func LoadNS() {
 			tmp214 = lang.FnFunc1(func(p0 any) any {
 				v215 := p0
 				_ = v215
-				tmp216 := aotExternalFn31(v215, closed111)
+				tmp216 := aotExternalFn31(v215, closed113)
 				return tmp216
 			})
 			tmp212 = tmp211.WithMeta(aotKeywordMapNew1("s_l_block_scalar", "s_l_block_scalar", int64(13), nil, tmp214))
@@ -12153,7 +12230,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp217
-				tmp220 := lang.Apply1(closed113, v216)
+				tmp220 := lang.Apply1(closed115, v216)
 				return tmp220
 			})
 			tmp214 = tmp213.WithMeta(aotKeywordMapNew2("ns_word_char", "ns_word_char", int64(1), nil, true))
@@ -12175,7 +12252,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp219
-				tmp222 := lang.DerefValue(closed114)
+				tmp222 := lang.DerefValue(closed116)
 				return tmp222
 			})
 			tmp216 = tmp215.WithMeta(aotKeywordMapNew0("c_ns_local_tag_prefix", "c_ns_local_tag_prefix", int64(1), nil))
@@ -12202,7 +12279,7 @@ func LoadNS() {
 				var tmp225 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp226 := aotExternalFn13(closed115, v221)
+					tmp226 := aotExternalFn13(closed117, v221)
 					var v227 any = tmp226
 					_ = v227
 					var tmp228 any
@@ -12218,7 +12295,7 @@ func LoadNS() {
 						tmp235 := lang.NewVector(tmp234, v221)
 						tmp236 := aotExternalFn20(v220, int64(0), int64(1), tmp235)
 						tmp237 := aotExternalFn9(v220, tmp233, tmp236)
-						tmp238 := aotExternalFn14(closed115, v221, tmp237)
+						tmp238 := aotExternalFn14(closed117, v221, tmp237)
 						tmp228 = tmp238
 					}
 					tmp225 = tmp228
@@ -12244,7 +12321,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp223
-				tmp226 := lang.DerefValue(closed116)
+				tmp226 := lang.DerefValue(closed118)
 				return tmp226
 			})
 			tmp220 = tmp219.WithMeta(aotKeywordMapNew0("c_named_tag_handle", "c_named_tag_handle", int64(1), nil))
@@ -12266,7 +12343,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp225
-				tmp228 := lang.DerefValue(closed117)
+				tmp228 := lang.DerefValue(closed119)
 				return tmp228
 			})
 			tmp222 = tmp221.WithMeta(aotKeywordMapNew0("c_document_end", "c_document_end", int64(65), nil))
@@ -12293,7 +12370,7 @@ func LoadNS() {
 				var tmp231 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp232 := aotExternalFn13(closed118, v227)
+					tmp232 := aotExternalFn13(closed120, v227)
 					var v233 any = tmp232
 					_ = v233
 					var tmp234 any
@@ -12308,7 +12385,7 @@ func LoadNS() {
 						tmp240 := aotExternalFn9(v226, tmp238, tmp239)
 						tmp241 := aotExternalFn11(v226, tmp237, tmp240)
 						tmp242 := aotExternalFn9(v226, tmp235, tmp241)
-						tmp243 := aotExternalFn14(closed118, v227, tmp242)
+						tmp243 := aotExternalFn14(closed120, v227, tmp242)
 						tmp234 = tmp243
 					}
 					tmp231 = tmp234
@@ -12334,7 +12411,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp229
-				tmp232 := lang.DerefValue(closed119)
+				tmp232 := lang.DerefValue(closed121)
 				return tmp232
 			})
 			tmp226 = tmp225.WithMeta(aotKeywordMapNew0("c_ns_shorthand_tag", "c_ns_shorthand_tag", int64(1), nil))
@@ -12363,7 +12440,7 @@ func LoadNS() {
 				var tmp236 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp237 := aotExternalFn1(closed120, v231, v232)
+					tmp237 := aotExternalFn1(closed122, v231, v232)
 					var v238 any = tmp237
 					_ = v238
 					var tmp239 any
@@ -12381,7 +12458,7 @@ func LoadNS() {
 						tmp248 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp249 := aotExternalFn11(v230, tmp247, tmp248)
 						tmp250 := aotExternalFn9(v230, tmp241, tmp249)
-						tmp251 := aotExternalFn2(closed120, v231, v232, tmp250)
+						tmp251 := aotExternalFn2(closed122, v231, v232, tmp250)
 						tmp239 = tmp251
 					}
 					tmp236 = tmp239
@@ -12414,7 +12491,7 @@ func LoadNS() {
 				var tmp238 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp239 := aotExternalFn1(closed121, v233, v234)
+					tmp239 := aotExternalFn1(closed123, v233, v234)
 					var v240 any = tmp239
 					_ = v240
 					var tmp241 any
@@ -12426,7 +12503,7 @@ func LoadNS() {
 						tmp244 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_flow_json_content)
 						tmp245 := lang.NewVector(tmp244, v233, v234)
 						tmp246 := aotExternalFn11(v232, tmp243, tmp245)
-						tmp247 := aotExternalFn2(closed121, v233, v234, tmp246)
+						tmp247 := aotExternalFn2(closed123, v233, v234, tmp246)
 						tmp241 = tmp247
 					}
 					tmp238 = tmp241
@@ -12459,7 +12536,7 @@ func LoadNS() {
 				var tmp240 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp241 := aotExternalFn1(closed122, v235, v236)
+					tmp241 := aotExternalFn1(closed124, v235, v236)
 					var v242 any = tmp241
 					_ = v242
 					var tmp243 any
@@ -12478,7 +12555,7 @@ func LoadNS() {
 						tmp253 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_chomped_empty)
 						tmp254 := lang.NewVector(tmp253, v235, v236)
 						tmp255 := aotExternalFn9(v234, tmp252, tmp254)
-						tmp256 := aotExternalFn2(closed122, v235, v236, tmp255)
+						tmp256 := aotExternalFn2(closed124, v235, v236, tmp255)
 						tmp243 = tmp256
 					}
 					tmp240 = tmp243
@@ -12509,7 +12586,7 @@ func LoadNS() {
 				var tmp241 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp242 := aotExternalFn13(closed123, v237)
+					tmp242 := aotExternalFn13(closed125, v237)
 					var v243 any = tmp242
 					_ = v243
 					var tmp244 any
@@ -12525,7 +12602,7 @@ func LoadNS() {
 						tmp251 := lang.NewVector(tmp250, v237)
 						tmp252 := aotExternalFn11(v236, tmp249, tmp251)
 						tmp253 := aotExternalFn9(v236, tmp247, tmp252)
-						tmp254 := aotExternalFn14(closed123, v237, tmp253)
+						tmp254 := aotExternalFn14(closed125, v237, tmp253)
 						tmp244 = tmp254
 					}
 					tmp241 = tmp244
@@ -12556,7 +12633,7 @@ func LoadNS() {
 				var tmp243 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp244 := aotExternalFn13(closed124, v239)
+					tmp244 := aotExternalFn13(closed126, v239)
 					var v245 any = tmp244
 					_ = v245
 					var tmp246 any
@@ -12584,7 +12661,7 @@ func LoadNS() {
 						tmp265 := aotExternalFn11(v238, tmp255, tmp264)
 						tmp266 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_b_comment)
 						tmp267 := aotExternalFn9(v238, tmp265, tmp266)
-						tmp268 := aotExternalFn14(closed124, v239, tmp267)
+						tmp268 := aotExternalFn14(closed126, v239, tmp267)
 						tmp246 = tmp268
 					}
 					tmp243 = tmp246
@@ -12615,7 +12692,7 @@ func LoadNS() {
 				var tmp245 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp246 := aotExternalFn13(closed125, v241)
+					tmp246 := aotExternalFn13(closed127, v241)
 					var v247 any = tmp246
 					_ = v247
 					var tmp248 any
@@ -12628,7 +12705,7 @@ func LoadNS() {
 						tmp252 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_l_block_map_implicit_value)
 						tmp253 := lang.NewVector(tmp252, v241)
 						tmp254 := aotExternalFn9(v240, tmp251, tmp253)
-						tmp255 := aotExternalFn14(closed125, v241, tmp254)
+						tmp255 := aotExternalFn14(closed127, v241, tmp254)
 						tmp248 = tmp255
 					}
 					tmp245 = tmp248
@@ -12654,7 +12731,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp243
-				tmp246 := lang.DerefValue(closed126)
+				tmp246 := lang.DerefValue(closed128)
 				return tmp246
 			})
 			tmp240 = tmp239.WithMeta(aotKeywordMapNew0("ns_reserved_directive", "ns_reserved_directive", int64(1), nil))
@@ -12683,7 +12760,7 @@ func LoadNS() {
 				var tmp250 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp251 := aotExternalFn1(closed127, v245, v246)
+					tmp251 := aotExternalFn1(closed129, v245, v246)
 					var v252 any = tmp251
 					_ = v252
 					var tmp253 any
@@ -12698,7 +12775,7 @@ func LoadNS() {
 						tmp259 := lang.NewVector(tmp258, v245)
 						tmp260 := lang.NewMap("clip", tmp255, "keep", tmp257, "strip", tmp259)
 						tmp261 := aotExternalFn3(v244, v246, tmp260)
-						tmp262 := aotExternalFn2(closed127, v245, v246, tmp261)
+						tmp262 := aotExternalFn2(closed129, v245, v246, tmp261)
 						tmp253 = tmp262
 					}
 					tmp250 = tmp253
@@ -12729,7 +12806,7 @@ func LoadNS() {
 				var tmp251 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp252 := aotExternalFn13(closed128, v247)
+					tmp252 := aotExternalFn13(closed130, v247)
 					var v253 any = tmp252
 					_ = v253
 					var tmp254 any
@@ -12738,7 +12815,7 @@ func LoadNS() {
 					} else {
 						tmp255 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_indent)
 						tmp256 := lang.NewVector(tmp255, v247)
-						tmp257 := aotExternalFn14(closed128, v247, tmp256)
+						tmp257 := aotExternalFn14(closed130, v247, tmp256)
 						tmp254 = tmp257
 					}
 					tmp251 = tmp254
@@ -12771,7 +12848,7 @@ func LoadNS() {
 				var tmp254 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp255 := aotExternalFn1(closed129, v249, v250)
+					tmp255 := aotExternalFn1(closed131, v249, v250)
 					var v256 any = tmp255
 					_ = v256
 					var tmp257 any
@@ -12783,7 +12860,7 @@ func LoadNS() {
 						tmp260 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_flow_node)
 						tmp261 := lang.NewVector(tmp260, v249, v250)
 						tmp262 := aotExternalFn11(v248, tmp259, tmp261)
-						tmp263 := aotExternalFn2(closed129, v249, v250, tmp262)
+						tmp263 := aotExternalFn2(closed131, v249, v250, tmp262)
 						tmp257 = tmp263
 					}
 					tmp254 = tmp257
@@ -12809,7 +12886,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp251
-				tmp254 := lang.DerefValue(closed130)
+				tmp254 := lang.DerefValue(closed132)
 				return tmp254
 			})
 			tmp248 = tmp247.WithMeta(aotKeywordMapNew0("c_verbatim_tag", "c_verbatim_tag", int64(1), nil))
@@ -12831,7 +12908,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp253
-				tmp256 := lang.DerefValue(closed131)
+				tmp256 := lang.DerefValue(closed133)
 				return tmp256
 			})
 			tmp250 = tmp249.WithMeta(aotKeywordMapNew0("c_nb_comment_text", "c_nb_comment_text", int64(1), nil))
@@ -12860,7 +12937,7 @@ func LoadNS() {
 				var tmp260 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp261 := aotExternalFn1(closed132, v255, v256)
+					tmp261 := aotExternalFn1(closed134, v255, v256)
 					var v262 any = tmp261
 					_ = v262
 					var tmp263 any
@@ -12882,7 +12959,7 @@ func LoadNS() {
 						tmp276 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_flow_map_implicit_entry)
 						tmp277 := lang.NewVector(tmp276, v255, v256)
 						tmp278 := aotExternalFn11(v254, tmp275, tmp277)
-						tmp279 := aotExternalFn2(closed132, v255, v256, tmp278)
+						tmp279 := aotExternalFn2(closed134, v255, v256, tmp278)
 						tmp263 = tmp279
 					}
 					tmp260 = tmp263
@@ -12915,7 +12992,7 @@ func LoadNS() {
 				var tmp262 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp263 := aotExternalFn1(closed133, v257, v258)
+					tmp263 := aotExternalFn1(closed135, v257, v258)
 					var v264 any = tmp263
 					_ = v264
 					var tmp265 any
@@ -12927,7 +13004,7 @@ func LoadNS() {
 						tmp268 := lang.NewVector(tmp267, v257, v258)
 						tmp269 := aotExternalFn8(v256, int64(1), nil, tmp268)
 						tmp270 := aotExternalFn9(v256, tmp266, tmp269)
-						tmp271 := aotExternalFn2(closed133, v257, v258, tmp270)
+						tmp271 := aotExternalFn2(closed135, v257, v258, tmp270)
 						tmp265 = tmp271
 					}
 					tmp262 = tmp265
@@ -12960,7 +13037,7 @@ func LoadNS() {
 				var tmp264 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp265 := aotExternalFn1(closed134, v259, v260)
+					tmp265 := aotExternalFn1(closed136, v259, v260)
 					var v266 any = tmp265
 					_ = v266
 					var tmp267 any
@@ -12969,7 +13046,7 @@ func LoadNS() {
 					} else {
 						tmp268 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_plain)
 						tmp269 := lang.NewVector(tmp268, v259, v260)
-						tmp270 := aotExternalFn2(closed134, v259, v260, tmp269)
+						tmp270 := aotExternalFn2(closed136, v259, v260, tmp269)
 						tmp267 = tmp270
 					}
 					tmp264 = tmp267
@@ -12995,7 +13072,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp261
-				tmp264 := lang.DerefValue(closed135)
+				tmp264 := lang.DerefValue(closed137)
 				return tmp264
 			})
 			tmp258 = tmp257.WithMeta(aotKeywordMapNew0("ns_tag_directive", "ns_tag_directive", int64(1), nil))
@@ -13022,7 +13099,7 @@ func LoadNS() {
 				var tmp267 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp268 := aotExternalFn13(closed136, v263)
+					tmp268 := aotExternalFn13(closed138, v263)
 					var v269 any = tmp268
 					_ = v269
 					var tmp270 any
@@ -13038,7 +13115,7 @@ func LoadNS() {
 						tmp277 := aotExternalFn9(v262, tmp274, tmp276)
 						tmp278 := aotExternalFn8(v262, int64(0), nil, tmp277)
 						tmp279 := aotExternalFn9(v262, tmp272, tmp278)
-						tmp280 := aotExternalFn14(closed136, v263, tmp279)
+						tmp280 := aotExternalFn14(closed138, v263, tmp279)
 						tmp270 = tmp280
 					}
 					tmp267 = tmp270
@@ -13064,7 +13141,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp265
-				tmp268 := lang.DerefValue(closed137)
+				tmp268 := lang.DerefValue(closed139)
 				return tmp268
 			})
 			tmp262 = tmp261.WithMeta(aotKeywordMapNew0("l_document_suffix", "l_document_suffix", int64(1), nil))
@@ -13086,7 +13163,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp267
-				tmp270 := lang.Apply1(closed138, v266)
+				tmp270 := lang.Apply1(closed140, v266)
 				return tmp270
 			})
 			tmp264 = tmp263.WithMeta(aotKeywordMapNew2("ns_esc_paragraph_separator", "ns_esc_paragraph_separator", int64(1), nil, true))
@@ -13108,7 +13185,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp269
-				tmp272 := lang.Apply1(closed139, v268)
+				tmp272 := lang.Apply1(closed141, v268)
 				return tmp272
 			})
 			tmp266 = tmp265.WithMeta(aotKeywordMapNew2("c_folded", "c_folded", int64(1), nil, true))
@@ -13137,7 +13214,7 @@ func LoadNS() {
 				var tmp276 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp277 := aotExternalFn1(closed140, v271, v272)
+					tmp277 := aotExternalFn1(closed142, v271, v272)
 					var v278 any = tmp277
 					_ = v278
 					var tmp279 any
@@ -13159,7 +13236,7 @@ func LoadNS() {
 						tmp292 := aotExternalFn7(v270, tmp285, tmp288, tmp291)
 						tmp293 := aotExternalFn20(v270, int64(0), int64(1), tmp292)
 						tmp294 := aotExternalFn7(v270, tmp281, tmp284, tmp293)
-						tmp295 := aotExternalFn2(closed140, v271, v272, tmp294)
+						tmp295 := aotExternalFn2(closed142, v271, v272, tmp294)
 						tmp279 = tmp295
 					}
 					tmp276 = tmp279
@@ -13190,17 +13267,16 @@ func LoadNS() {
 				var tmp277 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp278 := aotExternalFn13(closed141, v273)
+					tmp278 := aotExternalFn13(closed143, v273)
 					var v279 any = tmp278
 					_ = v279
 					var tmp280 any
 					if lang.IsTruthy(v279) {
 						tmp280 = v279
 					} else {
-						tmp281 := lang.NewVector(int64(32), int64(32))
-						tmp282 := aotExternalFn32(v272, v273, v273, tmp281)
-						tmp283 := aotExternalFn14(closed141, v273, tmp282)
-						tmp280 = tmp283
+						tmp281 := aotExternalFn32(v272, v273, v273, closed144)
+						tmp282 := aotExternalFn14(closed143, v273, tmp281)
+						tmp280 = tmp282
 					}
 					tmp277 = tmp280
 				} // end let
@@ -13225,7 +13301,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp275
-				tmp278 := lang.Apply1(closed142, v274)
+				tmp278 := lang.Apply1(closed145, v274)
 				return tmp278
 			})
 			tmp272 = tmp271.WithMeta(aotKeywordMapNew2("c_sequence_end", "c_sequence_end", int64(1), nil, true))
@@ -13247,7 +13323,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp277
-				tmp280 := lang.Apply1(closed143, v276)
+				tmp280 := lang.Apply1(closed146, v276)
 				return tmp280
 			})
 			tmp274 = tmp273.WithMeta(aotKeywordMapNew2("b_char", "b_char", int64(1), nil, true))
@@ -13274,7 +13350,7 @@ func LoadNS() {
 				var tmp283 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp284 := aotExternalFn13(closed144, v279)
+					tmp284 := aotExternalFn13(closed147, v279)
 					var v285 any = tmp284
 					_ = v285
 					var tmp286 any
@@ -13285,7 +13361,7 @@ func LoadNS() {
 						tmp288 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_nb_literal_text)
 						tmp289 := lang.NewVector(tmp288, v279)
 						tmp290 := aotExternalFn9(v278, tmp287, tmp289)
-						tmp291 := aotExternalFn14(closed144, v279, tmp290)
+						tmp291 := aotExternalFn14(closed147, v279, tmp290)
 						tmp286 = tmp291
 					}
 					tmp283 = tmp286
@@ -13311,7 +13387,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp281
-				tmp284 := lang.Apply1(closed145, v280)
+				tmp284 := lang.Apply1(closed148, v280)
 				return tmp284
 			})
 			tmp278 = tmp277.WithMeta(aotKeywordMapNew2("c_byte_order_mark", "c_byte_order_mark", int64(1), nil, true))
@@ -13338,7 +13414,7 @@ func LoadNS() {
 				var tmp287 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp288 := aotExternalFn13(closed146, v283)
+					tmp288 := aotExternalFn13(closed149, v283)
 					var v289 any = tmp288
 					_ = v289
 					var tmp290 any
@@ -13351,11 +13427,10 @@ func LoadNS() {
 						tmp294 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_indent)
 						tmp295 := lang.NewVector(tmp294, v283)
 						tmp296 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_chars_DASH_rep)
-						tmp297 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp298 := lang.Apply5(tmp296, v282, int64(1), nil, tmp297, "rep2")
-						tmp299 := aotExternalFn7(v282, tmp293, tmp295, tmp298)
-						tmp300 := aotExternalFn14(closed146, v283, tmp299)
-						tmp290 = tmp300
+						tmp297 := lang.Apply5(tmp296, v282, int64(1), nil, closed150, "rep2")
+						tmp298 := aotExternalFn7(v282, tmp293, tmp295, tmp297)
+						tmp299 := aotExternalFn14(closed149, v283, tmp298)
+						tmp290 = tmp299
 					}
 					tmp287 = tmp290
 				} // end let
@@ -13380,7 +13455,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp285
-				tmp288 := lang.DerefValue(closed147)
+				tmp288 := lang.DerefValue(closed151)
 				return tmp288
 			})
 			tmp282 = tmp281.WithMeta(aotKeywordMapNew0("ns_esc_16_bit", "ns_esc_16_bit", int64(1), nil))
@@ -13402,7 +13477,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp287
-				tmp290 := lang.Apply1(closed148, v286)
+				tmp290 := lang.Apply1(closed152, v286)
 				return tmp290
 			})
 			tmp284 = tmp283.WithMeta(aotKeywordMapNew2("c_reserved", "c_reserved", int64(1), nil, true))
@@ -13424,7 +13499,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp289
-				tmp292 := lang.Apply1(closed149, v288)
+				tmp292 := lang.Apply1(closed153, v288)
 				return tmp292
 			})
 			tmp286 = tmp285.WithMeta(aotKeywordMapNew2("c_mapping_end", "c_mapping_end", int64(1), nil, true))
@@ -13446,7 +13521,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp291
-				tmp294 := lang.Apply1(closed150, v290)
+				tmp294 := lang.Apply1(closed154, v290)
 				return tmp294
 			})
 			tmp288 = tmp287.WithMeta(aotKeywordMapNew2("ns_esc_non_breaking_space", "ns_esc_non_breaking_space", int64(1), nil, true))
@@ -13468,7 +13543,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp293
-				tmp296 := lang.DerefValue(closed151)
+				tmp296 := lang.DerefValue(closed155)
 				return tmp296
 			})
 			tmp290 = tmp289.WithMeta(aotKeywordMapNew0("s_b_comment", "s_b_comment", int64(1), nil))
@@ -13497,7 +13572,7 @@ func LoadNS() {
 				var tmp300 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp301 := aotExternalFn1(closed152, v295, v296)
+					tmp301 := aotExternalFn1(closed156, v295, v296)
 					var v302 any = tmp301
 					_ = v302
 					var tmp303 any
@@ -13513,7 +13588,7 @@ func LoadNS() {
 						tmp310 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_flow_json_content)
 						tmp311 := lang.NewVector(tmp310, v295, v296)
 						tmp312 := aotExternalFn9(v294, tmp309, tmp311)
-						tmp313 := aotExternalFn2(closed152, v295, v296, tmp312)
+						tmp313 := aotExternalFn2(closed156, v295, v296, tmp312)
 						tmp303 = tmp313
 					}
 					tmp300 = tmp303
@@ -13539,7 +13614,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp297
-				tmp300 := lang.DerefValue(closed153)
+				tmp300 := lang.DerefValue(closed157)
 				return tmp300
 			})
 			tmp294 = tmp293.WithMeta(aotKeywordMapNew0("c_ns_esc_char", "c_ns_esc_char", int64(1), nil))
@@ -13566,7 +13641,7 @@ func LoadNS() {
 				var tmp303 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp304 := aotExternalFn13(closed154, v299)
+					tmp304 := aotExternalFn13(closed158, v299)
 					var v305 any = tmp304
 					_ = v305
 					var tmp306 any
@@ -13577,11 +13652,10 @@ func LoadNS() {
 						tmp308 := lang.NewVector(tmp307, v299)
 						tmp309 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_char)
 						tmp310 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_chars_DASH_rep)
-						tmp311 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp312 := lang.Apply5(tmp310, v298, int64(0), nil, tmp311, "rep")
-						tmp313 := aotExternalFn7(v298, tmp308, tmp309, tmp312)
-						tmp314 := aotExternalFn14(closed154, v299, tmp313)
-						tmp306 = tmp314
+						tmp311 := lang.Apply5(tmp310, v298, int64(0), nil, closed159, "rep")
+						tmp312 := aotExternalFn7(v298, tmp308, tmp309, tmp311)
+						tmp313 := aotExternalFn14(closed158, v299, tmp312)
+						tmp306 = tmp313
 					}
 					tmp303 = tmp306
 				} // end let
@@ -13606,7 +13680,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp301
-				tmp304 := lang.Apply1(closed155, v300)
+				tmp304 := lang.Apply1(closed160, v300)
 				return tmp304
 			})
 			tmp298 = tmp297.WithMeta(aotKeywordMapNew2("ns_esc_line_feed", "ns_esc_line_feed", int64(1), nil, true))
@@ -13628,7 +13702,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp303
-				tmp306 := lang.Apply1(closed48, v302)
+				tmp306 := lang.Apply1(closed49, v302)
 				return tmp306
 			})
 			tmp300 = tmp299.WithMeta(aotKeywordMapNew2("c_non_specific_tag", "c_non_specific_tag", int64(1), nil, true))
@@ -13655,7 +13729,7 @@ func LoadNS() {
 				var tmp309 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp310 := aotExternalFn13(closed156, v305)
+					tmp310 := aotExternalFn13(closed161, v305)
 					var v311 any = tmp310
 					_ = v311
 					var tmp312 any
@@ -13669,7 +13743,7 @@ func LoadNS() {
 						tmp317 := aotExternalFn8(v304, int64(0), nil, tmp316)
 						tmp318 := aotExternalFn11(v304, tmp315, tmp317)
 						tmp319 := aotExternalFn9(v304, tmp313, tmp318)
-						tmp320 := aotExternalFn14(closed156, v305, tmp319)
+						tmp320 := aotExternalFn14(closed161, v305, tmp319)
 						tmp312 = tmp320
 					}
 					tmp309 = tmp312
@@ -13695,7 +13769,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp307
-				tmp310 := lang.Apply1(closed157, v306)
+				tmp310 := lang.Apply1(closed162, v306)
 				return tmp310
 			})
 			tmp304 = tmp303.WithMeta(aotKeywordMapNew2("ns_esc_form_feed", "ns_esc_form_feed", int64(1), nil, true))
@@ -13724,7 +13798,7 @@ func LoadNS() {
 				var tmp314 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp315 := aotExternalFn1(closed158, v309, v310)
+					tmp315 := aotExternalFn1(closed163, v309, v310)
 					var v316 any = tmp315
 					_ = v316
 					var tmp317 any
@@ -13736,7 +13810,7 @@ func LoadNS() {
 						tmp320 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_adjacent_value)
 						tmp321 := lang.NewVector(tmp320, v309, v310)
 						tmp322 := aotExternalFn9(v308, tmp319, tmp321)
-						tmp323 := aotExternalFn2(closed158, v309, v310, tmp322)
+						tmp323 := aotExternalFn2(closed163, v309, v310, tmp322)
 						tmp317 = tmp323
 					}
 					tmp314 = tmp317
@@ -13769,7 +13843,7 @@ func LoadNS() {
 				var tmp316 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp317 := aotExternalFn1(closed159, v311, v312)
+					tmp317 := aotExternalFn1(closed164, v311, v312)
 					var v318 any = tmp317
 					_ = v318
 					var tmp319 any
@@ -13790,7 +13864,7 @@ func LoadNS() {
 						tmp331 := aotExternalFn11(v310, tmp329, tmp330)
 						tmp332 := aotExternalFn9(v310, tmp324, tmp331)
 						tmp333 := aotExternalFn10(v310, tmp320, tmp322, tmp332)
-						tmp334 := aotExternalFn2(closed159, v311, v312, tmp333)
+						tmp334 := aotExternalFn2(closed164, v311, v312, tmp333)
 						tmp319 = tmp334
 					}
 					tmp316 = tmp319
@@ -13816,7 +13890,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp313
-				tmp316 := lang.Apply1(closed160, v312)
+				tmp316 := lang.Apply1(closed165, v312)
 				return tmp316
 			})
 			tmp310 = tmp309.WithMeta(aotKeywordMapNew2("ns_esc_backslash", "ns_esc_backslash", int64(1), nil, true))
@@ -13845,7 +13919,7 @@ func LoadNS() {
 				var tmp320 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp321 := aotExternalFn1(closed161, v315, v316)
+					tmp321 := aotExternalFn1(closed166, v315, v316)
 					var v322 any = tmp321
 					_ = v322
 					var tmp323 any
@@ -13857,7 +13931,7 @@ func LoadNS() {
 						tmp326 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_separate_value)
 						tmp327 := lang.NewVector(tmp326, v315, v316)
 						tmp328 := aotExternalFn9(v314, tmp325, tmp327)
-						tmp329 := aotExternalFn2(closed161, v315, v316, tmp328)
+						tmp329 := aotExternalFn2(closed166, v315, v316, tmp328)
 						tmp323 = tmp329
 					}
 					tmp320 = tmp323
@@ -13888,7 +13962,7 @@ func LoadNS() {
 				var tmp321 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp322 := aotExternalFn13(closed162, v317)
+					tmp322 := aotExternalFn13(closed167, v317)
 					var v323 any = tmp322
 					_ = v323
 					var tmp324 any
@@ -13904,7 +13978,7 @@ func LoadNS() {
 						tmp331 := aotExternalFn30(v316)
 						tmp332 := lang.NewVector(tmp328, tmp330, tmp331)
 						tmp333 := aotExternalFn7(v316, tmp325, tmp327, tmp332)
-						tmp334 := aotExternalFn14(closed162, v317, tmp333)
+						tmp334 := aotExternalFn14(closed167, v317, tmp333)
 						tmp324 = tmp334
 					}
 					tmp321 = tmp324
@@ -13935,7 +14009,7 @@ func LoadNS() {
 				var tmp323 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp324 := aotExternalFn13(closed163, v319)
+					tmp324 := aotExternalFn13(closed168, v319)
 					var v325 any = tmp324
 					_ = v325
 					var tmp326 any
@@ -13948,7 +14022,7 @@ func LoadNS() {
 						tmp330 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_indented)
 						tmp331 := lang.NewVector(tmp330, v319, "block-out")
 						tmp332 := aotExternalFn7(v318, tmp328, tmp329, tmp331)
-						tmp333 := aotExternalFn14(closed163, v319, tmp332)
+						tmp333 := aotExternalFn14(closed168, v319, tmp332)
 						tmp326 = tmp333
 					}
 					tmp323 = tmp326
@@ -13974,7 +14048,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp321
-				tmp324 := lang.DerefValue(closed164)
+				tmp324 := lang.DerefValue(closed169)
 				return tmp324
 			})
 			tmp318 = tmp317.WithMeta(aotKeywordMapNew0("c_directives_end", "c_directives_end", int64(65), nil))
@@ -13996,7 +14070,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp323
-				tmp326 := lang.Apply1(closed165, v322)
+				tmp326 := lang.Apply1(closed170, v322)
 				return tmp326
 			})
 			tmp320 = tmp319.WithMeta(aotKeywordMapNew2("ns_esc_bell", "ns_esc_bell", int64(1), nil, true))
@@ -14025,7 +14099,7 @@ func LoadNS() {
 				var tmp330 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp331 := aotExternalFn1(closed166, v325, v326)
+					tmp331 := aotExternalFn1(closed171, v325, v326)
 					var v332 any = tmp331
 					_ = v332
 					var tmp333 any
@@ -14037,7 +14111,7 @@ func LoadNS() {
 						tmp336 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_flow_in_block)
 						tmp337 := lang.NewVector(tmp336, v325)
 						tmp338 := aotExternalFn11(v324, tmp335, tmp337)
-						tmp339 := aotExternalFn2(closed166, v325, v326, tmp338)
+						tmp339 := aotExternalFn2(closed171, v325, v326, tmp338)
 						tmp333 = tmp339
 					}
 					tmp330 = tmp333
@@ -14063,7 +14137,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp327
-				tmp330 := lang.DerefValue(closed167)
+				tmp330 := lang.DerefValue(closed172)
 				return tmp330
 			})
 			tmp324 = tmp323.WithMeta(aotKeywordMapNew0("ns_uri_char", "ns_uri_char", int64(1), nil))
@@ -14085,7 +14159,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp329
-				tmp332 := lang.Apply1(closed168, v328)
+				tmp332 := lang.Apply1(closed173, v328)
 				return tmp332
 			})
 			tmp326 = tmp325.WithMeta(aotKeywordMapNew2("c_printable", "c_printable", int64(1), nil, true))
@@ -14114,7 +14188,7 @@ func LoadNS() {
 				var tmp336 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp337 := aotExternalFn1(closed169, v331, v332)
+					tmp337 := aotExternalFn1(closed174, v331, v332)
 					var v338 any = tmp337
 					_ = v338
 					var tmp339 any
@@ -14127,7 +14201,7 @@ func LoadNS() {
 						tmp343 := lang.NewVector(tmp342, v331, v332)
 						tmp344 := aotExternalFn8(v330, int64(0), nil, tmp343)
 						tmp345 := aotExternalFn9(v330, tmp341, tmp344)
-						tmp346 := aotExternalFn2(closed169, v331, v332, tmp345)
+						tmp346 := aotExternalFn2(closed174, v331, v332, tmp345)
 						tmp339 = tmp346
 					}
 					tmp336 = tmp339
@@ -14153,7 +14227,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp333
-				tmp336 := lang.Apply1(closed170, v332)
+				tmp336 := lang.Apply1(closed175, v332)
 				return tmp336
 			})
 			tmp330 = tmp329.WithMeta(aotKeywordMapNew2("nb_char", "nb_char", int64(1), nil, true))
@@ -14179,7 +14253,7 @@ func LoadNS() {
 				_ = tmp336
 				var tmp339 any
 				{ // let
-					// let binding "G__27"
+					// let binding "G__29"
 					var v340 any = v335
 					_ = v340
 					// case
@@ -14189,25 +14263,25 @@ func LoadNS() {
 					// case entry 0 (key=0, collision=false)
 					if tmp342 == 0 {
 						if lang.Equals(v340, "flow-key") {
-							tmp341 = closed171
+							tmp341 = closed176
 						} else {
 						}
 						// case entry 1 (key=1, collision=false)
 					} else if tmp342 == 1 {
 						if lang.Equals(v340, "block-key") {
-							tmp341 = closed172
+							tmp341 = closed177
 						} else {
 						}
 						// case entry 2 (key=2, collision=false)
 					} else if tmp342 == 2 {
 						if lang.Equals(v340, "flow-in") {
-							tmp341 = closed171
+							tmp341 = closed176
 						} else {
 						}
 						// case entry 3 (key=3, collision=false)
 					} else if tmp342 == 3 {
 						if lang.Equals(v340, "flow-out") {
-							tmp341 = closed172
+							tmp341 = closed177
 						} else {
 						}
 					} else {
@@ -14240,7 +14314,7 @@ func LoadNS() {
 				var tmp341 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp342 := aotExternalFn13(closed173, v337)
+					tmp342 := aotExternalFn13(closed178, v337)
 					var v343 any = tmp342
 					_ = v343
 					var tmp344 any
@@ -14256,7 +14330,7 @@ func LoadNS() {
 						tmp351 := aotExternalFn9(v336, tmp348, tmp350)
 						tmp352 := aotExternalFn8(v336, int64(0), nil, tmp351)
 						tmp353 := aotExternalFn9(v336, tmp346, tmp352)
-						tmp354 := aotExternalFn14(closed173, v337, tmp353)
+						tmp354 := aotExternalFn14(closed178, v337, tmp353)
 						tmp344 = tmp354
 					}
 					tmp341 = tmp344
@@ -14282,7 +14356,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp339
-				tmp342 := lang.Apply1(closed174, v338)
+				tmp342 := lang.Apply1(closed179, v338)
 				return tmp342
 			})
 			tmp336 = tmp335.WithMeta(aotKeywordMapNew0("ns_char", "ns_char", int64(65), nil))
@@ -14306,9 +14380,8 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp342
-				tmp345 := lang.NewMap("block-key", "flow-key", "flow-in", "flow-in", "flow-key", "flow-key", "flow-out", "flow-in")
-				tmp346 := aotExternalFn24(v340, v341, tmp345)
-				return tmp346
+				tmp345 := aotExternalFn24(v340, v341, closed180)
+				return tmp345
 			})
 			tmp338 = tmp337.WithMeta(aotKeywordMapNew0("in_flow", "in_flow", int64(1), nil))
 			v339 = tmp337
@@ -14358,7 +14431,7 @@ func LoadNS() {
 						var tmp354 any
 						{ // let
 							// let binding "or__0__auto__"
-							tmp355 := aotExternalFn1(closed175, v343, v348)
+							tmp355 := aotExternalFn1(closed181, v343, v348)
 							var v356 any = tmp355
 							_ = v356
 							var tmp357 any
@@ -14374,7 +14447,7 @@ func LoadNS() {
 								tmp364 := aotExternalFn9(v342, tmp360, tmp363)
 								tmp365 := aotExternalFn8(v342, int64(1), nil, tmp364)
 								tmp366 := aotExternalFn18(v342, tmp365)
-								tmp367 := aotExternalFn2(closed175, v343, v348, tmp366)
+								tmp367 := aotExternalFn2(closed181, v343, v348, tmp366)
 								tmp357 = tmp367
 							}
 							tmp354 = tmp357
@@ -14406,7 +14479,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp345
-				tmp348 := lang.Apply1(closed176, v344)
+				tmp348 := lang.Apply1(closed182, v344)
 				return tmp348
 			})
 			tmp342 = tmp341.WithMeta(aotKeywordMapNew2("nb_ns_double_in_line", "nb_ns_double_in_line", int64(1), nil, true))
@@ -14428,7 +14501,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp347
-				tmp350 := lang.Apply1(closed177, v346)
+				tmp350 := lang.Apply1(closed183, v346)
 				return tmp350
 			})
 			tmp344 = tmp343.WithMeta(aotKeywordMapNew2("nb_single_one_line", "nb_single_one_line", int64(1), nil, true))
@@ -14455,7 +14528,7 @@ func LoadNS() {
 				var tmp353 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp354 := aotExternalFn13(closed178, v349)
+					tmp354 := aotExternalFn13(closed184, v349)
 					var v355 any = tmp354
 					_ = v355
 					var tmp356 any
@@ -14467,7 +14540,7 @@ func LoadNS() {
 						tmp359 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_flow_folded)
 						tmp360 := lang.NewVector(tmp359, v349)
 						tmp361 := aotExternalFn11(v348, tmp358, tmp360)
-						tmp362 := aotExternalFn14(closed178, v349, tmp361)
+						tmp362 := aotExternalFn14(closed184, v349, tmp361)
 						tmp356 = tmp362
 					}
 					tmp353 = tmp356
@@ -14493,7 +14566,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp351
-				tmp354 := lang.DerefValue(closed179)
+				tmp354 := lang.DerefValue(closed185)
 				return tmp354
 			})
 			tmp348 = tmp347.WithMeta(aotKeywordMapNew0("ns_directive_name", "ns_directive_name", int64(1), nil))
@@ -14515,7 +14588,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp353
-				tmp356 := lang.Apply1(closed48, v352)
+				tmp356 := lang.Apply1(closed49, v352)
 				return tmp356
 			})
 			tmp350 = tmp349.WithMeta(aotKeywordMapNew2("c_tag", "c_tag", int64(1), nil, true))
@@ -14541,7 +14614,7 @@ func LoadNS() {
 				_ = tmp356
 				var tmp359 any
 				{ // let
-					// let binding "G__28"
+					// let binding "G__30"
 					var v360 any = v355
 					_ = v360
 					// case
@@ -14551,25 +14624,25 @@ func LoadNS() {
 					// case entry 0 (key=0, collision=false)
 					if tmp362 == 0 {
 						if lang.Equals(v360, "flow-key") {
-							tmp361 = closed180
+							tmp361 = closed186
 						} else {
 						}
 						// case entry 1 (key=1, collision=false)
 					} else if tmp362 == 1 {
 						if lang.Equals(v360, "block-key") {
-							tmp361 = closed181
+							tmp361 = closed187
 						} else {
 						}
 						// case entry 2 (key=2, collision=false)
 					} else if tmp362 == 2 {
 						if lang.Equals(v360, "flow-in") {
-							tmp361 = closed180
+							tmp361 = closed186
 						} else {
 						}
 						// case entry 3 (key=3, collision=false)
 					} else if tmp362 == 3 {
 						if lang.Equals(v360, "flow-out") {
-							tmp361 = closed181
+							tmp361 = closed187
 						} else {
 						}
 					} else {
@@ -14597,7 +14670,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp357
-				tmp360 := lang.Apply1(closed182, v356)
+				tmp360 := lang.Apply1(closed188, v356)
 				return tmp360
 			})
 			tmp354 = tmp353.WithMeta(aotKeywordMapNew2("b_carriage_return", "b_carriage_return", int64(1), nil, true))
@@ -14619,7 +14692,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp359
-				tmp362 := lang.Apply1(closed183, v358)
+				tmp362 := lang.Apply1(closed189, v358)
 				return tmp362
 			})
 			tmp356 = tmp355.WithMeta(aotKeywordMapNew2("ns_dec_digit", "ns_dec_digit", int64(1), nil, true))
@@ -14656,7 +14729,7 @@ func LoadNS() {
 					var tmp371 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp372 := aotExternalFn33(closed184, v361, v362, v367)
+						tmp372 := aotExternalFn33(closed190, v361, v362, v367)
 						var v373 any = tmp372
 						_ = v373
 						var tmp374 any
@@ -14682,7 +14755,7 @@ func LoadNS() {
 							tmp391 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_comments)
 							tmp392 := aotExternalFn9(v360, tmp390, tmp391)
 							tmp393 := aotExternalFn10(v360, tmp387, tmp389, tmp392)
-							tmp394 := lang.Apply5(tmp375, closed184, v361, v362, v367, tmp393)
+							tmp394 := lang.Apply5(tmp375, closed190, v361, v362, v367, tmp393)
 							tmp374 = tmp394
 						}
 						tmp371 = tmp374
@@ -14710,7 +14783,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp363
-				tmp366 := lang.DerefValue(closed185)
+				tmp366 := lang.DerefValue(closed191)
 				return tmp366
 			})
 			tmp360 = tmp359.WithMeta(aotKeywordMapNew0("l_yaml_stream", "l_yaml_stream", int64(65), nil))
@@ -14732,7 +14805,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp365
-				tmp368 := lang.Apply1(closed186, v364)
+				tmp368 := lang.Apply1(closed192, v364)
 				return tmp368
 			})
 			tmp362 = tmp361.WithMeta(aotKeywordMapNew2("c_anchor", "c_anchor", int64(1), nil, true))
@@ -14759,7 +14832,7 @@ func LoadNS() {
 				var tmp371 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp372 := aotExternalFn13(closed187, v367)
+					tmp372 := aotExternalFn13(closed193, v367)
 					var v373 any = tmp372
 					_ = v373
 					var tmp374 any
@@ -14777,7 +14850,7 @@ func LoadNS() {
 						tmp383 := aotExternalFn36(v366, "m", tmp382)
 						tmp384 := aotExternalFn34(v366, tmp380, tmp383)
 						tmp385 := aotExternalFn11(v366, tmp379, tmp384)
-						tmp386 := aotExternalFn14(closed187, v367, tmp385)
+						tmp386 := aotExternalFn14(closed193, v367, tmp385)
 						tmp374 = tmp386
 					}
 					tmp371 = tmp374
@@ -14810,7 +14883,7 @@ func LoadNS() {
 				var tmp374 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp375 := aotExternalFn1(closed188, v369, v370)
+					tmp375 := aotExternalFn1(closed194, v369, v370)
 					var v376 any = tmp375
 					_ = v376
 					var tmp377 any
@@ -14822,7 +14895,7 @@ func LoadNS() {
 						tmp380 := lang.NewVector(tmp379, v369, v370)
 						tmp381 := aotExternalFn21(v368, "'")
 						tmp382 := aotExternalFn7(v368, tmp378, tmp380, tmp381)
-						tmp383 := aotExternalFn2(closed188, v369, v370, tmp382)
+						tmp383 := aotExternalFn2(closed194, v369, v370, tmp382)
 						tmp377 = tmp383
 					}
 					tmp374 = tmp377
@@ -14848,7 +14921,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp371
-				tmp374 := lang.Apply1(closed189, v370)
+				tmp374 := lang.Apply1(closed195, v370)
 				return tmp374
 			})
 			tmp368 = tmp367.WithMeta(aotKeywordMapNew2("s_l_comments", "s_l_comments", int64(1), nil, true))
@@ -14875,7 +14948,7 @@ func LoadNS() {
 				var tmp377 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp378 := aotExternalFn13(closed190, v373)
+					tmp378 := aotExternalFn13(closed196, v373)
 					var v379 any = tmp378
 					_ = v379
 					var tmp380 any
@@ -14891,7 +14964,7 @@ func LoadNS() {
 						tmp387 := aotExternalFn9(v372, tmp384, tmp386)
 						tmp388 := aotExternalFn8(v372, int64(0), nil, tmp387)
 						tmp389 := aotExternalFn9(v372, tmp382, tmp388)
-						tmp390 := aotExternalFn14(closed190, v373, tmp389)
+						tmp390 := aotExternalFn14(closed196, v373, tmp389)
 						tmp380 = tmp390
 					}
 					tmp377 = tmp380
@@ -14917,7 +14990,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp375
-				tmp378 := lang.Apply1(closed191, v374)
+				tmp378 := lang.Apply1(closed197, v374)
 				return tmp378
 			})
 			tmp372 = tmp371.WithMeta(aotKeywordMapNew2("c_literal", "c_literal", int64(1), nil, true))
@@ -14939,7 +15012,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp377
-				tmp380 := lang.DerefValue(closed192)
+				tmp380 := lang.DerefValue(closed198)
 				return tmp380
 			})
 			tmp374 = tmp373.WithMeta(aotKeywordMapNew0("l_bare_document", "l_bare_document", int64(37), nil))
@@ -14968,7 +15041,7 @@ func LoadNS() {
 				var tmp384 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp385 := aotExternalFn1(closed193, v379, v380)
+					tmp385 := aotExternalFn1(closed199, v379, v380)
 					var v386 any = tmp385
 					_ = v386
 					var tmp387 any
@@ -14987,7 +15060,7 @@ func LoadNS() {
 						tmp397 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp398 := aotExternalFn11(v378, tmp396, tmp397)
 						tmp399 := aotExternalFn7(v378, tmp388, tmp391, tmp398)
-						tmp400 := aotExternalFn2(closed193, v379, v380, tmp399)
+						tmp400 := aotExternalFn2(closed199, v379, v380, tmp399)
 						tmp387 = tmp400
 					}
 					tmp384 = tmp387
@@ -15013,7 +15086,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp381
-				tmp384 := lang.DerefValue(closed194)
+				tmp384 := lang.DerefValue(closed200)
 				return tmp384
 			})
 			tmp378 = tmp377.WithMeta(aotKeywordMapNew0("c_tag_handle", "c_tag_handle", int64(65), nil))
@@ -15035,7 +15108,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp383
-				tmp386 := lang.Apply1(closed195, v382)
+				tmp386 := lang.Apply1(closed201, v382)
 				return tmp386
 			})
 			tmp380 = tmp379.WithMeta(aotKeywordMapNew2("nb_double_one_line", "nb_double_one_line", int64(1), nil, true))
@@ -15057,7 +15130,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp385
-				tmp388 := lang.Apply1(closed196, v384)
+				tmp388 := lang.Apply1(closed202, v384)
 				return tmp388
 			})
 			tmp382 = tmp381.WithMeta(aotKeywordMapNew2("ns_esc_next_line", "ns_esc_next_line", int64(1), nil, true))
@@ -15079,7 +15152,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp387
-				tmp390 := lang.DerefValue(closed197)
+				tmp390 := lang.DerefValue(closed203)
 				return tmp390
 			})
 			tmp384 = tmp383.WithMeta(aotKeywordMapNew0("c_secondary_tag_handle", "c_secondary_tag_handle", int64(1), nil))
@@ -15106,7 +15179,7 @@ func LoadNS() {
 				var tmp393 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp394 := aotExternalFn13(closed198, v389)
+					tmp394 := aotExternalFn13(closed204, v389)
 					var v395 any = tmp394
 					_ = v395
 					var tmp396 any
@@ -15118,7 +15191,7 @@ func LoadNS() {
 						tmp399 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_l_block_map_implicit_entry)
 						tmp400 := lang.NewVector(tmp399, v389)
 						tmp401 := aotExternalFn11(v388, tmp398, tmp400)
-						tmp402 := aotExternalFn14(closed198, v389, tmp401)
+						tmp402 := aotExternalFn14(closed204, v389, tmp401)
 						tmp396 = tmp402
 					}
 					tmp393 = tmp396
@@ -15144,7 +15217,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp391
-				tmp394 := lang.DerefValue(closed199)
+				tmp394 := lang.DerefValue(closed205)
 				return tmp394
 			})
 			tmp388 = tmp387.WithMeta(aotKeywordMapNew0("b_comment", "b_comment", int64(1), nil))
@@ -15166,7 +15239,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp393
-				tmp396 := lang.Apply1(closed45, v392)
+				tmp396 := lang.Apply1(closed46, v392)
 				return tmp396
 			})
 			tmp390 = tmp389.WithMeta(aotKeywordMapNew2("s_space", "s_space", int64(1), nil, true))
@@ -15195,7 +15268,7 @@ func LoadNS() {
 				var tmp400 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp401 := aotExternalFn1(closed200, v395, v396)
+					tmp401 := aotExternalFn1(closed206, v395, v396)
 					var v402 any = tmp401
 					_ = v402
 					var tmp403 any
@@ -15214,7 +15287,7 @@ func LoadNS() {
 						tmp413 := aotExternalFn20(v394, int64(0), int64(1), tmp412)
 						tmp414 := aotExternalFn21(v394, "]")
 						tmp415 := lang.Apply5(tmp404, v394, tmp405, tmp408, tmp413, tmp414)
-						tmp416 := aotExternalFn2(closed200, v395, v396, tmp415)
+						tmp416 := aotExternalFn2(closed206, v395, v396, tmp415)
 						tmp403 = tmp416
 					}
 					tmp400 = tmp403
@@ -15240,7 +15313,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp397
-				tmp400 := lang.DerefValue(closed201)
+				tmp400 := lang.DerefValue(closed207)
 				return tmp400
 			})
 			tmp394 = tmp393.WithMeta(aotKeywordMapNew0("ns_s_block_map_implicit_key", "ns_s_block_map_implicit_key", int64(1), nil))
@@ -15265,12 +15338,12 @@ func LoadNS() {
 				}
 				_ = tmp400
 				var tmp403 any
-				tmp404 := aotExternalFn15(v398, closed202)
+				tmp404 := aotExternalFn15(v398, closed208)
 				if lang.IsTruthy(tmp404) {
 					var tmp405 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp406 := aotExternalFn13(closed203, v399)
+						tmp406 := aotExternalFn13(closed209, v399)
 						var v407 any = tmp406
 						_ = v407
 						var tmp408 any
@@ -15282,7 +15355,7 @@ func LoadNS() {
 							tmp411 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_separate_in_line)
 							tmp412 := aotExternalFn8(v398, int64(0), int64(1), tmp411)
 							tmp413 := aotExternalFn9(v398, tmp410, tmp412)
-							tmp414 := aotExternalFn14(closed203, v399, tmp413)
+							tmp414 := aotExternalFn14(closed209, v399, tmp413)
 							tmp408 = tmp414
 						}
 						tmp405 = tmp408
@@ -15297,7 +15370,7 @@ func LoadNS() {
 			tmp398 = lang.FnFunc1(func(p0 any) any {
 				v399 := p0
 				_ = v399
-				tmp400 := aotExternalFn15(v399, closed202)
+				tmp400 := aotExternalFn15(v399, closed208)
 				return tmp400
 			})
 			tmp396 = tmp395.WithMeta(aotKeywordMapNew1("c_s_implicit_json_key", "c_s_implicit_json_key", int64(7), int64(10), tmp398))
@@ -15319,7 +15392,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp401
-				tmp404 := lang.Apply1(closed204, v400)
+				tmp404 := lang.Apply1(closed210, v400)
 				return tmp404
 			})
 			tmp398 = tmp397.WithMeta(aotKeywordMapNew2("nb_json", "nb_json", int64(1), nil, true))
@@ -15341,7 +15414,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp403
-				tmp406 := lang.Apply1(closed160, v402)
+				tmp406 := lang.Apply1(closed165, v402)
 				return tmp406
 			})
 			tmp400 = tmp399.WithMeta(aotKeywordMapNew2("c_escape", "c_escape", int64(1), nil, true))
@@ -15363,7 +15436,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp405
-				tmp408 := lang.Apply1(closed205, v404)
+				tmp408 := lang.Apply1(closed211, v404)
 				return tmp408
 			})
 			tmp402 = tmp401.WithMeta(aotKeywordMapNew0("s_white", "s_white", int64(65), nil))
@@ -15390,7 +15463,7 @@ func LoadNS() {
 				var tmp411 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp412 := aotExternalFn13(closed206, v407)
+					tmp412 := aotExternalFn13(closed212, v407)
 					var v413 any = tmp412
 					_ = v413
 					var tmp414 any
@@ -15404,7 +15477,7 @@ func LoadNS() {
 						tmp419 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_flow_line_prefix)
 						tmp420 := lang.NewVector(tmp419, v407)
 						tmp421 := aotExternalFn7(v406, tmp416, tmp418, tmp420)
-						tmp422 := aotExternalFn14(closed206, v407, tmp421)
+						tmp422 := aotExternalFn14(closed212, v407, tmp421)
 						tmp414 = tmp422
 					}
 					tmp411 = tmp414
@@ -15431,9 +15504,9 @@ func LoadNS() {
 				}
 				_ = tmp409
 				var tmp412 any
-				tmp413 := aotExternalFn15(v408, closed207)
+				tmp413 := aotExternalFn15(v408, closed213)
 				if lang.IsTruthy(tmp413) {
-					tmp414 := lang.DerefValue(closed208)
+					tmp414 := lang.DerefValue(closed214)
 					tmp412 = tmp414
 				} else {
 					tmp412 = false
@@ -15444,7 +15517,7 @@ func LoadNS() {
 			tmp408 = lang.FnFunc1(func(p0 any) any {
 				v409 := p0
 				_ = v409
-				tmp410 := aotExternalFn15(v409, closed207)
+				tmp410 := aotExternalFn15(v409, closed213)
 				return tmp410
 			})
 			tmp406 = tmp405.WithMeta(aotKeywordMapNew1("c_ns_anchor_property", "c_ns_anchor_property", int64(65), nil, tmp408))
@@ -15466,7 +15539,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp411
-				tmp414 := lang.DerefValue(closed209)
+				tmp414 := lang.DerefValue(closed215)
 				return tmp414
 			})
 			tmp408 = tmp407.WithMeta(aotKeywordMapNew0("ns_global_tag_prefix", "ns_global_tag_prefix", int64(1), nil))
@@ -15488,7 +15561,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp413
-				tmp416 := lang.Apply1(closed210, v412)
+				tmp416 := lang.Apply1(closed216, v412)
 				return tmp416
 			})
 			tmp410 = tmp409.WithMeta(aotKeywordMapNew2("c_alias", "c_alias", int64(1), nil, true))
@@ -15510,7 +15583,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp415
-				tmp418 := lang.DerefValue(closed211)
+				tmp418 := lang.DerefValue(closed217)
 				return tmp418
 			})
 			tmp412 = tmp411.WithMeta(aotKeywordMapNew0("ns_anchor_char", "ns_anchor_char", int64(1), nil))
@@ -15539,7 +15612,7 @@ func LoadNS() {
 				var tmp422 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp423 := aotExternalFn1(closed212, v417, v418)
+					tmp423 := aotExternalFn1(closed218, v417, v418)
 					var v424 any = tmp423
 					_ = v424
 					var tmp425 any
@@ -15553,7 +15626,7 @@ func LoadNS() {
 						tmp430 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_json_key_entry)
 						tmp431 := lang.NewVector(tmp430, v417, v418)
 						tmp432 := aotExternalFn10(v416, tmp427, tmp429, tmp431)
-						tmp433 := aotExternalFn2(closed212, v417, v418, tmp432)
+						tmp433 := aotExternalFn2(closed218, v417, v418, tmp432)
 						tmp425 = tmp433
 					}
 					tmp422 = tmp425
@@ -15586,7 +15659,7 @@ func LoadNS() {
 				var tmp424 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp425 := aotExternalFn1(closed213, v419, v420)
+					tmp425 := aotExternalFn1(closed219, v419, v420)
 					var v426 any = tmp425
 					_ = v426
 					var tmp427 any
@@ -15598,7 +15671,7 @@ func LoadNS() {
 						tmp430 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_collection)
 						tmp431 := lang.NewVector(tmp430, v419, v420)
 						tmp432 := aotExternalFn11(v418, tmp429, tmp431)
-						tmp433 := aotExternalFn2(closed213, v419, v420, tmp432)
+						tmp433 := aotExternalFn2(closed219, v419, v420, tmp432)
 						tmp427 = tmp433
 					}
 					tmp424 = tmp427
@@ -15631,7 +15704,7 @@ func LoadNS() {
 				var tmp426 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp427 := aotExternalFn1(closed214, v421, v422)
+					tmp427 := aotExternalFn1(closed220, v421, v422)
 					var v428 any = tmp427
 					_ = v428
 					var tmp429 any
@@ -15643,7 +15716,7 @@ func LoadNS() {
 						tmp432 := lang.NewVector(tmp431, v421, v422)
 						tmp433 := aotExternalFn21(v420, "\"")
 						tmp434 := aotExternalFn7(v420, tmp430, tmp432, tmp433)
-						tmp435 := aotExternalFn2(closed214, v421, v422, tmp434)
+						tmp435 := aotExternalFn2(closed220, v421, v422, tmp434)
 						tmp429 = tmp435
 					}
 					tmp426 = tmp429
@@ -15669,7 +15742,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp423
-				tmp426 := lang.Apply1(closed215, v422)
+				tmp426 := lang.Apply1(closed221, v422)
 				return tmp426
 			})
 			tmp420 = tmp419.WithMeta(aotKeywordMapNew2("ns_ascii_letter", "ns_ascii_letter", int64(1), nil, true))
@@ -15691,7 +15764,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp425
-				tmp428 := lang.DerefValue(closed216)
+				tmp428 := lang.DerefValue(closed222)
 				return tmp428
 			})
 			tmp422 = tmp421.WithMeta(aotKeywordMapNew0("l_comment", "l_comment", int64(1), nil))
@@ -15700,7 +15773,7 @@ func LoadNS() {
 		}
 		var_yaml_DASH_parser_DOT_grammar_PRODUCTIONS = ns.InternWithValue(tmp0, lang.NewMapUniqueKeys(kw_s_DASH_separate, tmp2, kw_nb_DASH_double_DASH_char, tmp4, kw_s_DASH_l_PLUS_block_DASH_collection, tmp6, kw_c_DASH_collect_DASH_entry, tmp8, kw_ns_DASH_s_DASH_implicit_DASH_yaml_DASH_key, tmp10, kw_c_DASH_ns_DASH_properties, tmp12, kw_ns_DASH_flow_DASH_map_DASH_explicit_DASH_entry, tmp14, kw_ns_DASH_flow_DASH_node, tmp16, kw_l_DASH_nb_DASH_folded_DASH_lines, tmp18, kw_b_DASH_l_DASH_folded, tmp20, kw_b_DASH_l_DASH_spaced, tmp22, kw_ns_DASH_esc_DASH_vertical_DASH_tab, tmp24, kw_c_DASH_flow_DASH_indicator, tmp26, kw_c_DASH_mapping_DASH_value, tmp28, kw_ns_DASH_esc_DASH_line_DASH_separator, tmp30, kw_c_DASH_sequence_DASH_entry, tmp32, kw_c_DASH_double_DASH_quote, tmp34, kw_s_DASH_separate_DASH_lines, tmp36, kw_ns_DASH_hex_DASH_digit, tmp38, kw_l_PLUS_block_DASH_mapping, tmp40, kw_ns_DASH_esc_DASH_32_DASH_bit, tmp42, kw_c_DASH_directive, tmp44, kw_s_DASH_indent_DASH_lt, tmp46, kw_ns_DASH_s_DASH_flow_DASH_seq_DASH_entries, tmp48, kw_ns_DASH_tag_DASH_prefix, tmp50, kw_ns_DASH_tag_DASH_char, tmp52, kw_l_DASH_trail_DASH_comments, tmp54, kw_l_DASH_directive_DASH_document, tmp56, kw_nb_DASH_double_DASH_text, tmp58, kw_c_DASH_ns_DASH_tag_DASH_property, tmp60, kw_l_DASH_keep_DASH_empty, tmp62, kw_s_DASH_ns_DASH_plain_DASH_next_DASH_line, tmp64, kw_ns_DASH_single_DASH_char, tmp66, kw_c_DASH_l_DASH_block_DASH_seq_DASH_entry, tmp68, kw_ns_DASH_esc_DASH_null, tmp70, kw_ns_DASH_anchor_DASH_name, tmp72, kw_ns_DASH_directive_DASH_parameter, tmp74, kw_l_DASH_nb_DASH_diff_DASH_lines, tmp76, kw_s_DASH_double_DASH_escaped, tmp78, kw_seq_DASH_spaces, tmp80, kw_s_DASH_tab, tmp82, kw_ns_DASH_esc_DASH_space, tmp84, kw_c_DASH_l_DASH_block_DASH_map_DASH_explicit_DASH_key, tmp86, kw_s_DASH_indent_DASH_le, tmp88, kw_c_DASH_primary_DASH_tag_DASH_handle, tmp90, kw_c_DASH_comment, tmp92, kw_c_DASH_indicator, tmp94, kw_c_DASH_l_DASH_block_DASH_map_DASH_explicit_DASH_entry, tmp96, kw_ns_DASH_plain_DASH_char, tmp98, kw_c_DASH_l_PLUS_folded, tmp100, kw_ns_DASH_esc_DASH_escape, tmp102, kw_l_DASH_directive, tmp104, kw_ns_DASH_plain_DASH_one_DASH_line, tmp106, kw_l_DASH_empty, tmp108, kw_nb_DASH_single_DASH_char, tmp110, kw_b_DASH_chomped_DASH_last, tmp112, kw_e_DASH_node, tmp114, kw_ns_DASH_yaml_DASH_version, tmp116, kw_b_DASH_break, tmp118, kw_nb_DASH_ns_DASH_single_DASH_in_DASH_line, tmp120, kw_ns_DASH_flow_DASH_pair, tmp122, kw_l_DASH_folded_DASH_content, tmp124, kw_nb_DASH_single_DASH_text, tmp126, kw_s_DASH_flow_DASH_line_DASH_prefix, tmp128, kw_c_DASH_ns_DASH_flow_DASH_map_DASH_empty_DASH_key_DASH_entry, tmp130, kw_s_DASH_separate_DASH_in_DASH_line, tmp132, kw_ns_DASH_esc_DASH_8_DASH_bit, tmp134, kw_ns_DASH_flow_DASH_pair_DASH_entry, tmp136, kw_ns_DASH_plain_DASH_safe_DASH_in, tmp138, kw_ns_DASH_esc_DASH_double_DASH_quote, tmp140, kw_l_DASH_document_DASH_prefix, tmp142, kw_s_DASH_line_DASH_prefix, tmp144, kw_ns_DASH_plain_DASH_safe_DASH_out, tmp146, kw_c_DASH_flow_DASH_json_DASH_content, tmp148, kw_s_DASH_single_DASH_next_DASH_line, tmp150, kw_c_DASH_forbidden, tmp152, kw_ns_DASH_yaml_DASH_directive, tmp154, kw_ns_DASH_esc_DASH_slash, tmp156, kw_s_DASH_double_DASH_next_DASH_line, tmp158, kw_b_DASH_non_DASH_content, tmp160, kw_ns_DASH_double_DASH_char, tmp162, kw_b_DASH_as_DASH_space, tmp164, kw_ns_DASH_esc_DASH_horizontal_DASH_tab, tmp166, kw_ns_DASH_plain, tmp168, kw_e_DASH_scalar, tmp170, kw_s_DASH_l_PLUS_flow_DASH_in_DASH_block, tmp172, kw_ns_DASH_esc_DASH_backspace, tmp174, kw_c_DASH_mapping_DASH_start, tmp176, kw_l_DASH_explicit_DASH_document, tmp178, kw_b_DASH_as_DASH_line_DASH_feed, tmp180, kw_ns_DASH_esc_DASH_carriage_DASH_return, tmp182, kw_c_DASH_sequence_DASH_start, tmp184, kw_nb_DASH_single_DASH_multi_DASH_line, tmp186, kw_b_DASH_line_DASH_feed, tmp188, kw_c_DASH_flow_DASH_mapping, tmp190, kw_c_DASH_ns_DASH_alias_DASH_node, tmp192, kw_l_DASH_any_DASH_document, tmp194, kw_c_DASH_chomping_DASH_indicator, tmp196, kw_s_DASH_nb_DASH_spaced_DASH_text, tmp198, kw_c_DASH_mapping_DASH_key, tmp200, kw_c_DASH_ns_DASH_flow_DASH_map_DASH_adjacent_DASH_value, tmp202, kw_ns_DASH_plain_DASH_safe, tmp204, kw_c_DASH_single_DASH_quote, tmp206, kw_c_DASH_quoted_DASH_quote, tmp208, kw_c_DASH_ns_DASH_flow_DASH_map_DASH_json_DASH_key_DASH_entry, tmp210, kw_s_DASH_l_PLUS_block_DASH_scalar, tmp212, kw_ns_DASH_word_DASH_char, tmp214, kw_c_DASH_ns_DASH_local_DASH_tag_DASH_prefix, tmp216, kw_l_DASH_strip_DASH_empty, tmp218, kw_c_DASH_named_DASH_tag_DASH_handle, tmp220, kw_c_DASH_document_DASH_end, tmp222, kw_c_DASH_l_DASH_block_DASH_map_DASH_implicit_DASH_value, tmp224, kw_c_DASH_ns_DASH_shorthand_DASH_tag, tmp226, kw_ns_DASH_flow_DASH_map_DASH_yaml_DASH_key_DASH_entry, tmp228, kw_ns_DASH_flow_DASH_content, tmp230, kw_l_DASH_literal_DASH_content, tmp232, kw_l_DASH_nb_DASH_same_DASH_lines, tmp234, kw_c_DASH_b_DASH_block_DASH_header, tmp236, kw_ns_DASH_l_DASH_block_DASH_map_DASH_implicit_DASH_entry, tmp238, kw_ns_DASH_reserved_DASH_directive, tmp240, kw_l_DASH_chomped_DASH_empty, tmp242, kw_s_DASH_block_DASH_line_DASH_prefix, tmp244, kw_ns_DASH_flow_DASH_seq_DASH_entry, tmp246, kw_c_DASH_verbatim_DASH_tag, tmp248, kw_c_DASH_nb_DASH_comment_DASH_text, tmp250, kw_ns_DASH_flow_DASH_map_DASH_entry, tmp252, kw_b_DASH_l_DASH_trimmed, tmp254, kw_ns_DASH_flow_DASH_yaml_DASH_content, tmp256, kw_ns_DASH_tag_DASH_directive, tmp258, kw_ns_DASH_l_DASH_compact_DASH_sequence, tmp260, kw_l_DASH_document_DASH_suffix, tmp262, kw_ns_DASH_esc_DASH_paragraph_DASH_separator, tmp264, kw_c_DASH_folded, tmp266, kw_ns_DASH_s_DASH_flow_DASH_map_DASH_entries, tmp268, kw_s_DASH_indent, tmp270, kw_c_DASH_sequence_DASH_end, tmp272, kw_b_DASH_char, tmp274, kw_b_DASH_nb_DASH_literal_DASH_next, tmp276, kw_c_DASH_byte_DASH_order_DASH_mark, tmp278, kw_l_DASH_nb_DASH_literal_DASH_text, tmp280, kw_ns_DASH_esc_DASH_16_DASH_bit, tmp282, kw_c_DASH_reserved, tmp284, kw_c_DASH_mapping_DASH_end, tmp286, kw_ns_DASH_esc_DASH_non_DASH_breaking_DASH_space, tmp288, kw_s_DASH_b_DASH_comment, tmp290, kw_c_DASH_flow_DASH_json_DASH_node, tmp292, kw_c_DASH_ns_DASH_esc_DASH_char, tmp294, kw_s_DASH_nb_DASH_folded_DASH_text, tmp296, kw_ns_DASH_esc_DASH_line_DASH_feed, tmp298, kw_c_DASH_non_DASH_specific_DASH_tag, tmp300, kw_nb_DASH_double_DASH_multi_DASH_line, tmp302, kw_ns_DASH_esc_DASH_form_DASH_feed, tmp304, kw_c_DASH_ns_DASH_flow_DASH_pair_DASH_json_DASH_key_DASH_entry, tmp306, kw_ns_DASH_flow_DASH_yaml_DASH_node, tmp308, kw_ns_DASH_esc_DASH_backslash, tmp310, kw_ns_DASH_flow_DASH_pair_DASH_yaml_DASH_key_DASH_entry, tmp312, kw_c_DASH_l_PLUS_literal, tmp314, kw_l_DASH_block_DASH_map_DASH_explicit_DASH_value, tmp316, kw_c_DASH_directives_DASH_end, tmp318, kw_ns_DASH_esc_DASH_bell, tmp320, kw_s_DASH_l_PLUS_block_DASH_node, tmp322, kw_ns_DASH_uri_DASH_char, tmp324, kw_c_DASH_printable, tmp326, kw_ns_DASH_plain_DASH_multi_DASH_line, tmp328, kw_nb_DASH_char, tmp330, kw_ns_DASH_plain_DASH_first, tmp332, kw_l_DASH_nb_DASH_spaced_DASH_lines, tmp334, kw_ns_DASH_char, tmp336, kw_in_DASH_flow, tmp338, kw_l_PLUS_block_DASH_sequence, tmp340, kw_nb_DASH_ns_DASH_double_DASH_in_DASH_line, tmp342, kw_nb_DASH_single_DASH_one_DASH_line, tmp344, kw_s_DASH_double_DASH_break, tmp346, kw_ns_DASH_directive_DASH_name, tmp348, kw_c_DASH_tag, tmp350, kw_nb_DASH_ns_DASH_plain_DASH_in_DASH_line, tmp352, kw_b_DASH_carriage_DASH_return, tmp354, kw_ns_DASH_dec_DASH_digit, tmp356, kw_s_DASH_l_PLUS_block_DASH_indented, tmp358, kw_l_DASH_yaml_DASH_stream, tmp360, kw_c_DASH_anchor, tmp362, kw_c_DASH_indentation_DASH_indicator, tmp364, kw_c_DASH_single_DASH_quoted, tmp366, kw_s_DASH_l_DASH_comments, tmp368, kw_ns_DASH_l_DASH_compact_DASH_mapping, tmp370, kw_c_DASH_literal, tmp372, kw_l_DASH_bare_DASH_document, tmp374, kw_c_DASH_ns_DASH_flow_DASH_map_DASH_separate_DASH_value, tmp376, kw_c_DASH_tag_DASH_handle, tmp378, kw_nb_DASH_double_DASH_one_DASH_line, tmp380, kw_ns_DASH_esc_DASH_next_DASH_line, tmp382, kw_c_DASH_secondary_DASH_tag_DASH_handle, tmp384, kw_ns_DASH_l_DASH_block_DASH_map_DASH_entry, tmp386, kw_b_DASH_comment, tmp388, kw_s_DASH_space, tmp390, kw_c_DASH_flow_DASH_sequence, tmp392, kw_ns_DASH_s_DASH_block_DASH_map_DASH_implicit_DASH_key, tmp394, kw_c_DASH_s_DASH_implicit_DASH_json_DASH_key, tmp396, kw_nb_DASH_json, tmp398, kw_c_DASH_escape, tmp400, kw_s_DASH_white, tmp402, kw_s_DASH_flow_DASH_folded, tmp404, kw_c_DASH_ns_DASH_anchor_DASH_property, tmp406, kw_ns_DASH_global_DASH_tag_DASH_prefix, tmp408, kw_c_DASH_alias, tmp410, kw_ns_DASH_anchor_DASH_char, tmp412, kw_ns_DASH_flow_DASH_map_DASH_implicit_DASH_entry, tmp414, kw_s_DASH_l_PLUS_block_DASH_in_DASH_block, tmp416, kw_c_DASH_double_DASH_quoted, tmp418, kw_ns_DASH_ascii_DASH_letter, tmp420, kw_l_DASH_comment, tmp422), true)
 		var_yaml_DASH_parser_DOT_grammar_PRODUCTIONS.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4291), kw_column, int(6), kw_end_DASH_line, int(4291), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4291), kw_column, int(6), kw_end_DASH_line, int(4291), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_PRODUCTIONS)
 		}, false)
 	}
 	// TOP
@@ -15724,7 +15797,7 @@ func LoadNS() {
 		aotDirectFn0 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_TOP = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_TOP.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(12), kw_column, int(6), kw_end_DASH_line, int(12), kw_end_DASH_column, int(8), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(12), kw_column, int(6), kw_end_DASH_line, int(12), kw_end_DASH_column, int(8), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_TOP)
 		}, false)
 	}
 	// b_as_line_feed
@@ -15745,7 +15818,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed94)
+				tmp8 := lang.DerefValue(closed95)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("b_as_line_feed", "b_as_line_feed", int64(1), nil))
@@ -15755,7 +15828,7 @@ func LoadNS() {
 		aotDirectFn3 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_as_line_feed = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_as_line_feed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(559), kw_column, int(6), kw_end_DASH_line, int(559), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(559), kw_column, int(6), kw_end_DASH_line, int(559), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_as_line_feed)
 		}, false)
 	}
 	// b_as_space
@@ -15776,7 +15849,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed86)
+				tmp8 := lang.DerefValue(closed87)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("b_as_space", "b_as_space", int64(1), nil))
@@ -15786,7 +15859,7 @@ func LoadNS() {
 		aotDirectFn4 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_as_space = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_as_space.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1214), kw_column, int(6), kw_end_DASH_line, int(1214), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1214), kw_column, int(6), kw_end_DASH_line, int(1214), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_as_space)
 		}, false)
 	}
 	// b_break
@@ -15807,7 +15880,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed63, v4)
+				tmp8 := lang.Apply1(closed64, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("b_break", "b_break", int64(1), nil, true))
@@ -15817,7 +15890,7 @@ func LoadNS() {
 		aotDirectFn5 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_break = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_break.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(548), kw_column, int(6), kw_end_DASH_line, int(548), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(548), kw_column, int(6), kw_end_DASH_line, int(548), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_break)
 		}, false)
 	}
 	// b_carriage_return
@@ -15838,7 +15911,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed182, v4)
+				tmp8 := lang.Apply1(closed188, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("b_carriage_return", "b_carriage_return", int64(1), nil, true))
@@ -15848,7 +15921,7 @@ func LoadNS() {
 		aotDirectFn6 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_carriage_return = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_carriage_return.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(513), kw_column, int(6), kw_end_DASH_line, int(513), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(513), kw_column, int(6), kw_end_DASH_line, int(513), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_carriage_return)
 		}, false)
 	}
 	// b_char
@@ -15869,7 +15942,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed143, v4)
+				tmp8 := lang.Apply1(closed146, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("b_char", "b_char", int64(1), nil, true))
@@ -15879,7 +15952,7 @@ func LoadNS() {
 		aotDirectFn7 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(524), kw_column, int(6), kw_end_DASH_line, int(524), kw_end_DASH_column, int(11), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(524), kw_column, int(6), kw_end_DASH_line, int(524), kw_end_DASH_column, int(11), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_char)
 		}, false)
 	}
 	// b_chomped_last
@@ -15905,7 +15978,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed60, v5)
+					tmp10 := aotExternalFn13(closed61, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -15923,7 +15996,7 @@ func LoadNS() {
 						tmp21 := aotExternalFn11(v4, tmp19, tmp20)
 						tmp22 := lang.NewMap("clip", tmp15, "keep", tmp18, "strip", tmp21)
 						tmp23 := aotExternalFn3(v4, v5, tmp22)
-						tmp24 := aotExternalFn14(closed60, v5, tmp23)
+						tmp24 := aotExternalFn14(closed61, v5, tmp23)
 						tmp12 = tmp24
 					}
 					tmp9 = tmp12
@@ -15937,7 +16010,7 @@ func LoadNS() {
 		aotDirectFn8 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_chomped_last = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_chomped_last.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3213), kw_column, int(6), kw_end_DASH_line, int(3213), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3213), kw_column, int(6), kw_end_DASH_line, int(3213), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_chomped_last)
 		}, false)
 	}
 	// b_comment
@@ -15958,7 +16031,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed199)
+				tmp8 := lang.DerefValue(closed205)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("b_comment", "b_comment", int64(1), nil))
@@ -15968,7 +16041,7 @@ func LoadNS() {
 		aotDirectFn9 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_comment = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_comment.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1280), kw_column, int(6), kw_end_DASH_line, int(1280), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1280), kw_column, int(6), kw_end_DASH_line, int(1280), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_comment)
 		}, false)
 	}
 	// b_l_folded
@@ -16021,7 +16094,7 @@ func LoadNS() {
 		aotDirectFn10 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_l_folded = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_l_folded.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1226), kw_column, int(6), kw_end_DASH_line, int(1226), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1226), kw_column, int(6), kw_end_DASH_line, int(1226), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_l_folded)
 		}, false)
 	}
 	// b_l_spaced
@@ -16073,7 +16146,7 @@ func LoadNS() {
 		aotDirectFn11 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_l_spaced = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_l_spaced.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3500), kw_column, int(6), kw_end_DASH_line, int(3500), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3500), kw_column, int(6), kw_end_DASH_line, int(3500), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_l_spaced)
 		}, false)
 	}
 	// b_l_trimmed
@@ -16101,7 +16174,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed133, v5, v6)
+					tmp11 := aotExternalFn1(closed135, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -16113,7 +16186,7 @@ func LoadNS() {
 						tmp16 := lang.NewVector(tmp15, v5, v6)
 						tmp17 := aotExternalFn8(v4, int64(1), nil, tmp16)
 						tmp18 := aotExternalFn9(v4, tmp14, tmp17)
-						tmp19 := aotExternalFn2(closed133, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed135, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -16127,7 +16200,7 @@ func LoadNS() {
 		aotDirectFn12 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_l_trimmed = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_l_trimmed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1195), kw_column, int(6), kw_end_DASH_line, int(1195), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1195), kw_column, int(6), kw_end_DASH_line, int(1195), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_l_trimmed)
 		}, false)
 	}
 	// b_line_feed
@@ -16148,7 +16221,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed98, v4)
+				tmp8 := lang.Apply1(closed99, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("b_line_feed", "b_line_feed", int64(1), nil, true))
@@ -16158,7 +16231,7 @@ func LoadNS() {
 		aotDirectFn13 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_line_feed = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_line_feed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(502), kw_column, int(6), kw_end_DASH_line, int(502), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(502), kw_column, int(6), kw_end_DASH_line, int(502), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_line_feed)
 		}, false)
 	}
 	// b_nb_literal_next
@@ -16184,7 +16257,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed144, v5)
+					tmp10 := aotExternalFn13(closed147, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -16195,7 +16268,7 @@ func LoadNS() {
 						tmp14 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_nb_literal_text)
 						tmp15 := lang.NewVector(tmp14, v5)
 						tmp16 := aotExternalFn9(v4, tmp13, tmp15)
-						tmp17 := aotExternalFn14(closed144, v5, tmp16)
+						tmp17 := aotExternalFn14(closed147, v5, tmp16)
 						tmp12 = tmp17
 					}
 					tmp9 = tmp12
@@ -16209,7 +16282,7 @@ func LoadNS() {
 		aotDirectFn14 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_nb_literal_next = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_nb_literal_next.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3373), kw_column, int(6), kw_end_DASH_line, int(3373), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3373), kw_column, int(6), kw_end_DASH_line, int(3373), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_nb_literal_next)
 		}, false)
 	}
 	// b_non_content
@@ -16230,7 +16303,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed84)
+				tmp8 := lang.DerefValue(closed85)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("b_non_content", "b_non_content", int64(1), nil))
@@ -16240,7 +16313,7 @@ func LoadNS() {
 		aotDirectFn15 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_b_non_content = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_b_non_content.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(571), kw_column, int(6), kw_end_DASH_line, int(571), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(571), kw_column, int(6), kw_end_DASH_line, int(571), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_b_non_content)
 		}, false)
 	}
 	// c_alias
@@ -16261,7 +16334,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed210, v4)
+				tmp8 := lang.Apply1(closed216, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_alias", "c_alias", int64(1), nil, true))
@@ -16271,7 +16344,7 @@ func LoadNS() {
 		aotDirectFn16 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_alias = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_alias.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(390), kw_column, int(6), kw_end_DASH_line, int(390), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(390), kw_column, int(6), kw_end_DASH_line, int(390), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_alias)
 		}, false)
 	}
 	// c_anchor
@@ -16292,7 +16365,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed186, v4)
+				tmp8 := lang.Apply1(closed192, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_anchor", "c_anchor", int64(1), nil, true))
@@ -16302,7 +16375,7 @@ func LoadNS() {
 		aotDirectFn17 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_anchor = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_anchor.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(379), kw_column, int(6), kw_end_DASH_line, int(379), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(379), kw_column, int(6), kw_end_DASH_line, int(379), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_anchor)
 		}, false)
 	}
 	// c_b_block_header
@@ -16328,7 +16401,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed124, v5)
+					tmp10 := aotExternalFn13(closed126, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -16356,7 +16429,7 @@ func LoadNS() {
 						tmp31 := aotExternalFn11(v4, tmp21, tmp30)
 						tmp32 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_b_comment)
 						tmp33 := aotExternalFn9(v4, tmp31, tmp32)
-						tmp34 := aotExternalFn14(closed124, v5, tmp33)
+						tmp34 := aotExternalFn14(closed126, v5, tmp33)
 						tmp12 = tmp34
 					}
 					tmp9 = tmp12
@@ -16370,7 +16443,7 @@ func LoadNS() {
 		aotDirectFn18 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_b_block_header = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_b_block_header.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3098), kw_column, int(6), kw_end_DASH_line, int(3098), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3098), kw_column, int(6), kw_end_DASH_line, int(3098), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_b_block_header)
 		}, false)
 	}
 	// c_byte_order_mark
@@ -16391,7 +16464,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed145, v4)
+				tmp8 := lang.Apply1(closed148, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_byte_order_mark", "c_byte_order_mark", int64(1), nil, true))
@@ -16401,7 +16474,7 @@ func LoadNS() {
 		aotDirectFn19 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_byte_order_mark = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_byte_order_mark.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(269), kw_column, int(6), kw_end_DASH_line, int(269), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(269), kw_column, int(6), kw_end_DASH_line, int(269), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_byte_order_mark)
 		}, false)
 	}
 	// c_chomping_indicator
@@ -16422,7 +16495,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed103)
+				tmp8 := lang.DerefValue(closed104)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_chomping_indicator", "c_chomping_indicator", int64(1), nil))
@@ -16432,7 +16505,7 @@ func LoadNS() {
 		aotDirectFn20 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_chomping_indicator = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_chomping_indicator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3173), kw_column, int(6), kw_end_DASH_line, int(3173), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3173), kw_column, int(6), kw_end_DASH_line, int(3173), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_chomping_indicator)
 		}, false)
 	}
 	// c_collect_entry
@@ -16463,7 +16536,7 @@ func LoadNS() {
 		aotDirectFn21 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_collect_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_collect_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(313), kw_column, int(6), kw_end_DASH_line, int(313), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(313), kw_column, int(6), kw_end_DASH_line, int(313), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_collect_entry)
 		}, false)
 	}
 	// c_comment
@@ -16484,7 +16557,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed49, v4)
+				tmp8 := lang.Apply1(closed50, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_comment", "c_comment", int64(1), nil, true))
@@ -16494,7 +16567,7 @@ func LoadNS() {
 		aotDirectFn22 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_comment = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_comment.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(368), kw_column, int(6), kw_end_DASH_line, int(368), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(368), kw_column, int(6), kw_end_DASH_line, int(368), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_comment)
 		}, false)
 	}
 	// c_directive
@@ -16515,7 +16588,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed23, v4)
+				tmp8 := lang.Apply1(closed24, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_directive", "c_directive", int64(1), nil, true))
@@ -16525,7 +16598,7 @@ func LoadNS() {
 		aotDirectFn23 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_directive = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_directive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(456), kw_column, int(6), kw_end_DASH_line, int(456), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(456), kw_column, int(6), kw_end_DASH_line, int(456), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_directive)
 		}, false)
 	}
 	// c_directives_end
@@ -16546,7 +16619,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed164)
+				tmp8 := lang.DerefValue(closed169)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_directives_end", "c_directives_end", int64(65), nil))
@@ -16556,7 +16629,7 @@ func LoadNS() {
 		aotDirectFn24 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_directives_end = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_directives_end.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4074), kw_column, int(6), kw_end_DASH_line, int(4074), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4074), kw_column, int(6), kw_end_DASH_line, int(4074), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_directives_end)
 		}, false)
 	}
 	// c_document_end
@@ -16577,7 +16650,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed117)
+				tmp8 := lang.DerefValue(closed119)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_document_end", "c_document_end", int64(65), nil))
@@ -16587,7 +16660,7 @@ func LoadNS() {
 		aotDirectFn25 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_document_end = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_document_end.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4104), kw_column, int(6), kw_end_DASH_line, int(4104), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4104), kw_column, int(6), kw_end_DASH_line, int(4104), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_document_end)
 		}, false)
 	}
 	// c_double_quote
@@ -16618,7 +16691,7 @@ func LoadNS() {
 		aotDirectFn26 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_double_quote = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_double_quote.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(445), kw_column, int(6), kw_end_DASH_line, int(445), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(445), kw_column, int(6), kw_end_DASH_line, int(445), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_double_quote)
 		}, false)
 	}
 	// c_double_quoted
@@ -16646,7 +16719,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed214, v5, v6)
+					tmp11 := aotExternalFn1(closed220, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -16658,7 +16731,7 @@ func LoadNS() {
 						tmp16 := lang.NewVector(tmp15, v5, v6)
 						tmp17 := aotExternalFn21(v4, "\"")
 						tmp18 := aotExternalFn7(v4, tmp14, tmp16, tmp17)
-						tmp19 := aotExternalFn2(closed214, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed220, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -16672,7 +16745,7 @@ func LoadNS() {
 		aotDirectFn27 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_double_quoted = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_double_quoted.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1912), kw_column, int(6), kw_end_DASH_line, int(1912), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1912), kw_column, int(6), kw_end_DASH_line, int(1912), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_double_quoted)
 		}, false)
 	}
 	// c_escape
@@ -16693,7 +16766,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed160, v4)
+				tmp8 := lang.Apply1(closed165, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_escape", "c_escape", int64(1), nil, true))
@@ -16703,7 +16776,7 @@ func LoadNS() {
 		aotDirectFn28 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_escape = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_escape.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(776), kw_column, int(6), kw_end_DASH_line, int(776), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(776), kw_column, int(6), kw_end_DASH_line, int(776), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_escape)
 		}, false)
 	}
 	// c_flow_indicator
@@ -16734,7 +16807,7 @@ func LoadNS() {
 		aotDirectFn29 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_flow_indicator = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_flow_indicator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(491), kw_column, int(6), kw_end_DASH_line, int(491), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(491), kw_column, int(6), kw_end_DASH_line, int(491), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_flow_indicator)
 		}, false)
 	}
 	// c_flow_json_content
@@ -16760,12 +16833,12 @@ func LoadNS() {
 				}
 				_ = tmp7
 				var tmp10 any
-				tmp11 := aotExternalFn15(v4, closed77)
+				tmp11 := aotExternalFn15(v4, closed78)
 				if lang.IsTruthy(tmp11) {
 					var tmp12 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp13 := aotExternalFn1(closed78, v5, v6)
+						tmp13 := aotExternalFn1(closed79, v5, v6)
 						var v14 any = tmp13
 						_ = v14
 						var tmp15 any
@@ -16782,7 +16855,7 @@ func LoadNS() {
 							tmp23 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_double_quoted)
 							tmp24 := lang.NewVector(tmp23, v5, v6)
 							tmp25 := lang.Apply5(tmp16, v4, tmp18, tmp20, tmp22, tmp24)
-							tmp26 := aotExternalFn2(closed78, v5, v6, tmp25)
+							tmp26 := aotExternalFn2(closed79, v5, v6, tmp25)
 							tmp15 = tmp26
 						}
 						tmp12 = tmp15
@@ -16797,7 +16870,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed77)
+				tmp6 := aotExternalFn15(v5, closed78)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_flow_json_content", "c_flow_json_content", int64(7), int64(1), tmp4))
@@ -16807,7 +16880,7 @@ func LoadNS() {
 		aotDirectFn30 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_flow_json_content = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_flow_json_content.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2974), kw_column, int(6), kw_end_DASH_line, int(2974), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2974), kw_column, int(6), kw_end_DASH_line, int(2974), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_flow_json_content)
 		}, false)
 	}
 	// c_flow_json_node
@@ -16835,7 +16908,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed152, v5, v6)
+					tmp11 := aotExternalFn1(closed156, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -16851,7 +16924,7 @@ func LoadNS() {
 						tmp20 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_flow_json_content)
 						tmp21 := lang.NewVector(tmp20, v5, v6)
 						tmp22 := aotExternalFn9(v4, tmp19, tmp21)
-						tmp23 := aotExternalFn2(closed152, v5, v6, tmp22)
+						tmp23 := aotExternalFn2(closed156, v5, v6, tmp22)
 						tmp13 = tmp23
 					}
 					tmp10 = tmp13
@@ -16865,7 +16938,7 @@ func LoadNS() {
 		aotDirectFn31 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_flow_json_node = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_flow_json_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3043), kw_column, int(6), kw_end_DASH_line, int(3043), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3043), kw_column, int(6), kw_end_DASH_line, int(3043), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_flow_json_node)
 		}, false)
 	}
 	// c_flow_mapping
@@ -16893,7 +16966,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed99, v5, v6)
+					tmp11 := aotExternalFn1(closed100, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -16912,7 +16985,7 @@ func LoadNS() {
 						tmp23 := aotExternalFn20(v4, int64(0), int64(1), tmp22)
 						tmp24 := aotExternalFn21(v4, "}")
 						tmp25 := lang.Apply5(tmp14, v4, tmp15, tmp18, tmp23, tmp24)
-						tmp26 := aotExternalFn2(closed99, v5, v6, tmp25)
+						tmp26 := aotExternalFn2(closed100, v5, v6, tmp25)
 						tmp13 = tmp26
 					}
 					tmp10 = tmp13
@@ -16926,7 +16999,7 @@ func LoadNS() {
 		aotDirectFn32 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_flow_mapping = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_flow_mapping.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2564), kw_column, int(6), kw_end_DASH_line, int(2564), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2564), kw_column, int(6), kw_end_DASH_line, int(2564), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_flow_mapping)
 		}, false)
 	}
 	// c_flow_sequence
@@ -16954,7 +17027,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed200, v5, v6)
+					tmp11 := aotExternalFn1(closed206, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -16973,7 +17046,7 @@ func LoadNS() {
 						tmp23 := aotExternalFn20(v4, int64(0), int64(1), tmp22)
 						tmp24 := aotExternalFn21(v4, "]")
 						tmp25 := lang.Apply5(tmp14, v4, tmp15, tmp18, tmp23, tmp24)
-						tmp26 := aotExternalFn2(closed200, v5, v6, tmp25)
+						tmp26 := aotExternalFn2(closed206, v5, v6, tmp25)
 						tmp13 = tmp26
 					}
 					tmp10 = tmp13
@@ -16987,7 +17060,7 @@ func LoadNS() {
 		aotDirectFn33 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_flow_sequence = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_flow_sequence.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2479), kw_column, int(6), kw_end_DASH_line, int(2479), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2479), kw_column, int(6), kw_end_DASH_line, int(2479), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_flow_sequence)
 		}, false)
 	}
 	// c_folded
@@ -17008,7 +17081,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed139, v4)
+				tmp8 := lang.Apply1(closed141, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_folded", "c_folded", int64(1), nil, true))
@@ -17018,7 +17091,7 @@ func LoadNS() {
 		aotDirectFn34 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_folded = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_folded.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(423), kw_column, int(6), kw_end_DASH_line, int(423), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(423), kw_column, int(6), kw_end_DASH_line, int(423), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_folded)
 		}, false)
 	}
 	// c_forbidden
@@ -17039,7 +17112,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed80)
+				tmp8 := lang.DerefValue(closed81)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_forbidden", "c_forbidden", int64(1), nil))
@@ -17049,7 +17122,7 @@ func LoadNS() {
 		aotDirectFn35 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_forbidden = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_forbidden.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4143), kw_column, int(6), kw_end_DASH_line, int(4143), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4143), kw_column, int(6), kw_end_DASH_line, int(4143), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_forbidden)
 		}, false)
 	}
 	// c_indentation_indicator
@@ -17075,7 +17148,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed187, v5)
+					tmp10 := aotExternalFn13(closed193, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -17093,7 +17166,7 @@ func LoadNS() {
 						tmp21 := aotExternalFn36(v4, "m", tmp20)
 						tmp22 := aotExternalFn34(v4, tmp18, tmp21)
 						tmp23 := aotExternalFn11(v4, tmp17, tmp22)
-						tmp24 := aotExternalFn14(closed187, v5, tmp23)
+						tmp24 := aotExternalFn14(closed193, v5, tmp23)
 						tmp12 = tmp24
 					}
 					tmp9 = tmp12
@@ -17107,7 +17180,7 @@ func LoadNS() {
 		aotDirectFn36 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_indentation_indicator = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_indentation_indicator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3139), kw_column, int(6), kw_end_DASH_line, int(3139), kw_end_DASH_column, int(28), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3139), kw_column, int(6), kw_end_DASH_line, int(3139), kw_end_DASH_column, int(28), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_indentation_indicator)
 		}, false)
 	}
 	// c_indicator
@@ -17128,7 +17201,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed50, v4)
+				tmp8 := lang.Apply1(closed51, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_indicator", "c_indicator", int64(1), nil, true))
@@ -17138,7 +17211,7 @@ func LoadNS() {
 		aotDirectFn37 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_indicator = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_indicator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(480), kw_column, int(6), kw_end_DASH_line, int(480), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(480), kw_column, int(6), kw_end_DASH_line, int(480), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_indicator)
 		}, false)
 	}
 	// c_l_block_map_explicit_entry
@@ -17162,12 +17235,12 @@ func LoadNS() {
 				}
 				_ = tmp6
 				var tmp9 any
-				tmp10 := aotExternalFn15(v4, closed51)
+				tmp10 := aotExternalFn15(v4, closed52)
 				if lang.IsTruthy(tmp10) {
 					var tmp11 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp12 := aotExternalFn13(closed52, v5)
+						tmp12 := aotExternalFn13(closed53, v5)
 						var v13 any = tmp12
 						_ = v13
 						var tmp14 any
@@ -17181,7 +17254,7 @@ func LoadNS() {
 							tmp19 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 							tmp20 := aotExternalFn11(v4, tmp18, tmp19)
 							tmp21 := aotExternalFn9(v4, tmp16, tmp20)
-							tmp22 := aotExternalFn14(closed52, v5, tmp21)
+							tmp22 := aotExternalFn14(closed53, v5, tmp21)
 							tmp14 = tmp22
 						}
 						tmp11 = tmp14
@@ -17196,7 +17269,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed51)
+				tmp6 := aotExternalFn15(v5, closed52)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_l_block_map_explicit_entry", "c_l_block_map_explicit_entry", int64(65), nil, tmp4))
@@ -17206,7 +17279,7 @@ func LoadNS() {
 		aotDirectFn38 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_map_explicit_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_map_explicit_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3760), kw_column, int(6), kw_end_DASH_line, int(3760), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3760), kw_column, int(6), kw_end_DASH_line, int(3760), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_l_block_map_explicit_entry)
 		}, false)
 	}
 	// c_l_block_map_explicit_key
@@ -17232,7 +17305,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed46, v5)
+					tmp10 := aotExternalFn13(closed47, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -17248,7 +17321,7 @@ func LoadNS() {
 						tmp19 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_indented)
 						tmp20 := lang.NewVector(tmp19, v5, "block-out")
 						tmp21 := aotExternalFn7(v4, tmp13, tmp18, tmp20)
-						tmp22 := aotExternalFn14(closed46, v5, tmp21)
+						tmp22 := aotExternalFn14(closed47, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -17262,7 +17335,7 @@ func LoadNS() {
 		aotDirectFn39 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_map_explicit_key = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_map_explicit_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3784), kw_column, int(6), kw_end_DASH_line, int(3784), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3784), kw_column, int(6), kw_end_DASH_line, int(3784), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_l_block_map_explicit_key)
 		}, false)
 	}
 	// c_l_block_map_implicit_value
@@ -17288,7 +17361,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed118, v5)
+					tmp10 := aotExternalFn13(closed120, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -17303,7 +17376,7 @@ func LoadNS() {
 						tmp18 := aotExternalFn9(v4, tmp16, tmp17)
 						tmp19 := aotExternalFn11(v4, tmp15, tmp18)
 						tmp20 := aotExternalFn9(v4, tmp13, tmp19)
-						tmp21 := aotExternalFn14(closed118, v5, tmp20)
+						tmp21 := aotExternalFn14(closed120, v5, tmp20)
 						tmp12 = tmp21
 					}
 					tmp9 = tmp12
@@ -17317,7 +17390,7 @@ func LoadNS() {
 		aotDirectFn40 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_map_implicit_value = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_map_implicit_value.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3867), kw_column, int(6), kw_end_DASH_line, int(3867), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3867), kw_column, int(6), kw_end_DASH_line, int(3867), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_l_block_map_implicit_value)
 		}, false)
 	}
 	// c_l_block_seq_entry
@@ -17341,12 +17414,12 @@ func LoadNS() {
 				}
 				_ = tmp6
 				var tmp9 any
-				tmp10 := aotExternalFn15(v4, closed37)
+				tmp10 := aotExternalFn15(v4, closed38)
 				if lang.IsTruthy(tmp10) {
 					var tmp11 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp12 := aotExternalFn13(closed38, v5)
+						tmp12 := aotExternalFn13(closed39, v5)
 						var v13 any = tmp12
 						_ = v13
 						var tmp14 any
@@ -17359,7 +17432,7 @@ func LoadNS() {
 							tmp18 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_indented)
 							tmp19 := lang.NewVector(tmp18, v5, "block-in")
 							tmp20 := aotExternalFn7(v4, tmp15, tmp17, tmp19)
-							tmp21 := aotExternalFn14(closed38, v5, tmp20)
+							tmp21 := aotExternalFn14(closed39, v5, tmp20)
 							tmp14 = tmp21
 						}
 						tmp11 = tmp14
@@ -17374,7 +17447,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed37)
+				tmp6 := aotExternalFn15(v5, closed38)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_l_block_seq_entry", "c_l_block_seq_entry", int64(1), nil, tmp4))
@@ -17384,7 +17457,7 @@ func LoadNS() {
 		aotDirectFn41 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_seq_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_l_block_seq_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3637), kw_column, int(6), kw_end_DASH_line, int(3637), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3637), kw_column, int(6), kw_end_DASH_line, int(3637), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_l_block_seq_entry)
 		}, false)
 	}
 	// c_l_folded
@@ -17410,7 +17483,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed54, v5)
+					tmp10 := aotExternalFn13(closed55, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -17426,7 +17499,7 @@ func LoadNS() {
 						tmp19 := aotExternalFn30(v4)
 						tmp20 := lang.NewVector(tmp16, tmp18, tmp19)
 						tmp21 := aotExternalFn7(v4, tmp13, tmp15, tmp20)
-						tmp22 := aotExternalFn14(closed54, v5, tmp21)
+						tmp22 := aotExternalFn14(closed55, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -17440,7 +17513,7 @@ func LoadNS() {
 		aotDirectFn42 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_l_folded = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_l_folded.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3418), kw_column, int(6), kw_end_DASH_line, int(3418), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3418), kw_column, int(6), kw_end_DASH_line, int(3418), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_l_folded)
 		}, false)
 	}
 	// c_l_literal
@@ -17466,7 +17539,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed162, v5)
+					tmp10 := aotExternalFn13(closed167, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -17482,7 +17555,7 @@ func LoadNS() {
 						tmp19 := aotExternalFn30(v4)
 						tmp20 := lang.NewVector(tmp16, tmp18, tmp19)
 						tmp21 := aotExternalFn7(v4, tmp13, tmp15, tmp20)
-						tmp22 := aotExternalFn14(closed162, v5, tmp21)
+						tmp22 := aotExternalFn14(closed167, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -17496,7 +17569,7 @@ func LoadNS() {
 		aotDirectFn43 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_l_literal = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_l_literal.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3327), kw_column, int(6), kw_end_DASH_line, int(3327), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3327), kw_column, int(6), kw_end_DASH_line, int(3327), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_l_literal)
 		}, false)
 	}
 	// c_literal
@@ -17517,7 +17590,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed191, v4)
+				tmp8 := lang.Apply1(closed197, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_literal", "c_literal", int64(1), nil, true))
@@ -17527,7 +17600,7 @@ func LoadNS() {
 		aotDirectFn44 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_literal = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_literal.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(412), kw_column, int(6), kw_end_DASH_line, int(412), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(412), kw_column, int(6), kw_end_DASH_line, int(412), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_literal)
 		}, false)
 	}
 	// c_mapping_end
@@ -17548,7 +17621,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed149, v4)
+				tmp8 := lang.Apply1(closed153, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_mapping_end", "c_mapping_end", int64(1), nil, true))
@@ -17558,7 +17631,7 @@ func LoadNS() {
 		aotDirectFn45 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_end = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_end.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(357), kw_column, int(6), kw_end_DASH_line, int(357), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(357), kw_column, int(6), kw_end_DASH_line, int(357), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_mapping_end)
 		}, false)
 	}
 	// c_mapping_key
@@ -17579,7 +17652,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed105, v4)
+				tmp8 := lang.Apply1(closed107, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_mapping_key", "c_mapping_key", int64(1), nil, true))
@@ -17589,7 +17662,7 @@ func LoadNS() {
 		aotDirectFn46 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_key = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(291), kw_column, int(6), kw_end_DASH_line, int(291), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(291), kw_column, int(6), kw_end_DASH_line, int(291), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_mapping_key)
 		}, false)
 	}
 	// c_mapping_start
@@ -17610,7 +17683,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed92, v4)
+				tmp8 := lang.Apply1(closed93, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_mapping_start", "c_mapping_start", int64(1), nil, true))
@@ -17620,7 +17693,7 @@ func LoadNS() {
 		aotDirectFn47 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_start = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_start.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(346), kw_column, int(6), kw_end_DASH_line, int(346), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(346), kw_column, int(6), kw_end_DASH_line, int(346), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_mapping_start)
 		}, false)
 	}
 	// c_mapping_value
@@ -17651,7 +17724,7 @@ func LoadNS() {
 		aotDirectFn48 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_value = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_mapping_value.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(302), kw_column, int(6), kw_end_DASH_line, int(302), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(302), kw_column, int(6), kw_end_DASH_line, int(302), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_mapping_value)
 		}, false)
 	}
 	// c_named_tag_handle
@@ -17672,7 +17745,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed116)
+				tmp8 := lang.DerefValue(closed118)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_named_tag_handle", "c_named_tag_handle", int64(1), nil))
@@ -17682,7 +17755,7 @@ func LoadNS() {
 		aotDirectFn49 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_named_tag_handle = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_named_tag_handle.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1590), kw_column, int(6), kw_end_DASH_line, int(1590), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1590), kw_column, int(6), kw_end_DASH_line, int(1590), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_named_tag_handle)
 		}, false)
 	}
 	// c_nb_comment_text
@@ -17703,7 +17776,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed131)
+				tmp8 := lang.DerefValue(closed133)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_nb_comment_text", "c_nb_comment_text", int64(1), nil))
@@ -17713,7 +17786,7 @@ func LoadNS() {
 		aotDirectFn50 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_nb_comment_text = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_nb_comment_text.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1263), kw_column, int(6), kw_end_DASH_line, int(1263), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1263), kw_column, int(6), kw_end_DASH_line, int(1263), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_nb_comment_text)
 		}, false)
 	}
 	// c_non_specific_tag
@@ -17734,7 +17807,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed48, v4)
+				tmp8 := lang.Apply1(closed49, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_non_specific_tag", "c_non_specific_tag", int64(1), nil, true))
@@ -17744,7 +17817,7 @@ func LoadNS() {
 		aotDirectFn51 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_non_specific_tag = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_non_specific_tag.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1775), kw_column, int(6), kw_end_DASH_line, int(1775), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1775), kw_column, int(6), kw_end_DASH_line, int(1775), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_non_specific_tag)
 		}, false)
 	}
 	// c_ns_alias_node
@@ -17766,9 +17839,9 @@ func LoadNS() {
 				}
 				_ = tmp5
 				var tmp8 any
-				tmp9 := aotExternalFn15(v4, closed100)
+				tmp9 := aotExternalFn15(v4, closed101)
 				if lang.IsTruthy(tmp9) {
-					tmp10 := lang.DerefValue(closed101)
+					tmp10 := lang.DerefValue(closed102)
 					tmp8 = tmp10
 				} else {
 					tmp8 = false
@@ -17779,7 +17852,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed100)
+				tmp6 := aotExternalFn15(v5, closed101)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_ns_alias_node", "c_ns_alias_node", int64(65), nil, tmp4))
@@ -17789,7 +17862,7 @@ func LoadNS() {
 		aotDirectFn52 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_alias_node = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_alias_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1835), kw_column, int(6), kw_end_DASH_line, int(1835), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1835), kw_column, int(6), kw_end_DASH_line, int(1835), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_alias_node)
 		}, false)
 	}
 	// c_ns_anchor_property
@@ -17811,9 +17884,9 @@ func LoadNS() {
 				}
 				_ = tmp5
 				var tmp8 any
-				tmp9 := aotExternalFn15(v4, closed207)
+				tmp9 := aotExternalFn15(v4, closed213)
 				if lang.IsTruthy(tmp9) {
-					tmp10 := lang.DerefValue(closed208)
+					tmp10 := lang.DerefValue(closed214)
 					tmp8 = tmp10
 				} else {
 					tmp8 = false
@@ -17824,7 +17897,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed207)
+				tmp6 := aotExternalFn15(v5, closed213)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_ns_anchor_property", "c_ns_anchor_property", int64(65), nil, tmp4))
@@ -17834,7 +17907,7 @@ func LoadNS() {
 		aotDirectFn53 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_anchor_property = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_anchor_property.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1786), kw_column, int(6), kw_end_DASH_line, int(1786), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1786), kw_column, int(6), kw_end_DASH_line, int(1786), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_anchor_property)
 		}, false)
 	}
 	// c_ns_esc_char
@@ -17855,7 +17928,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed153)
+				tmp8 := lang.DerefValue(closed157)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_ns_esc_char", "c_ns_esc_char", int64(1), nil))
@@ -17865,7 +17938,7 @@ func LoadNS() {
 		aotDirectFn54 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_esc_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_esc_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1036), kw_column, int(6), kw_end_DASH_line, int(1036), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1036), kw_column, int(6), kw_end_DASH_line, int(1036), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_esc_char)
 		}, false)
 	}
 	// c_ns_flow_map_adjacent_value
@@ -17893,7 +17966,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed106, v5, v6)
+					tmp11 := aotExternalFn1(closed108, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -17910,7 +17983,7 @@ func LoadNS() {
 						tmp21 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp22 := aotExternalFn11(v4, tmp20, tmp21)
 						tmp23 := aotExternalFn9(v4, tmp14, tmp22)
-						tmp24 := aotExternalFn2(closed106, v5, v6, tmp23)
+						tmp24 := aotExternalFn2(closed108, v5, v6, tmp23)
 						tmp13 = tmp24
 					}
 					tmp10 = tmp13
@@ -17924,7 +17997,7 @@ func LoadNS() {
 		aotDirectFn55 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_adjacent_value = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_adjacent_value.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2806), kw_column, int(6), kw_end_DASH_line, int(2806), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2806), kw_column, int(6), kw_end_DASH_line, int(2806), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_flow_map_adjacent_value)
 		}, false)
 	}
 	// c_ns_flow_map_empty_key_entry
@@ -17952,7 +18025,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed69, v5, v6)
+					tmp11 := aotExternalFn1(closed70, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -17963,7 +18036,7 @@ func LoadNS() {
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_separate_value)
 						tmp16 := lang.NewVector(tmp15, v5, v6)
 						tmp17 := aotExternalFn9(v4, tmp14, tmp16)
-						tmp18 := aotExternalFn2(closed69, v5, v6, tmp17)
+						tmp18 := aotExternalFn2(closed70, v5, v6, tmp17)
 						tmp13 = tmp18
 					}
 					tmp10 = tmp13
@@ -17977,7 +18050,7 @@ func LoadNS() {
 		aotDirectFn56 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_empty_key_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_empty_key_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2731), kw_column, int(6), kw_end_DASH_line, int(2731), kw_end_DASH_column, int(34), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2731), kw_column, int(6), kw_end_DASH_line, int(2731), kw_end_DASH_column, int(34), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_flow_map_empty_key_entry)
 		}, false)
 	}
 	// c_ns_flow_map_json_key_entry
@@ -18005,7 +18078,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed110, v5, v6)
+					tmp11 := aotExternalFn1(closed112, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -18023,7 +18096,7 @@ func LoadNS() {
 						tmp22 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp23 := aotExternalFn11(v4, tmp21, tmp22)
 						tmp24 := aotExternalFn9(v4, tmp15, tmp23)
-						tmp25 := aotExternalFn2(closed110, v5, v6, tmp24)
+						tmp25 := aotExternalFn2(closed112, v5, v6, tmp24)
 						tmp13 = tmp25
 					}
 					tmp10 = tmp13
@@ -18037,7 +18110,7 @@ func LoadNS() {
 		aotDirectFn57 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_json_key_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_json_key_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2778), kw_column, int(6), kw_end_DASH_line, int(2778), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2778), kw_column, int(6), kw_end_DASH_line, int(2778), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_flow_map_json_key_entry)
 		}, false)
 	}
 	// c_ns_flow_map_separate_value
@@ -18065,7 +18138,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed193, v5, v6)
+					tmp11 := aotExternalFn1(closed199, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -18084,7 +18157,7 @@ func LoadNS() {
 						tmp23 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp24 := aotExternalFn11(v4, tmp22, tmp23)
 						tmp25 := aotExternalFn7(v4, tmp14, tmp17, tmp24)
-						tmp26 := aotExternalFn2(closed193, v5, v6, tmp25)
+						tmp26 := aotExternalFn2(closed199, v5, v6, tmp25)
 						tmp13 = tmp26
 					}
 					tmp10 = tmp13
@@ -18098,7 +18171,7 @@ func LoadNS() {
 		aotDirectFn58 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_separate_value = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_separate_value.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2748), kw_column, int(6), kw_end_DASH_line, int(2748), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2748), kw_column, int(6), kw_end_DASH_line, int(2748), kw_end_DASH_column, int(33), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_flow_map_separate_value)
 		}, false)
 	}
 	// c_ns_flow_pair_json_key_entry
@@ -18126,7 +18199,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed158, v5, v6)
+					tmp11 := aotExternalFn1(closed163, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -18138,7 +18211,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_adjacent_value)
 						tmp17 := lang.NewVector(tmp16, v5, v6)
 						tmp18 := aotExternalFn9(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn2(closed158, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed163, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -18152,7 +18225,7 @@ func LoadNS() {
 		aotDirectFn59 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_pair_json_key_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_flow_pair_json_key_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2899), kw_column, int(6), kw_end_DASH_line, int(2899), kw_end_DASH_column, int(34), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2899), kw_column, int(6), kw_end_DASH_line, int(2899), kw_end_DASH_column, int(34), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_flow_pair_json_key_entry)
 		}, false)
 	}
 	// c_ns_local_tag_prefix
@@ -18173,7 +18246,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed114)
+				tmp8 := lang.DerefValue(closed116)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_ns_local_tag_prefix", "c_ns_local_tag_prefix", int64(1), nil))
@@ -18183,7 +18256,7 @@ func LoadNS() {
 		aotDirectFn60 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_local_tag_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_local_tag_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1625), kw_column, int(6), kw_end_DASH_line, int(1625), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1625), kw_column, int(6), kw_end_DASH_line, int(1625), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_local_tag_prefix)
 		}, false)
 	}
 	// c_ns_properties
@@ -18261,7 +18334,7 @@ func LoadNS() {
 		aotDirectFn61 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_properties = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_properties.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1668), kw_column, int(6), kw_end_DASH_line, int(1668), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1668), kw_column, int(6), kw_end_DASH_line, int(1668), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_properties)
 		}, false)
 	}
 	// c_ns_shorthand_tag
@@ -18282,7 +18355,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed119)
+				tmp8 := lang.DerefValue(closed121)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_ns_shorthand_tag", "c_ns_shorthand_tag", int64(1), nil))
@@ -18292,7 +18365,7 @@ func LoadNS() {
 		aotDirectFn62 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_shorthand_tag = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_shorthand_tag.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1756), kw_column, int(6), kw_end_DASH_line, int(1756), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1756), kw_column, int(6), kw_end_DASH_line, int(1756), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_shorthand_tag)
 		}, false)
 	}
 	// c_ns_tag_property
@@ -18314,9 +18387,9 @@ func LoadNS() {
 				}
 				_ = tmp5
 				var tmp8 any
-				tmp9 := aotExternalFn15(v4, closed31)
+				tmp9 := aotExternalFn15(v4, closed32)
 				if lang.IsTruthy(tmp9) {
-					tmp10 := lang.DerefValue(closed32)
+					tmp10 := lang.DerefValue(closed33)
 					tmp8 = tmp10
 				} else {
 					tmp8 = false
@@ -18327,7 +18400,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed31)
+				tmp6 := aotExternalFn15(v5, closed32)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_ns_tag_property", "c_ns_tag_property", int64(65), nil, tmp4))
@@ -18337,7 +18410,7 @@ func LoadNS() {
 		aotDirectFn63 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_ns_tag_property = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_ns_tag_property.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1708), kw_column, int(6), kw_end_DASH_line, int(1708), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1708), kw_column, int(6), kw_end_DASH_line, int(1708), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_ns_tag_property)
 		}, false)
 	}
 	// c_primary_tag_handle
@@ -18358,7 +18431,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed48, v4)
+				tmp8 := lang.Apply1(closed49, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_primary_tag_handle", "c_primary_tag_handle", int64(1), nil, true))
@@ -18368,7 +18441,7 @@ func LoadNS() {
 		aotDirectFn64 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_primary_tag_handle = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_primary_tag_handle.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1560), kw_column, int(6), kw_end_DASH_line, int(1560), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1560), kw_column, int(6), kw_end_DASH_line, int(1560), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_primary_tag_handle)
 		}, false)
 	}
 	// c_printable
@@ -18389,7 +18462,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed168, v4)
+				tmp8 := lang.Apply1(closed173, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_printable", "c_printable", int64(1), nil, true))
@@ -18399,7 +18472,7 @@ func LoadNS() {
 		aotDirectFn65 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_printable = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_printable.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(247), kw_column, int(6), kw_end_DASH_line, int(247), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(247), kw_column, int(6), kw_end_DASH_line, int(247), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_printable)
 		}, false)
 	}
 	// c_quoted_quote
@@ -18420,7 +18493,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed109)
+				tmp8 := lang.DerefValue(closed111)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_quoted_quote", "c_quoted_quote", int64(1), nil))
@@ -18430,7 +18503,7 @@ func LoadNS() {
 		aotDirectFn66 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_quoted_quote = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_quoted_quote.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2082), kw_column, int(6), kw_end_DASH_line, int(2082), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2082), kw_column, int(6), kw_end_DASH_line, int(2082), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_quoted_quote)
 		}, false)
 	}
 	// c_reserved
@@ -18451,7 +18524,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed148, v4)
+				tmp8 := lang.Apply1(closed152, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_reserved", "c_reserved", int64(1), nil, true))
@@ -18461,7 +18534,7 @@ func LoadNS() {
 		aotDirectFn67 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_reserved = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_reserved.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(467), kw_column, int(6), kw_end_DASH_line, int(467), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(467), kw_column, int(6), kw_end_DASH_line, int(467), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_reserved)
 		}, false)
 	}
 	// c_s_implicit_json_key
@@ -18485,12 +18558,12 @@ func LoadNS() {
 				}
 				_ = tmp6
 				var tmp9 any
-				tmp10 := aotExternalFn15(v4, closed202)
+				tmp10 := aotExternalFn15(v4, closed208)
 				if lang.IsTruthy(tmp10) {
 					var tmp11 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp12 := aotExternalFn13(closed203, v5)
+						tmp12 := aotExternalFn13(closed209, v5)
 						var v13 any = tmp12
 						_ = v13
 						var tmp14 any
@@ -18502,7 +18575,7 @@ func LoadNS() {
 							tmp17 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_separate_in_line)
 							tmp18 := aotExternalFn8(v4, int64(0), int64(1), tmp17)
 							tmp19 := aotExternalFn9(v4, tmp16, tmp18)
-							tmp20 := aotExternalFn14(closed203, v5, tmp19)
+							tmp20 := aotExternalFn14(closed209, v5, tmp19)
 							tmp14 = tmp20
 						}
 						tmp11 = tmp14
@@ -18517,7 +18590,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn15(v5, closed202)
+				tmp6 := aotExternalFn15(v5, closed208)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("c_s_implicit_json_key", "c_s_implicit_json_key", int64(7), int64(10), tmp4))
@@ -18527,7 +18600,7 @@ func LoadNS() {
 		aotDirectFn68 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_s_implicit_json_key = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_s_implicit_json_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2937), kw_column, int(6), kw_end_DASH_line, int(2937), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2937), kw_column, int(6), kw_end_DASH_line, int(2937), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_s_implicit_json_key)
 		}, false)
 	}
 	// c_secondary_tag_handle
@@ -18548,7 +18621,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed197)
+				tmp8 := lang.DerefValue(closed203)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_secondary_tag_handle", "c_secondary_tag_handle", int64(1), nil))
@@ -18558,7 +18631,7 @@ func LoadNS() {
 		aotDirectFn69 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_secondary_tag_handle = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_secondary_tag_handle.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1571), kw_column, int(6), kw_end_DASH_line, int(1571), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1571), kw_column, int(6), kw_end_DASH_line, int(1571), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_secondary_tag_handle)
 		}, false)
 	}
 	// c_sequence_end
@@ -18579,7 +18652,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed142, v4)
+				tmp8 := lang.Apply1(closed145, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_sequence_end", "c_sequence_end", int64(1), nil, true))
@@ -18589,7 +18662,7 @@ func LoadNS() {
 		aotDirectFn70 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_sequence_end = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_sequence_end.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(335), kw_column, int(6), kw_end_DASH_line, int(335), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(335), kw_column, int(6), kw_end_DASH_line, int(335), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_sequence_end)
 		}, false)
 	}
 	// c_sequence_entry
@@ -18620,7 +18693,7 @@ func LoadNS() {
 		aotDirectFn71 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_sequence_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_sequence_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(280), kw_column, int(6), kw_end_DASH_line, int(280), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(280), kw_column, int(6), kw_end_DASH_line, int(280), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_sequence_entry)
 		}, false)
 	}
 	// c_sequence_start
@@ -18641,7 +18714,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed96, v4)
+				tmp8 := lang.Apply1(closed97, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_sequence_start", "c_sequence_start", int64(1), nil, true))
@@ -18651,7 +18724,7 @@ func LoadNS() {
 		aotDirectFn72 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_sequence_start = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_sequence_start.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(324), kw_column, int(6), kw_end_DASH_line, int(324), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(324), kw_column, int(6), kw_end_DASH_line, int(324), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_sequence_start)
 		}, false)
 	}
 	// c_single_quote
@@ -18672,7 +18745,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed108, v4)
+				tmp8 := lang.Apply1(closed110, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_single_quote", "c_single_quote", int64(1), nil, true))
@@ -18682,7 +18755,7 @@ func LoadNS() {
 		aotDirectFn73 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_single_quote = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_single_quote.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(434), kw_column, int(6), kw_end_DASH_line, int(434), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(434), kw_column, int(6), kw_end_DASH_line, int(434), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_single_quote)
 		}, false)
 	}
 	// c_single_quoted
@@ -18710,7 +18783,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed188, v5, v6)
+					tmp11 := aotExternalFn1(closed194, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -18722,7 +18795,7 @@ func LoadNS() {
 						tmp16 := lang.NewVector(tmp15, v5, v6)
 						tmp17 := aotExternalFn21(v4, "'")
 						tmp18 := aotExternalFn7(v4, tmp14, tmp16, tmp17)
-						tmp19 := aotExternalFn2(closed188, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed194, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -18736,7 +18809,7 @@ func LoadNS() {
 		aotDirectFn74 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_single_quoted = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_single_quoted.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2132), kw_column, int(6), kw_end_DASH_line, int(2132), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2132), kw_column, int(6), kw_end_DASH_line, int(2132), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_single_quoted)
 		}, false)
 	}
 	// c_tag
@@ -18757,7 +18830,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed48, v4)
+				tmp8 := lang.Apply1(closed49, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("c_tag", "c_tag", int64(1), nil, true))
@@ -18767,7 +18840,7 @@ func LoadNS() {
 		aotDirectFn75 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_tag = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_tag.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(401), kw_column, int(6), kw_end_DASH_line, int(401), kw_end_DASH_column, int(10), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(401), kw_column, int(6), kw_end_DASH_line, int(401), kw_end_DASH_column, int(10), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_tag)
 		}, false)
 	}
 	// c_tag_handle
@@ -18788,7 +18861,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed194)
+				tmp8 := lang.DerefValue(closed200)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_tag_handle", "c_tag_handle", int64(65), nil))
@@ -18798,7 +18871,7 @@ func LoadNS() {
 		aotDirectFn76 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_tag_handle = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_tag_handle.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1544), kw_column, int(6), kw_end_DASH_line, int(1544), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1544), kw_column, int(6), kw_end_DASH_line, int(1544), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_tag_handle)
 		}, false)
 	}
 	// c_verbatim_tag
@@ -18819,7 +18892,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed130)
+				tmp8 := lang.DerefValue(closed132)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("c_verbatim_tag", "c_verbatim_tag", int64(1), nil))
@@ -18829,7 +18902,7 @@ func LoadNS() {
 		aotDirectFn77 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_c_verbatim_tag = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_c_verbatim_tag.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1729), kw_column, int(6), kw_end_DASH_line, int(1729), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1729), kw_column, int(6), kw_end_DASH_line, int(1729), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_c_verbatim_tag)
 		}, false)
 	}
 	// e_node
@@ -18850,7 +18923,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed61)
+				tmp8 := lang.DerefValue(closed62)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("e_node", "e_node", int64(1), nil))
@@ -18860,7 +18933,7 @@ func LoadNS() {
 		aotDirectFn78 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_e_node = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_e_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1869), kw_column, int(6), kw_end_DASH_line, int(1869), kw_end_DASH_column, int(11), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1869), kw_column, int(6), kw_end_DASH_line, int(1869), kw_end_DASH_column, int(11), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_e_node)
 		}, false)
 	}
 	// e_scalar
@@ -18881,7 +18954,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed89)
+				tmp8 := lang.DerefValue(closed90)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("e_scalar", "e_scalar", int64(65), nil))
@@ -18891,7 +18964,7 @@ func LoadNS() {
 		aotDirectFn79 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_e_scalar = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_e_scalar.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1857), kw_column, int(6), kw_end_DASH_line, int(1857), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1857), kw_column, int(6), kw_end_DASH_line, int(1857), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_e_scalar)
 		}, false)
 	}
 	// in_flow
@@ -18914,9 +18987,8 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp6
-				tmp9 := lang.NewMap("block-key", "flow-key", "flow-in", "flow-in", "flow-key", "flow-key", "flow-out", "flow-in")
-				tmp10 := aotExternalFn24(v4, v5, tmp9)
-				return tmp10
+				tmp9 := aotExternalFn24(v4, v5, closed223)
+				return tmp9
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("in_flow", "in_flow", int64(1), nil))
 			v3 = tmp1
@@ -18925,7 +18997,7 @@ func LoadNS() {
 		aotDirectFn81 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_in_flow = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_in_flow.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2460), kw_column, int(6), kw_end_DASH_line, int(2460), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2460), kw_column, int(6), kw_end_DASH_line, int(2460), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_in_flow)
 		}, false)
 	}
 	// l_any_document
@@ -18946,7 +19018,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed102)
+				tmp8 := lang.DerefValue(closed103)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_any_document", "l_any_document", int64(1), nil))
@@ -18956,7 +19028,7 @@ func LoadNS() {
 		aotDirectFn82 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_any_document = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_any_document.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4229), kw_column, int(6), kw_end_DASH_line, int(4229), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4229), kw_column, int(6), kw_end_DASH_line, int(4229), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_any_document)
 		}, false)
 	}
 	// l_bare_document
@@ -18977,7 +19049,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed192)
+				tmp8 := lang.DerefValue(closed198)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_bare_document", "l_bare_document", int64(37), nil))
@@ -18987,7 +19059,7 @@ func LoadNS() {
 		aotDirectFn83 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_bare_document = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_bare_document.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4167), kw_column, int(6), kw_end_DASH_line, int(4167), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4167), kw_column, int(6), kw_end_DASH_line, int(4167), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_bare_document)
 		}, false)
 	}
 	// l_block_map_explicit_value
@@ -19013,7 +19085,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed163, v5)
+					tmp10 := aotExternalFn13(closed168, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -19026,7 +19098,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_indented)
 						tmp17 := lang.NewVector(tmp16, v5, "block-out")
 						tmp18 := aotExternalFn7(v4, tmp14, tmp15, tmp17)
-						tmp19 := aotExternalFn14(closed163, v5, tmp18)
+						tmp19 := aotExternalFn14(closed168, v5, tmp18)
 						tmp12 = tmp19
 					}
 					tmp9 = tmp12
@@ -19040,7 +19112,7 @@ func LoadNS() {
 		aotDirectFn84 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_block_map_explicit_value = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_block_map_explicit_value.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3810), kw_column, int(6), kw_end_DASH_line, int(3810), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3810), kw_column, int(6), kw_end_DASH_line, int(3810), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_block_map_explicit_value)
 		}, false)
 	}
 	// l_block_mapping
@@ -19090,7 +19162,7 @@ func LoadNS() {
 						var tmp16 any
 						{ // let
 							// let binding "or__0__auto__"
-							tmp17 := aotExternalFn1(closed21, v5, v10)
+							tmp17 := aotExternalFn1(closed22, v5, v10)
 							var v18 any = tmp17
 							_ = v18
 							var tmp19 any
@@ -19106,7 +19178,7 @@ func LoadNS() {
 								tmp26 := aotExternalFn9(v4, tmp22, tmp25)
 								tmp27 := aotExternalFn8(v4, int64(1), nil, tmp26)
 								tmp28 := aotExternalFn18(v4, tmp27)
-								tmp29 := aotExternalFn2(closed21, v5, v10, tmp28)
+								tmp29 := aotExternalFn2(closed22, v5, v10, tmp28)
 								tmp19 = tmp29
 							}
 							tmp16 = tmp19
@@ -19126,7 +19198,7 @@ func LoadNS() {
 		aotDirectFn85 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_block_mapping = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_block_mapping.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3717), kw_column, int(6), kw_end_DASH_line, int(3717), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3717), kw_column, int(6), kw_end_DASH_line, int(3717), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_block_mapping)
 		}, false)
 	}
 	// l_block_sequence
@@ -19176,7 +19248,7 @@ func LoadNS() {
 						var tmp16 any
 						{ // let
 							// let binding "or__0__auto__"
-							tmp17 := aotExternalFn1(closed175, v5, v10)
+							tmp17 := aotExternalFn1(closed181, v5, v10)
 							var v18 any = tmp17
 							_ = v18
 							var tmp19 any
@@ -19192,7 +19264,7 @@ func LoadNS() {
 								tmp26 := aotExternalFn9(v4, tmp22, tmp25)
 								tmp27 := aotExternalFn8(v4, int64(1), nil, tmp26)
 								tmp28 := aotExternalFn18(v4, tmp27)
-								tmp29 := aotExternalFn2(closed175, v5, v10, tmp28)
+								tmp29 := aotExternalFn2(closed181, v5, v10, tmp28)
 								tmp19 = tmp29
 							}
 							tmp16 = tmp19
@@ -19212,7 +19284,7 @@ func LoadNS() {
 		aotDirectFn86 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_block_sequence = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_block_sequence.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3611), kw_column, int(6), kw_end_DASH_line, int(3611), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3611), kw_column, int(6), kw_end_DASH_line, int(3611), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_block_sequence)
 		}, false)
 	}
 	// l_chomped_empty
@@ -19240,7 +19312,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed127, v5, v6)
+					tmp11 := aotExternalFn1(closed129, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -19255,7 +19327,7 @@ func LoadNS() {
 						tmp19 := lang.NewVector(tmp18, v5)
 						tmp20 := lang.NewMap("clip", tmp15, "keep", tmp17, "strip", tmp19)
 						tmp21 := aotExternalFn3(v4, v6, tmp20)
-						tmp22 := aotExternalFn2(closed127, v5, v6, tmp21)
+						tmp22 := aotExternalFn2(closed129, v5, v6, tmp21)
 						tmp13 = tmp22
 					}
 					tmp10 = tmp13
@@ -19269,7 +19341,7 @@ func LoadNS() {
 		aotDirectFn87 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_chomped_empty = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_chomped_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3234), kw_column, int(6), kw_end_DASH_line, int(3234), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3234), kw_column, int(6), kw_end_DASH_line, int(3234), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_chomped_empty)
 		}, false)
 	}
 	// l_comment
@@ -19290,7 +19362,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed216)
+				tmp8 := lang.DerefValue(closed222)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_comment", "l_comment", int64(1), nil))
@@ -19300,7 +19372,7 @@ func LoadNS() {
 		aotDirectFn88 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_comment = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_comment.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1323), kw_column, int(6), kw_end_DASH_line, int(1323), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1323), kw_column, int(6), kw_end_DASH_line, int(1323), kw_end_DASH_column, int(14), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_comment)
 		}, false)
 	}
 	// l_directive
@@ -19321,7 +19393,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed56)
+				tmp8 := lang.DerefValue(closed57)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_directive", "l_directive", int64(1), nil))
@@ -19331,7 +19403,7 @@ func LoadNS() {
 		aotDirectFn89 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_directive = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_directive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1400), kw_column, int(6), kw_end_DASH_line, int(1400), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1400), kw_column, int(6), kw_end_DASH_line, int(1400), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_directive)
 		}, false)
 	}
 	// l_directive_document
@@ -19352,7 +19424,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed29)
+				tmp8 := lang.DerefValue(closed30)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_directive_document", "l_directive_document", int64(1), nil))
@@ -19362,7 +19434,7 @@ func LoadNS() {
 		aotDirectFn90 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_directive_document = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_directive_document.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4208), kw_column, int(6), kw_end_DASH_line, int(4208), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4208), kw_column, int(6), kw_end_DASH_line, int(4208), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_directive_document)
 		}, false)
 	}
 	// l_document_prefix
@@ -19383,7 +19455,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed74)
+				tmp8 := lang.DerefValue(closed75)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_document_prefix", "l_document_prefix", int64(1), nil))
@@ -19393,7 +19465,7 @@ func LoadNS() {
 		aotDirectFn91 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_document_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_document_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4055), kw_column, int(6), kw_end_DASH_line, int(4055), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4055), kw_column, int(6), kw_end_DASH_line, int(4055), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_document_prefix)
 		}, false)
 	}
 	// l_document_suffix
@@ -19414,7 +19486,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed137)
+				tmp8 := lang.DerefValue(closed139)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_document_suffix", "l_document_suffix", int64(1), nil))
@@ -19424,7 +19496,7 @@ func LoadNS() {
 		aotDirectFn92 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_document_suffix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_document_suffix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4126), kw_column, int(6), kw_end_DASH_line, int(4126), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4126), kw_column, int(6), kw_end_DASH_line, int(4126), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_document_suffix)
 		}, false)
 	}
 	// l_empty
@@ -19452,7 +19524,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed58, v5, v6)
+					tmp11 := aotExternalFn1(closed59, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -19466,7 +19538,7 @@ func LoadNS() {
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
 						tmp19 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_b_as_line_feed)
 						tmp20 := aotExternalFn9(v4, tmp18, tmp19)
-						tmp21 := aotExternalFn2(closed58, v5, v6, tmp20)
+						tmp21 := aotExternalFn2(closed59, v5, v6, tmp20)
 						tmp13 = tmp21
 					}
 					tmp10 = tmp13
@@ -19480,7 +19552,7 @@ func LoadNS() {
 		aotDirectFn93 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_empty = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1177), kw_column, int(6), kw_end_DASH_line, int(1177), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1177), kw_column, int(6), kw_end_DASH_line, int(1177), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_empty)
 		}, false)
 	}
 	// l_explicit_document
@@ -19501,7 +19573,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed93)
+				tmp8 := lang.DerefValue(closed94)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_explicit_document", "l_explicit_document", int64(1), nil))
@@ -19511,7 +19583,7 @@ func LoadNS() {
 		aotDirectFn94 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_explicit_document = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_explicit_document.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4186), kw_column, int(6), kw_end_DASH_line, int(4186), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4186), kw_column, int(6), kw_end_DASH_line, int(4186), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_explicit_document)
 		}, false)
 	}
 	// l_folded_content
@@ -19539,7 +19611,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed66, v5, v6)
+					tmp11 := aotExternalFn1(closed67, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -19555,7 +19627,7 @@ func LoadNS() {
 						tmp20 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_chomped_empty)
 						tmp21 := lang.NewVector(tmp20, v5, v6)
 						tmp22 := aotExternalFn9(v4, tmp19, tmp21)
-						tmp23 := aotExternalFn2(closed66, v5, v6, tmp22)
+						tmp23 := aotExternalFn2(closed67, v5, v6, tmp22)
 						tmp13 = tmp23
 					}
 					tmp10 = tmp13
@@ -19569,7 +19641,7 @@ func LoadNS() {
 		aotDirectFn95 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_folded_content = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_folded_content.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3588), kw_column, int(6), kw_end_DASH_line, int(3588), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3588), kw_column, int(6), kw_end_DASH_line, int(3588), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_folded_content)
 		}, false)
 	}
 	// l_keep_empty
@@ -19595,7 +19667,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed33, v5)
+					tmp10 := aotExternalFn13(closed34, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -19609,7 +19681,7 @@ func LoadNS() {
 						tmp17 := lang.NewVector(tmp16, v5)
 						tmp18 := aotExternalFn20(v4, int64(0), int64(1), tmp17)
 						tmp19 := aotExternalFn9(v4, tmp15, tmp18)
-						tmp20 := aotExternalFn14(closed33, v5, tmp19)
+						tmp20 := aotExternalFn14(closed34, v5, tmp19)
 						tmp12 = tmp20
 					}
 					tmp9 = tmp12
@@ -19623,7 +19695,7 @@ func LoadNS() {
 		aotDirectFn96 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_keep_empty = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_keep_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3280), kw_column, int(6), kw_end_DASH_line, int(3280), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3280), kw_column, int(6), kw_end_DASH_line, int(3280), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_keep_empty)
 		}, false)
 	}
 	// l_literal_content
@@ -19651,7 +19723,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed122, v5, v6)
+					tmp11 := aotExternalFn1(closed124, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -19670,7 +19742,7 @@ func LoadNS() {
 						tmp23 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_chomped_empty)
 						tmp24 := lang.NewVector(tmp23, v5, v6)
 						tmp25 := aotExternalFn9(v4, tmp22, tmp24)
-						tmp26 := aotExternalFn2(closed122, v5, v6, tmp25)
+						tmp26 := aotExternalFn2(closed124, v5, v6, tmp25)
 						tmp13 = tmp26
 					}
 					tmp10 = tmp13
@@ -19684,7 +19756,7 @@ func LoadNS() {
 		aotDirectFn97 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_literal_content = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_literal_content.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3391), kw_column, int(6), kw_end_DASH_line, int(3391), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3391), kw_column, int(6), kw_end_DASH_line, int(3391), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_literal_content)
 		}, false)
 	}
 	// l_nb_diff_lines
@@ -19710,7 +19782,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed42, v5)
+					tmp10 := aotExternalFn13(closed43, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -19725,7 +19797,7 @@ func LoadNS() {
 						tmp18 := aotExternalFn9(v4, tmp15, tmp17)
 						tmp19 := aotExternalFn8(v4, int64(0), nil, tmp18)
 						tmp20 := aotExternalFn9(v4, tmp14, tmp19)
-						tmp21 := aotExternalFn14(closed42, v5, tmp20)
+						tmp21 := aotExternalFn14(closed43, v5, tmp20)
 						tmp12 = tmp21
 					}
 					tmp9 = tmp12
@@ -19739,7 +19811,7 @@ func LoadNS() {
 		aotDirectFn98 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_nb_diff_lines = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_nb_diff_lines.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3565), kw_column, int(6), kw_end_DASH_line, int(3565), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3565), kw_column, int(6), kw_end_DASH_line, int(3565), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_nb_diff_lines)
 		}, false)
 	}
 	// l_nb_folded_lines
@@ -19795,7 +19867,7 @@ func LoadNS() {
 		aotDirectFn99 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_nb_folded_lines = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_nb_folded_lines.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3460), kw_column, int(6), kw_end_DASH_line, int(3460), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3460), kw_column, int(6), kw_end_DASH_line, int(3460), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_nb_folded_lines)
 		}, false)
 	}
 	// l_nb_literal_text
@@ -19821,7 +19893,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed146, v5)
+					tmp10 := aotExternalFn13(closed149, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -19834,11 +19906,10 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_indent)
 						tmp17 := lang.NewVector(tmp16, v5)
 						tmp18 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_chars_DASH_rep)
-						tmp19 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp20 := lang.Apply5(tmp18, v4, int64(1), nil, tmp19, "rep2")
-						tmp21 := aotExternalFn7(v4, tmp15, tmp17, tmp20)
-						tmp22 := aotExternalFn14(closed146, v5, tmp21)
-						tmp12 = tmp22
+						tmp19 := lang.Apply5(tmp18, v4, int64(1), nil, closed224, "rep2")
+						tmp20 := aotExternalFn7(v4, tmp15, tmp17, tmp19)
+						tmp21 := aotExternalFn14(closed149, v5, tmp20)
+						tmp12 = tmp21
 					}
 					tmp9 = tmp12
 				} // end let
@@ -19851,7 +19922,7 @@ func LoadNS() {
 		aotDirectFn100 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_nb_literal_text = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_nb_literal_text.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3351), kw_column, int(6), kw_end_DASH_line, int(3351), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3351), kw_column, int(6), kw_end_DASH_line, int(3351), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_nb_literal_text)
 		}, false)
 	}
 	// l_nb_same_lines
@@ -19877,7 +19948,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed123, v5)
+					tmp10 := aotExternalFn13(closed125, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -19893,7 +19964,7 @@ func LoadNS() {
 						tmp19 := lang.NewVector(tmp18, v5)
 						tmp20 := aotExternalFn11(v4, tmp17, tmp19)
 						tmp21 := aotExternalFn9(v4, tmp15, tmp20)
-						tmp22 := aotExternalFn14(closed123, v5, tmp21)
+						tmp22 := aotExternalFn14(closed125, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -19907,7 +19978,7 @@ func LoadNS() {
 		aotDirectFn101 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_nb_same_lines = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_nb_same_lines.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3542), kw_column, int(6), kw_end_DASH_line, int(3542), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3542), kw_column, int(6), kw_end_DASH_line, int(3542), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_nb_same_lines)
 		}, false)
 	}
 	// l_nb_spaced_lines
@@ -19933,7 +20004,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed173, v5)
+					tmp10 := aotExternalFn13(closed178, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -19949,7 +20020,7 @@ func LoadNS() {
 						tmp19 := aotExternalFn9(v4, tmp16, tmp18)
 						tmp20 := aotExternalFn8(v4, int64(0), nil, tmp19)
 						tmp21 := aotExternalFn9(v4, tmp14, tmp20)
-						tmp22 := aotExternalFn14(closed173, v5, tmp21)
+						tmp22 := aotExternalFn14(closed178, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -19963,7 +20034,7 @@ func LoadNS() {
 		aotDirectFn102 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_nb_spaced_lines = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_nb_spaced_lines.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3520), kw_column, int(6), kw_end_DASH_line, int(3520), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3520), kw_column, int(6), kw_end_DASH_line, int(3520), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_nb_spaced_lines)
 		}, false)
 	}
 	// l_strip_empty
@@ -19989,7 +20060,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed115, v5)
+					tmp10 := aotExternalFn13(closed117, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -20005,7 +20076,7 @@ func LoadNS() {
 						tmp19 := lang.NewVector(tmp18, v5)
 						tmp20 := aotExternalFn20(v4, int64(0), int64(1), tmp19)
 						tmp21 := aotExternalFn9(v4, tmp17, tmp20)
-						tmp22 := aotExternalFn14(closed115, v5, tmp21)
+						tmp22 := aotExternalFn14(closed117, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -20019,7 +20090,7 @@ func LoadNS() {
 		aotDirectFn103 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_strip_empty = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_strip_empty.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3254), kw_column, int(6), kw_end_DASH_line, int(3254), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3254), kw_column, int(6), kw_end_DASH_line, int(3254), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_strip_empty)
 		}, false)
 	}
 	// l_trail_comments
@@ -20045,7 +20116,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed28, v5)
+					tmp10 := aotExternalFn13(closed29, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -20060,7 +20131,7 @@ func LoadNS() {
 						tmp18 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_l_comment)
 						tmp19 := aotExternalFn8(v4, int64(0), nil, tmp18)
 						tmp20 := lang.Apply5(tmp13, v4, tmp15, tmp16, tmp17, tmp19)
-						tmp21 := aotExternalFn14(closed28, v5, tmp20)
+						tmp21 := aotExternalFn14(closed29, v5, tmp20)
 						tmp12 = tmp21
 					}
 					tmp9 = tmp12
@@ -20074,7 +20145,7 @@ func LoadNS() {
 		aotDirectFn104 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_trail_comments = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_trail_comments.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3305), kw_column, int(6), kw_end_DASH_line, int(3305), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3305), kw_column, int(6), kw_end_DASH_line, int(3305), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_trail_comments)
 		}, false)
 	}
 	// l_yaml_stream
@@ -20095,7 +20166,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed185)
+				tmp8 := lang.DerefValue(closed191)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("l_yaml_stream", "l_yaml_stream", int64(65), nil))
@@ -20105,7 +20176,7 @@ func LoadNS() {
 		aotDirectFn105 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_l_yaml_stream = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_l_yaml_stream.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4248), kw_column, int(6), kw_end_DASH_line, int(4248), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4248), kw_column, int(6), kw_end_DASH_line, int(4248), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_l_yaml_stream)
 		}, false)
 	}
 	// nb_char
@@ -20126,7 +20197,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed170, v4)
+				tmp8 := lang.Apply1(closed175, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("nb_char", "nb_char", int64(1), nil, true))
@@ -20136,7 +20207,7 @@ func LoadNS() {
 		aotDirectFn106 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(535), kw_column, int(6), kw_end_DASH_line, int(535), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(535), kw_column, int(6), kw_end_DASH_line, int(535), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_char)
 		}, false)
 	}
 	// nb_double_char
@@ -20167,7 +20238,7 @@ func LoadNS() {
 		aotDirectFn107 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_double_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_double_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1881), kw_column, int(6), kw_end_DASH_line, int(1881), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1881), kw_column, int(6), kw_end_DASH_line, int(1881), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_double_char)
 		}, false)
 	}
 	// nb_double_multi_line
@@ -20193,7 +20264,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed156, v5)
+					tmp10 := aotExternalFn13(closed161, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -20207,7 +20278,7 @@ func LoadNS() {
 						tmp17 := aotExternalFn8(v4, int64(0), nil, tmp16)
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
 						tmp19 := aotExternalFn9(v4, tmp13, tmp18)
-						tmp20 := aotExternalFn14(closed156, v5, tmp19)
+						tmp20 := aotExternalFn14(closed161, v5, tmp19)
 						tmp12 = tmp20
 					}
 					tmp9 = tmp12
@@ -20221,7 +20292,7 @@ func LoadNS() {
 		aotDirectFn108 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_double_multi_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_double_multi_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2060), kw_column, int(6), kw_end_DASH_line, int(2060), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2060), kw_column, int(6), kw_end_DASH_line, int(2060), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_double_multi_line)
 		}, false)
 	}
 	// nb_double_one_line
@@ -20242,7 +20313,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed195, v4)
+				tmp8 := lang.Apply1(closed201, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("nb_double_one_line", "nb_double_one_line", int64(1), nil, true))
@@ -20252,7 +20323,7 @@ func LoadNS() {
 		aotDirectFn109 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_double_one_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_double_one_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1955), kw_column, int(6), kw_end_DASH_line, int(1955), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1955), kw_column, int(6), kw_end_DASH_line, int(1955), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_double_one_line)
 		}, false)
 	}
 	// nb_double_text
@@ -20280,7 +20351,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed30, v5, v6)
+					tmp11 := aotExternalFn1(closed31, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -20295,7 +20366,7 @@ func LoadNS() {
 						tmp19 := lang.NewVector(tmp18, v5)
 						tmp20 := lang.NewMap("block-key", tmp14, "flow-in", tmp16, "flow-key", tmp17, "flow-out", tmp19)
 						tmp21 := aotExternalFn3(v4, v6, tmp20)
-						tmp22 := aotExternalFn2(closed30, v5, v6, tmp21)
+						tmp22 := aotExternalFn2(closed31, v5, v6, tmp21)
 						tmp13 = tmp22
 					}
 					tmp10 = tmp13
@@ -20309,7 +20380,7 @@ func LoadNS() {
 		aotDirectFn110 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_double_text = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_double_text.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1935), kw_column, int(6), kw_end_DASH_line, int(1935), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1935), kw_column, int(6), kw_end_DASH_line, int(1935), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_double_text)
 		}, false)
 	}
 	// nb_json
@@ -20330,7 +20401,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed204, v4)
+				tmp8 := lang.Apply1(closed210, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("nb_json", "nb_json", int64(1), nil, true))
@@ -20340,7 +20411,7 @@ func LoadNS() {
 		aotDirectFn111 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_json = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_json.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(258), kw_column, int(6), kw_end_DASH_line, int(258), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(258), kw_column, int(6), kw_end_DASH_line, int(258), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_json)
 		}, false)
 	}
 	// nb_ns_double_in_line
@@ -20361,7 +20432,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed176, v4)
+				tmp8 := lang.Apply1(closed182, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("nb_ns_double_in_line", "nb_ns_double_in_line", int64(1), nil, true))
@@ -20371,7 +20442,7 @@ func LoadNS() {
 		aotDirectFn112 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_ns_double_in_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_ns_double_in_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2014), kw_column, int(6), kw_end_DASH_line, int(2014), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2014), kw_column, int(6), kw_end_DASH_line, int(2014), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_ns_double_in_line)
 		}, false)
 	}
 	// nb_ns_plain_in_line
@@ -20396,7 +20467,7 @@ func LoadNS() {
 				_ = tmp6
 				var tmp9 any
 				{ // let
-					// let binding "G__28"
+					// let binding "G__30"
 					var v10 any = v5
 					_ = v10
 					// case
@@ -20406,25 +20477,25 @@ func LoadNS() {
 					// case entry 0 (key=0, collision=false)
 					if tmp12 == 0 {
 						if lang.Equals(v10, "flow-key") {
-							tmp11 = closed180
+							tmp11 = closed186
 						} else {
 						}
 						// case entry 1 (key=1, collision=false)
 					} else if tmp12 == 1 {
 						if lang.Equals(v10, "block-key") {
-							tmp11 = closed181
+							tmp11 = closed187
 						} else {
 						}
 						// case entry 2 (key=2, collision=false)
 					} else if tmp12 == 2 {
 						if lang.Equals(v10, "flow-in") {
-							tmp11 = closed180
+							tmp11 = closed186
 						} else {
 						}
 						// case entry 3 (key=3, collision=false)
 					} else if tmp12 == 3 {
 						if lang.Equals(v10, "flow-out") {
-							tmp11 = closed181
+							tmp11 = closed187
 						} else {
 						}
 					} else {
@@ -20440,7 +20511,7 @@ func LoadNS() {
 		aotDirectFn113 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_ns_plain_in_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_ns_plain_in_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2386), kw_column, int(6), kw_end_DASH_line, int(2386), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2386), kw_column, int(6), kw_end_DASH_line, int(2386), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_ns_plain_in_line)
 		}, false)
 	}
 	// nb_ns_single_in_line
@@ -20461,7 +20532,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed64, v4)
+				tmp8 := lang.Apply1(closed65, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("nb_ns_single_in_line", "nb_ns_single_in_line", int64(1), nil, true))
@@ -20471,7 +20542,7 @@ func LoadNS() {
 		aotDirectFn114 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_ns_single_in_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_ns_single_in_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2187), kw_column, int(6), kw_end_DASH_line, int(2187), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2187), kw_column, int(6), kw_end_DASH_line, int(2187), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_ns_single_in_line)
 		}, false)
 	}
 	// nb_single_char
@@ -20492,7 +20563,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed59)
+				tmp8 := lang.DerefValue(closed60)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("nb_single_char", "nb_single_char", int64(1), nil))
@@ -20502,7 +20573,7 @@ func LoadNS() {
 		aotDirectFn115 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_single_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_single_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2101), kw_column, int(6), kw_end_DASH_line, int(2101), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2101), kw_column, int(6), kw_end_DASH_line, int(2101), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_single_char)
 		}, false)
 	}
 	// nb_single_multi_line
@@ -20528,7 +20599,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed97, v5)
+					tmp10 := aotExternalFn13(closed98, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -20542,7 +20613,7 @@ func LoadNS() {
 						tmp17 := aotExternalFn8(v4, int64(0), nil, tmp16)
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
 						tmp19 := aotExternalFn9(v4, tmp13, tmp18)
-						tmp20 := aotExternalFn14(closed97, v5, tmp19)
+						tmp20 := aotExternalFn14(closed98, v5, tmp19)
 						tmp12 = tmp20
 					}
 					tmp9 = tmp12
@@ -20556,7 +20627,7 @@ func LoadNS() {
 		aotDirectFn116 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_single_multi_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_single_multi_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2231), kw_column, int(6), kw_end_DASH_line, int(2231), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2231), kw_column, int(6), kw_end_DASH_line, int(2231), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_single_multi_line)
 		}, false)
 	}
 	// nb_single_one_line
@@ -20577,7 +20648,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed177, v4)
+				tmp8 := lang.Apply1(closed183, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("nb_single_one_line", "nb_single_one_line", int64(1), nil, true))
@@ -20587,7 +20658,7 @@ func LoadNS() {
 		aotDirectFn117 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_single_one_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_single_one_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2175), kw_column, int(6), kw_end_DASH_line, int(2175), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2175), kw_column, int(6), kw_end_DASH_line, int(2175), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_single_one_line)
 		}, false)
 	}
 	// nb_single_text
@@ -20615,7 +20686,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed67, v5, v6)
+					tmp11 := aotExternalFn1(closed68, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -20630,7 +20701,7 @@ func LoadNS() {
 						tmp19 := lang.NewVector(tmp18, v5)
 						tmp20 := lang.NewMap("block-key", tmp14, "flow-in", tmp16, "flow-key", tmp17, "flow-out", tmp19)
 						tmp21 := aotExternalFn3(v4, v6, tmp20)
-						tmp22 := aotExternalFn2(closed67, v5, v6, tmp21)
+						tmp22 := aotExternalFn2(closed68, v5, v6, tmp21)
 						tmp13 = tmp22
 					}
 					tmp10 = tmp13
@@ -20644,7 +20715,7 @@ func LoadNS() {
 		aotDirectFn118 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_nb_single_text = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_nb_single_text.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2155), kw_column, int(6), kw_end_DASH_line, int(2155), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2155), kw_column, int(6), kw_end_DASH_line, int(2155), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_nb_single_text)
 		}, false)
 	}
 	// ns_anchor_char
@@ -20665,7 +20736,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed211)
+				tmp8 := lang.DerefValue(closed217)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_anchor_char", "ns_anchor_char", int64(1), nil))
@@ -20675,7 +20746,7 @@ func LoadNS() {
 		aotDirectFn119 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_anchor_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_anchor_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1808), kw_column, int(6), kw_end_DASH_line, int(1808), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1808), kw_column, int(6), kw_end_DASH_line, int(1808), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_anchor_char)
 		}, false)
 	}
 	// ns_anchor_name
@@ -20696,7 +20767,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed40)
+				tmp8 := lang.DerefValue(closed41)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_anchor_name", "ns_anchor_name", int64(1), nil))
@@ -20706,7 +20777,7 @@ func LoadNS() {
 		aotDirectFn120 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_anchor_name = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_anchor_name.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1823), kw_column, int(6), kw_end_DASH_line, int(1823), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1823), kw_column, int(6), kw_end_DASH_line, int(1823), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_anchor_name)
 		}, false)
 	}
 	// ns_ascii_letter
@@ -20727,7 +20798,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed215, v4)
+				tmp8 := lang.Apply1(closed221, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_ascii_letter", "ns_ascii_letter", int64(1), nil, true))
@@ -20737,7 +20808,7 @@ func LoadNS() {
 		aotDirectFn121 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_ascii_letter = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_ascii_letter.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(650), kw_column, int(6), kw_end_DASH_line, int(650), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(650), kw_column, int(6), kw_end_DASH_line, int(650), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_ascii_letter)
 		}, false)
 	}
 	// ns_char
@@ -20758,7 +20829,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed174, v4)
+				tmp8 := lang.Apply1(closed179, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_char", "ns_char", int64(65), nil))
@@ -20768,7 +20839,7 @@ func LoadNS() {
 		aotDirectFn122 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(616), kw_column, int(6), kw_end_DASH_line, int(616), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(616), kw_column, int(6), kw_end_DASH_line, int(616), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_char)
 		}, false)
 	}
 	// ns_dec_digit
@@ -20789,7 +20860,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed183, v4)
+				tmp8 := lang.Apply1(closed189, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_dec_digit", "ns_dec_digit", int64(1), nil, true))
@@ -20799,7 +20870,7 @@ func LoadNS() {
 		aotDirectFn123 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_dec_digit = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_dec_digit.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(627), kw_column, int(6), kw_end_DASH_line, int(627), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(627), kw_column, int(6), kw_end_DASH_line, int(627), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_dec_digit)
 		}, false)
 	}
 	// ns_directive_name
@@ -20820,7 +20891,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed179)
+				tmp8 := lang.DerefValue(closed185)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_directive_name", "ns_directive_name", int64(1), nil))
@@ -20830,7 +20901,7 @@ func LoadNS() {
 		aotDirectFn124 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_directive_name = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_directive_name.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1444), kw_column, int(6), kw_end_DASH_line, int(1444), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1444), kw_column, int(6), kw_end_DASH_line, int(1444), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_directive_name)
 		}, false)
 	}
 	// ns_directive_parameter
@@ -20851,7 +20922,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed41)
+				tmp8 := lang.DerefValue(closed42)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_directive_parameter", "ns_directive_parameter", int64(1), nil))
@@ -20861,7 +20932,7 @@ func LoadNS() {
 		aotDirectFn125 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_directive_parameter = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_directive_parameter.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1456), kw_column, int(6), kw_end_DASH_line, int(1456), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1456), kw_column, int(6), kw_end_DASH_line, int(1456), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_directive_parameter)
 		}, false)
 	}
 	// ns_double_char
@@ -20882,7 +20953,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed85)
+				tmp8 := lang.DerefValue(closed86)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_double_char", "ns_double_char", int64(1), nil))
@@ -20892,7 +20963,7 @@ func LoadNS() {
 		aotDirectFn126 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_double_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_double_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1896), kw_column, int(6), kw_end_DASH_line, int(1896), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1896), kw_column, int(6), kw_end_DASH_line, int(1896), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_double_char)
 		}, false)
 	}
 	// ns_esc_16_bit
@@ -20913,7 +20984,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed147)
+				tmp8 := lang.DerefValue(closed151)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_esc_16_bit", "ns_esc_16_bit", int64(1), nil))
@@ -20923,7 +20994,7 @@ func LoadNS() {
 		aotDirectFn127 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_16_bit = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_16_bit.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(993), kw_column, int(6), kw_end_DASH_line, int(993), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(993), kw_column, int(6), kw_end_DASH_line, int(993), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_16_bit)
 		}, false)
 	}
 	// ns_esc_32_bit
@@ -20944,7 +21015,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed22)
+				tmp8 := lang.DerefValue(closed23)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_esc_32_bit", "ns_esc_32_bit", int64(1), nil))
@@ -20954,7 +21025,7 @@ func LoadNS() {
 		aotDirectFn128 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_32_bit = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_32_bit.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1011), kw_column, int(6), kw_end_DASH_line, int(1011), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1011), kw_column, int(6), kw_end_DASH_line, int(1011), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_32_bit)
 		}, false)
 	}
 	// ns_esc_8_bit
@@ -20975,7 +21046,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed71)
+				tmp8 := lang.DerefValue(closed72)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_esc_8_bit", "ns_esc_8_bit", int64(1), nil))
@@ -20985,7 +21056,7 @@ func LoadNS() {
 		aotDirectFn129 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_8_bit = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_8_bit.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(975), kw_column, int(6), kw_end_DASH_line, int(975), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(975), kw_column, int(6), kw_end_DASH_line, int(975), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_8_bit)
 		}, false)
 	}
 	// ns_esc_backslash
@@ -21006,7 +21077,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed160, v4)
+				tmp8 := lang.Apply1(closed165, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_backslash", "ns_esc_backslash", int64(1), nil, true))
@@ -21016,7 +21087,7 @@ func LoadNS() {
 		aotDirectFn130 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_backslash = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_backslash.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(919), kw_column, int(6), kw_end_DASH_line, int(919), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(919), kw_column, int(6), kw_end_DASH_line, int(919), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_backslash)
 		}, false)
 	}
 	// ns_esc_backspace
@@ -21037,7 +21108,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed91, v4)
+				tmp8 := lang.Apply1(closed92, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_backspace", "ns_esc_backspace", int64(1), nil, true))
@@ -21047,7 +21118,7 @@ func LoadNS() {
 		aotDirectFn131 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_backspace = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_backspace.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(809), kw_column, int(6), kw_end_DASH_line, int(809), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(809), kw_column, int(6), kw_end_DASH_line, int(809), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_backspace)
 		}, false)
 	}
 	// ns_esc_bell
@@ -21068,7 +21139,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed165, v4)
+				tmp8 := lang.Apply1(closed170, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_bell", "ns_esc_bell", int64(1), nil, true))
@@ -21078,7 +21149,7 @@ func LoadNS() {
 		aotDirectFn132 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_bell = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_bell.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(798), kw_column, int(6), kw_end_DASH_line, int(798), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(798), kw_column, int(6), kw_end_DASH_line, int(798), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_bell)
 		}, false)
 	}
 	// ns_esc_carriage_return
@@ -21099,7 +21170,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed95, v4)
+				tmp8 := lang.Apply1(closed96, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_carriage_return", "ns_esc_carriage_return", int64(1), nil, true))
@@ -21109,7 +21180,7 @@ func LoadNS() {
 		aotDirectFn133 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_carriage_return = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_carriage_return.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(864), kw_column, int(6), kw_end_DASH_line, int(864), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(864), kw_column, int(6), kw_end_DASH_line, int(864), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_carriage_return)
 		}, false)
 	}
 	// ns_esc_double_quote
@@ -21140,7 +21211,7 @@ func LoadNS() {
 		aotDirectFn134 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_double_quote = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_double_quote.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(897), kw_column, int(6), kw_end_DASH_line, int(897), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(897), kw_column, int(6), kw_end_DASH_line, int(897), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_double_quote)
 		}, false)
 	}
 	// ns_esc_escape
@@ -21161,7 +21232,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed55, v4)
+				tmp8 := lang.Apply1(closed56, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_escape", "ns_esc_escape", int64(1), nil, true))
@@ -21171,7 +21242,7 @@ func LoadNS() {
 		aotDirectFn135 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_escape = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_escape.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(875), kw_column, int(6), kw_end_DASH_line, int(875), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(875), kw_column, int(6), kw_end_DASH_line, int(875), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_escape)
 		}, false)
 	}
 	// ns_esc_form_feed
@@ -21192,7 +21263,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed157, v4)
+				tmp8 := lang.Apply1(closed162, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_form_feed", "ns_esc_form_feed", int64(1), nil, true))
@@ -21202,7 +21273,7 @@ func LoadNS() {
 		aotDirectFn136 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_form_feed = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_form_feed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(853), kw_column, int(6), kw_end_DASH_line, int(853), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(853), kw_column, int(6), kw_end_DASH_line, int(853), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_form_feed)
 		}, false)
 	}
 	// ns_esc_horizontal_tab
@@ -21223,7 +21294,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed87, v4)
+				tmp8 := lang.Apply1(closed88, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_horizontal_tab", "ns_esc_horizontal_tab", int64(1), nil, true))
@@ -21233,7 +21304,7 @@ func LoadNS() {
 		aotDirectFn137 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_horizontal_tab = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_horizontal_tab.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(820), kw_column, int(6), kw_end_DASH_line, int(820), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(820), kw_column, int(6), kw_end_DASH_line, int(820), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_horizontal_tab)
 		}, false)
 	}
 	// ns_esc_line_feed
@@ -21254,7 +21325,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed155, v4)
+				tmp8 := lang.Apply1(closed160, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_line_feed", "ns_esc_line_feed", int64(1), nil, true))
@@ -21264,7 +21335,7 @@ func LoadNS() {
 		aotDirectFn138 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_line_feed = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_line_feed.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(831), kw_column, int(6), kw_end_DASH_line, int(831), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(831), kw_column, int(6), kw_end_DASH_line, int(831), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_line_feed)
 		}, false)
 	}
 	// ns_esc_line_separator
@@ -21295,7 +21366,7 @@ func LoadNS() {
 		aotDirectFn139 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_line_separator = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_line_separator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(952), kw_column, int(6), kw_end_DASH_line, int(952), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(952), kw_column, int(6), kw_end_DASH_line, int(952), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_line_separator)
 		}, false)
 	}
 	// ns_esc_next_line
@@ -21316,7 +21387,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed196, v4)
+				tmp8 := lang.Apply1(closed202, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_next_line", "ns_esc_next_line", int64(1), nil, true))
@@ -21326,7 +21397,7 @@ func LoadNS() {
 		aotDirectFn140 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_next_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_next_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(930), kw_column, int(6), kw_end_DASH_line, int(930), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(930), kw_column, int(6), kw_end_DASH_line, int(930), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_next_line)
 		}, false)
 	}
 	// ns_esc_non_breaking_space
@@ -21347,7 +21418,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed150, v4)
+				tmp8 := lang.Apply1(closed154, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_non_breaking_space", "ns_esc_non_breaking_space", int64(1), nil, true))
@@ -21357,7 +21428,7 @@ func LoadNS() {
 		aotDirectFn141 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_non_breaking_space = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_non_breaking_space.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(941), kw_column, int(6), kw_end_DASH_line, int(941), kw_end_DASH_column, int(30), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(941), kw_column, int(6), kw_end_DASH_line, int(941), kw_end_DASH_column, int(30), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_non_breaking_space)
 		}, false)
 	}
 	// ns_esc_null
@@ -21378,7 +21449,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed39, v4)
+				tmp8 := lang.Apply1(closed40, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_null", "ns_esc_null", int64(1), nil, true))
@@ -21388,7 +21459,7 @@ func LoadNS() {
 		aotDirectFn142 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_null = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_null.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(787), kw_column, int(6), kw_end_DASH_line, int(787), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(787), kw_column, int(6), kw_end_DASH_line, int(787), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_null)
 		}, false)
 	}
 	// ns_esc_paragraph_separator
@@ -21409,7 +21480,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed138, v4)
+				tmp8 := lang.Apply1(closed140, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_paragraph_separator", "ns_esc_paragraph_separator", int64(1), nil, true))
@@ -21419,7 +21490,7 @@ func LoadNS() {
 		aotDirectFn143 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_paragraph_separator = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_paragraph_separator.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(963), kw_column, int(6), kw_end_DASH_line, int(963), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(963), kw_column, int(6), kw_end_DASH_line, int(963), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_paragraph_separator)
 		}, false)
 	}
 	// ns_esc_slash
@@ -21440,7 +21511,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed82, v4)
+				tmp8 := lang.Apply1(closed83, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_slash", "ns_esc_slash", int64(1), nil, true))
@@ -21450,7 +21521,7 @@ func LoadNS() {
 		aotDirectFn144 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_slash = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_slash.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(908), kw_column, int(6), kw_end_DASH_line, int(908), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(908), kw_column, int(6), kw_end_DASH_line, int(908), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_slash)
 		}, false)
 	}
 	// ns_esc_space
@@ -21471,7 +21542,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed45, v4)
+				tmp8 := lang.Apply1(closed46, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_esc_space", "ns_esc_space", int64(1), nil, true))
@@ -21481,7 +21552,7 @@ func LoadNS() {
 		aotDirectFn145 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_space = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_space.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(886), kw_column, int(6), kw_end_DASH_line, int(886), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(886), kw_column, int(6), kw_end_DASH_line, int(886), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_space)
 		}, false)
 	}
 	// ns_esc_vertical_tab
@@ -21512,7 +21583,7 @@ func LoadNS() {
 		aotDirectFn146 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_vertical_tab = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_esc_vertical_tab.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(842), kw_column, int(6), kw_end_DASH_line, int(842), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(842), kw_column, int(6), kw_end_DASH_line, int(842), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_esc_vertical_tab)
 		}, false)
 	}
 	// ns_flow_content
@@ -21540,7 +21611,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed121, v5, v6)
+					tmp11 := aotExternalFn1(closed123, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -21552,7 +21623,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_flow_json_content)
 						tmp17 := lang.NewVector(tmp16, v5, v6)
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn2(closed121, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed123, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -21566,7 +21637,7 @@ func LoadNS() {
 		aotDirectFn147 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_content = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_content.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2996), kw_column, int(6), kw_end_DASH_line, int(2996), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2996), kw_column, int(6), kw_end_DASH_line, int(2996), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_content)
 		}, false)
 	}
 	// ns_flow_map_entry
@@ -21594,7 +21665,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed132, v5, v6)
+					tmp11 := aotExternalFn1(closed134, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -21616,7 +21687,7 @@ func LoadNS() {
 						tmp26 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_flow_map_implicit_entry)
 						tmp27 := lang.NewVector(tmp26, v5, v6)
 						tmp28 := aotExternalFn11(v4, tmp25, tmp27)
-						tmp29 := aotExternalFn2(closed132, v5, v6, tmp28)
+						tmp29 := aotExternalFn2(closed134, v5, v6, tmp28)
 						tmp13 = tmp29
 					}
 					tmp10 = tmp13
@@ -21630,7 +21701,7 @@ func LoadNS() {
 		aotDirectFn148 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2635), kw_column, int(6), kw_end_DASH_line, int(2635), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2635), kw_column, int(6), kw_end_DASH_line, int(2635), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_map_entry)
 		}, false)
 	}
 	// ns_flow_map_explicit_entry
@@ -21685,7 +21756,7 @@ func LoadNS() {
 		aotDirectFn149 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_explicit_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_explicit_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2666), kw_column, int(6), kw_end_DASH_line, int(2666), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2666), kw_column, int(6), kw_end_DASH_line, int(2666), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_map_explicit_entry)
 		}, false)
 	}
 	// ns_flow_map_implicit_entry
@@ -21713,7 +21784,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed212, v5, v6)
+					tmp11 := aotExternalFn1(closed218, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -21727,7 +21798,7 @@ func LoadNS() {
 						tmp18 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_json_key_entry)
 						tmp19 := lang.NewVector(tmp18, v5, v6)
 						tmp20 := aotExternalFn10(v4, tmp15, tmp17, tmp19)
-						tmp21 := aotExternalFn2(closed212, v5, v6, tmp20)
+						tmp21 := aotExternalFn2(closed218, v5, v6, tmp20)
 						tmp13 = tmp21
 					}
 					tmp10 = tmp13
@@ -21741,7 +21812,7 @@ func LoadNS() {
 		aotDirectFn150 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_implicit_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_implicit_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2686), kw_column, int(6), kw_end_DASH_line, int(2686), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2686), kw_column, int(6), kw_end_DASH_line, int(2686), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_map_implicit_entry)
 		}, false)
 	}
 	// ns_flow_map_yaml_key_entry
@@ -21769,7 +21840,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed120, v5, v6)
+					tmp11 := aotExternalFn1(closed122, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -21787,7 +21858,7 @@ func LoadNS() {
 						tmp22 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_e_node)
 						tmp23 := aotExternalFn11(v4, tmp21, tmp22)
 						tmp24 := aotExternalFn9(v4, tmp15, tmp23)
-						tmp25 := aotExternalFn2(closed120, v5, v6, tmp24)
+						tmp25 := aotExternalFn2(closed122, v5, v6, tmp24)
 						tmp13 = tmp25
 					}
 					tmp10 = tmp13
@@ -21801,7 +21872,7 @@ func LoadNS() {
 		aotDirectFn151 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_yaml_key_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_map_yaml_key_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2705), kw_column, int(6), kw_end_DASH_line, int(2705), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2705), kw_column, int(6), kw_end_DASH_line, int(2705), kw_end_DASH_column, int(31), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_map_yaml_key_entry)
 		}, false)
 	}
 	// ns_flow_node
@@ -21864,7 +21935,7 @@ func LoadNS() {
 		aotDirectFn152 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_node = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3069), kw_column, int(6), kw_end_DASH_line, int(3069), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3069), kw_column, int(6), kw_end_DASH_line, int(3069), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_node)
 		}, false)
 	}
 	// ns_flow_pair
@@ -21892,7 +21963,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed65, v5, v6)
+					tmp11 := aotExternalFn1(closed66, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -21914,7 +21985,7 @@ func LoadNS() {
 						tmp26 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_flow_pair_entry)
 						tmp27 := lang.NewVector(tmp26, v5, v6)
 						tmp28 := aotExternalFn11(v4, tmp25, tmp27)
-						tmp29 := aotExternalFn2(closed65, v5, v6, tmp28)
+						tmp29 := aotExternalFn2(closed66, v5, v6, tmp28)
 						tmp13 = tmp29
 					}
 					tmp10 = tmp13
@@ -21928,7 +21999,7 @@ func LoadNS() {
 		aotDirectFn153 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_pair = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_pair.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2835), kw_column, int(6), kw_end_DASH_line, int(2835), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2835), kw_column, int(6), kw_end_DASH_line, int(2835), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_pair)
 		}, false)
 	}
 	// ns_flow_pair_entry
@@ -21956,7 +22027,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed72, v5, v6)
+					tmp11 := aotExternalFn1(closed73, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -21970,7 +22041,7 @@ func LoadNS() {
 						tmp18 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_pair_json_key_entry)
 						tmp19 := lang.NewVector(tmp18, v5, v6)
 						tmp20 := aotExternalFn10(v4, tmp15, tmp17, tmp19)
-						tmp21 := aotExternalFn2(closed72, v5, v6, tmp20)
+						tmp21 := aotExternalFn2(closed73, v5, v6, tmp20)
 						tmp13 = tmp21
 					}
 					tmp10 = tmp13
@@ -21984,7 +22055,7 @@ func LoadNS() {
 		aotDirectFn154 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_pair_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_pair_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2866), kw_column, int(6), kw_end_DASH_line, int(2866), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2866), kw_column, int(6), kw_end_DASH_line, int(2866), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_pair_entry)
 		}, false)
 	}
 	// ns_flow_pair_yaml_key_entry
@@ -22012,7 +22083,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed161, v5, v6)
+					tmp11 := aotExternalFn1(closed166, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -22024,7 +22095,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_ns_flow_map_separate_value)
 						tmp17 := lang.NewVector(tmp16, v5, v6)
 						tmp18 := aotExternalFn9(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn2(closed161, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed166, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -22038,7 +22109,7 @@ func LoadNS() {
 		aotDirectFn155 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_pair_yaml_key_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_pair_yaml_key_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2883), kw_column, int(6), kw_end_DASH_line, int(2883), kw_end_DASH_column, int(32), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2883), kw_column, int(6), kw_end_DASH_line, int(2883), kw_end_DASH_column, int(32), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_pair_yaml_key_entry)
 		}, false)
 	}
 	// ns_flow_seq_entry
@@ -22066,7 +22137,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed129, v5, v6)
+					tmp11 := aotExternalFn1(closed131, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -22078,7 +22149,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_flow_node)
 						tmp17 := lang.NewVector(tmp16, v5, v6)
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn2(closed129, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed131, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -22092,7 +22163,7 @@ func LoadNS() {
 		aotDirectFn156 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_seq_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_seq_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2548), kw_column, int(6), kw_end_DASH_line, int(2548), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2548), kw_column, int(6), kw_end_DASH_line, int(2548), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_seq_entry)
 		}, false)
 	}
 	// ns_flow_yaml_content
@@ -22120,7 +22191,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed134, v5, v6)
+					tmp11 := aotExternalFn1(closed136, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -22129,7 +22200,7 @@ func LoadNS() {
 					} else {
 						tmp14 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_plain)
 						tmp15 := lang.NewVector(tmp14, v5, v6)
-						tmp16 := aotExternalFn2(closed134, v5, v6, tmp15)
+						tmp16 := aotExternalFn2(closed136, v5, v6, tmp15)
 						tmp13 = tmp16
 					}
 					tmp10 = tmp13
@@ -22143,7 +22214,7 @@ func LoadNS() {
 		aotDirectFn157 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_yaml_content = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_yaml_content.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2961), kw_column, int(6), kw_end_DASH_line, int(2961), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2961), kw_column, int(6), kw_end_DASH_line, int(2961), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_yaml_content)
 		}, false)
 	}
 	// ns_flow_yaml_node
@@ -22171,7 +22242,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed159, v5, v6)
+					tmp11 := aotExternalFn1(closed164, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -22192,7 +22263,7 @@ func LoadNS() {
 						tmp25 := aotExternalFn11(v4, tmp23, tmp24)
 						tmp26 := aotExternalFn9(v4, tmp18, tmp25)
 						tmp27 := aotExternalFn10(v4, tmp14, tmp16, tmp26)
-						tmp28 := aotExternalFn2(closed159, v5, v6, tmp27)
+						tmp28 := aotExternalFn2(closed164, v5, v6, tmp27)
 						tmp13 = tmp28
 					}
 					tmp10 = tmp13
@@ -22206,7 +22277,7 @@ func LoadNS() {
 		aotDirectFn158 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_yaml_node = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_flow_yaml_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3016), kw_column, int(6), kw_end_DASH_line, int(3016), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3016), kw_column, int(6), kw_end_DASH_line, int(3016), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_flow_yaml_node)
 		}, false)
 	}
 	// ns_global_tag_prefix
@@ -22227,7 +22298,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed209)
+				tmp8 := lang.DerefValue(closed215)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_global_tag_prefix", "ns_global_tag_prefix", int64(1), nil))
@@ -22237,7 +22308,7 @@ func LoadNS() {
 		aotDirectFn159 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_global_tag_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_global_tag_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1646), kw_column, int(6), kw_end_DASH_line, int(1646), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1646), kw_column, int(6), kw_end_DASH_line, int(1646), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_global_tag_prefix)
 		}, false)
 	}
 	// ns_hex_digit
@@ -22258,7 +22329,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed20, v4)
+				tmp8 := lang.Apply1(closed21, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_hex_digit", "ns_hex_digit", int64(1), nil, true))
@@ -22268,7 +22339,7 @@ func LoadNS() {
 		aotDirectFn160 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_hex_digit = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_hex_digit.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(639), kw_column, int(6), kw_end_DASH_line, int(639), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(639), kw_column, int(6), kw_end_DASH_line, int(639), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_hex_digit)
 		}, false)
 	}
 	// ns_l_block_map_entry
@@ -22294,7 +22365,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed198, v5)
+					tmp10 := aotExternalFn13(closed204, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22306,7 +22377,7 @@ func LoadNS() {
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_l_block_map_implicit_entry)
 						tmp16 := lang.NewVector(tmp15, v5)
 						tmp17 := aotExternalFn11(v4, tmp14, tmp16)
-						tmp18 := aotExternalFn14(closed198, v5, tmp17)
+						tmp18 := aotExternalFn14(closed204, v5, tmp17)
 						tmp12 = tmp18
 					}
 					tmp9 = tmp12
@@ -22320,7 +22391,7 @@ func LoadNS() {
 		aotDirectFn161 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_l_block_map_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_l_block_map_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3743), kw_column, int(6), kw_end_DASH_line, int(3743), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3743), kw_column, int(6), kw_end_DASH_line, int(3743), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_l_block_map_entry)
 		}, false)
 	}
 	// ns_l_block_map_implicit_entry
@@ -22346,7 +22417,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed125, v5)
+					tmp10 := aotExternalFn13(closed127, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22359,7 +22430,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_c_l_block_map_implicit_value)
 						tmp17 := lang.NewVector(tmp16, v5)
 						tmp18 := aotExternalFn9(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn14(closed125, v5, tmp18)
+						tmp19 := aotExternalFn14(closed127, v5, tmp18)
 						tmp12 = tmp19
 					}
 					tmp9 = tmp12
@@ -22373,7 +22444,7 @@ func LoadNS() {
 		aotDirectFn162 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_l_block_map_implicit_entry = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_l_block_map_implicit_entry.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3831), kw_column, int(6), kw_end_DASH_line, int(3831), kw_end_DASH_column, int(34), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3831), kw_column, int(6), kw_end_DASH_line, int(3831), kw_end_DASH_column, int(34), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_l_block_map_implicit_entry)
 		}, false)
 	}
 	// ns_l_compact_mapping
@@ -22399,7 +22470,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed190, v5)
+					tmp10 := aotExternalFn13(closed196, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22415,7 +22486,7 @@ func LoadNS() {
 						tmp19 := aotExternalFn9(v4, tmp16, tmp18)
 						tmp20 := aotExternalFn8(v4, int64(0), nil, tmp19)
 						tmp21 := aotExternalFn9(v4, tmp14, tmp20)
-						tmp22 := aotExternalFn14(closed190, v5, tmp21)
+						tmp22 := aotExternalFn14(closed196, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -22429,7 +22500,7 @@ func LoadNS() {
 		aotDirectFn163 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_l_compact_mapping = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_l_compact_mapping.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3891), kw_column, int(6), kw_end_DASH_line, int(3891), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3891), kw_column, int(6), kw_end_DASH_line, int(3891), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_l_compact_mapping)
 		}, false)
 	}
 	// ns_l_compact_sequence
@@ -22455,7 +22526,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed136, v5)
+					tmp10 := aotExternalFn13(closed138, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22471,7 +22542,7 @@ func LoadNS() {
 						tmp19 := aotExternalFn9(v4, tmp16, tmp18)
 						tmp20 := aotExternalFn8(v4, int64(0), nil, tmp19)
 						tmp21 := aotExternalFn9(v4, tmp14, tmp20)
-						tmp22 := aotExternalFn14(closed136, v5, tmp21)
+						tmp22 := aotExternalFn14(closed138, v5, tmp21)
 						tmp12 = tmp22
 					}
 					tmp9 = tmp12
@@ -22485,7 +22556,7 @@ func LoadNS() {
 		aotDirectFn164 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_l_compact_sequence = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_l_compact_sequence.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3694), kw_column, int(6), kw_end_DASH_line, int(3694), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3694), kw_column, int(6), kw_end_DASH_line, int(3694), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_l_compact_sequence)
 		}, false)
 	}
 	// ns_plain
@@ -22513,7 +22584,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed88, v5, v6)
+					tmp11 := aotExternalFn1(closed89, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -22530,7 +22601,7 @@ func LoadNS() {
 						tmp21 := lang.NewVector(tmp20, v5, v6)
 						tmp22 := lang.NewMap("block-key", tmp15, "flow-in", tmp17, "flow-key", tmp19, "flow-out", tmp21)
 						tmp23 := aotExternalFn3(v4, v6, tmp22)
-						tmp24 := aotExternalFn2(closed88, v5, v6, tmp23)
+						tmp24 := aotExternalFn2(closed89, v5, v6, tmp23)
 						tmp13 = tmp24
 					}
 					tmp10 = tmp13
@@ -22544,7 +22615,7 @@ func LoadNS() {
 		aotDirectFn165 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2365), kw_column, int(6), kw_end_DASH_line, int(2365), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2365), kw_column, int(6), kw_end_DASH_line, int(2365), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain)
 		}, false)
 	}
 	// ns_plain_char
@@ -22570,7 +22641,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed53, v5)
+					tmp10 := aotExternalFn13(closed54, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22592,7 +22663,7 @@ func LoadNS() {
 						tmp25 := aotExternalFn23(v4, "=", tmp24)
 						tmp26 := aotExternalFn9(v4, tmp22, tmp25)
 						tmp27 := aotExternalFn10(v4, tmp17, tmp21, tmp26)
-						tmp28 := aotExternalFn14(closed53, v5, tmp27)
+						tmp28 := aotExternalFn14(closed54, v5, tmp27)
 						tmp12 = tmp28
 					}
 					tmp9 = tmp12
@@ -22606,7 +22677,7 @@ func LoadNS() {
 		aotDirectFn166 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2322), kw_column, int(6), kw_end_DASH_line, int(2322), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2322), kw_column, int(6), kw_end_DASH_line, int(2322), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_char)
 		}, false)
 	}
 	// ns_plain_first
@@ -22631,7 +22702,7 @@ func LoadNS() {
 				_ = tmp6
 				var tmp9 any
 				{ // let
-					// let binding "G__27"
+					// let binding "G__29"
 					var v10 any = v5
 					_ = v10
 					// case
@@ -22641,25 +22712,25 @@ func LoadNS() {
 					// case entry 0 (key=0, collision=false)
 					if tmp12 == 0 {
 						if lang.Equals(v10, "flow-key") {
-							tmp11 = closed171
+							tmp11 = closed176
 						} else {
 						}
 						// case entry 1 (key=1, collision=false)
 					} else if tmp12 == 1 {
 						if lang.Equals(v10, "block-key") {
-							tmp11 = closed172
+							tmp11 = closed177
 						} else {
 						}
 						// case entry 2 (key=2, collision=false)
 					} else if tmp12 == 2 {
 						if lang.Equals(v10, "flow-in") {
-							tmp11 = closed171
+							tmp11 = closed176
 						} else {
 						}
 						// case entry 3 (key=3, collision=false)
 					} else if tmp12 == 3 {
 						if lang.Equals(v10, "flow-out") {
-							tmp11 = closed172
+							tmp11 = closed177
 						} else {
 						}
 					} else {
@@ -22675,7 +22746,7 @@ func LoadNS() {
 		aotDirectFn167 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_first = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_first.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2255), kw_column, int(6), kw_end_DASH_line, int(2255), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2255), kw_column, int(6), kw_end_DASH_line, int(2255), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_first)
 		}, false)
 	}
 	// ns_plain_multi_line
@@ -22703,7 +22774,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed169, v5, v6)
+					tmp11 := aotExternalFn1(closed174, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -22716,7 +22787,7 @@ func LoadNS() {
 						tmp17 := lang.NewVector(tmp16, v5, v6)
 						tmp18 := aotExternalFn8(v4, int64(0), nil, tmp17)
 						tmp19 := aotExternalFn9(v4, tmp15, tmp18)
-						tmp20 := aotExternalFn2(closed169, v5, v6, tmp19)
+						tmp20 := aotExternalFn2(closed174, v5, v6, tmp19)
 						tmp13 = tmp20
 					}
 					tmp10 = tmp13
@@ -22730,7 +22801,7 @@ func LoadNS() {
 		aotDirectFn168 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_multi_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_multi_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2438), kw_column, int(6), kw_end_DASH_line, int(2438), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2438), kw_column, int(6), kw_end_DASH_line, int(2438), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_multi_line)
 		}, false)
 	}
 	// ns_plain_one_line
@@ -22756,7 +22827,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed57, v5)
+					tmp10 := aotExternalFn13(closed58, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22768,7 +22839,7 @@ func LoadNS() {
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_nb_ns_plain_in_line)
 						tmp16 := lang.NewVector(tmp15, v5)
 						tmp17 := aotExternalFn9(v4, tmp14, tmp16)
-						tmp18 := aotExternalFn14(closed57, v5, tmp17)
+						tmp18 := aotExternalFn14(closed58, v5, tmp17)
 						tmp12 = tmp18
 					}
 					tmp9 = tmp12
@@ -22782,7 +22853,7 @@ func LoadNS() {
 		aotDirectFn169 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_one_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_one_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2402), kw_column, int(6), kw_end_DASH_line, int(2402), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2402), kw_column, int(6), kw_end_DASH_line, int(2402), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_one_line)
 		}, false)
 	}
 	// ns_plain_safe
@@ -22808,7 +22879,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed107, v5)
+					tmp10 := aotExternalFn13(closed109, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -22821,7 +22892,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_plain_safe_out)
 						tmp17 := lang.NewMap("block-key", tmp13, "flow-in", tmp14, "flow-key", tmp15, "flow-out", tmp16)
 						tmp18 := aotExternalFn3(v4, v5, tmp17)
-						tmp19 := aotExternalFn14(closed107, v5, tmp18)
+						tmp19 := aotExternalFn14(closed109, v5, tmp18)
 						tmp12 = tmp19
 					}
 					tmp9 = tmp12
@@ -22835,7 +22906,7 @@ func LoadNS() {
 		aotDirectFn170 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_safe = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_safe.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2273), kw_column, int(6), kw_end_DASH_line, int(2273), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2273), kw_column, int(6), kw_end_DASH_line, int(2273), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_safe)
 		}, false)
 	}
 	// ns_plain_safe_in
@@ -22856,7 +22927,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed73)
+				tmp8 := lang.DerefValue(closed74)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_plain_safe_in", "ns_plain_safe_in", int64(1), nil))
@@ -22866,7 +22937,7 @@ func LoadNS() {
 		aotDirectFn171 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_safe_in = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_safe_in.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2305), kw_column, int(6), kw_end_DASH_line, int(2305), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2305), kw_column, int(6), kw_end_DASH_line, int(2305), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_safe_in)
 		}, false)
 	}
 	// ns_plain_safe_out
@@ -22887,7 +22958,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed76)
+				tmp8 := lang.DerefValue(closed77)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_plain_safe_out", "ns_plain_safe_out", int64(1), nil))
@@ -22897,7 +22968,7 @@ func LoadNS() {
 		aotDirectFn172 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_safe_out = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_plain_safe_out.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2293), kw_column, int(6), kw_end_DASH_line, int(2293), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2293), kw_column, int(6), kw_end_DASH_line, int(2293), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_plain_safe_out)
 		}, false)
 	}
 	// ns_reserved_directive
@@ -22918,7 +22989,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed126)
+				tmp8 := lang.DerefValue(closed128)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_reserved_directive", "ns_reserved_directive", int64(1), nil))
@@ -22928,7 +22999,7 @@ func LoadNS() {
 		aotDirectFn173 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_reserved_directive = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_reserved_directive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1423), kw_column, int(6), kw_end_DASH_line, int(1423), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1423), kw_column, int(6), kw_end_DASH_line, int(1423), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_reserved_directive)
 		}, false)
 	}
 	// ns_s_block_map_implicit_key
@@ -22949,7 +23020,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed201)
+				tmp8 := lang.DerefValue(closed207)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_s_block_map_implicit_key", "ns_s_block_map_implicit_key", int64(1), nil))
@@ -22959,7 +23030,7 @@ func LoadNS() {
 		aotDirectFn174 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_s_block_map_implicit_key = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_s_block_map_implicit_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3850), kw_column, int(6), kw_end_DASH_line, int(3850), kw_end_DASH_column, int(32), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3850), kw_column, int(6), kw_end_DASH_line, int(3850), kw_end_DASH_column, int(32), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_s_block_map_implicit_key)
 		}, false)
 	}
 	// ns_s_flow_map_entries
@@ -22987,7 +23058,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed140, v5, v6)
+					tmp11 := aotExternalFn1(closed142, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -23009,7 +23080,7 @@ func LoadNS() {
 						tmp26 := aotExternalFn7(v4, tmp19, tmp22, tmp25)
 						tmp27 := aotExternalFn20(v4, int64(0), int64(1), tmp26)
 						tmp28 := aotExternalFn7(v4, tmp15, tmp18, tmp27)
-						tmp29 := aotExternalFn2(closed140, v5, v6, tmp28)
+						tmp29 := aotExternalFn2(closed142, v5, v6, tmp28)
 						tmp13 = tmp29
 					}
 					tmp10 = tmp13
@@ -23023,7 +23094,7 @@ func LoadNS() {
 		aotDirectFn175 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_s_flow_map_entries = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_s_flow_map_entries.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2596), kw_column, int(6), kw_end_DASH_line, int(2596), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2596), kw_column, int(6), kw_end_DASH_line, int(2596), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_s_flow_map_entries)
 		}, false)
 	}
 	// ns_s_flow_seq_entries
@@ -23051,7 +23122,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed25, v5, v6)
+					tmp11 := aotExternalFn1(closed26, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -23073,7 +23144,7 @@ func LoadNS() {
 						tmp26 := aotExternalFn7(v4, tmp19, tmp22, tmp25)
 						tmp27 := aotExternalFn20(v4, int64(0), int64(1), tmp26)
 						tmp28 := aotExternalFn7(v4, tmp15, tmp18, tmp27)
-						tmp29 := aotExternalFn2(closed25, v5, v6, tmp28)
+						tmp29 := aotExternalFn2(closed26, v5, v6, tmp28)
 						tmp13 = tmp29
 					}
 					tmp10 = tmp13
@@ -23087,7 +23158,7 @@ func LoadNS() {
 		aotDirectFn176 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_s_flow_seq_entries = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_s_flow_seq_entries.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2511), kw_column, int(6), kw_end_DASH_line, int(2511), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2511), kw_column, int(6), kw_end_DASH_line, int(2511), kw_end_DASH_column, int(26), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_s_flow_seq_entries)
 		}, false)
 	}
 	// ns_s_implicit_yaml_key
@@ -23139,7 +23210,7 @@ func LoadNS() {
 		aotDirectFn177 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_s_implicit_yaml_key = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_s_implicit_yaml_key.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2916), kw_column, int(6), kw_end_DASH_line, int(2916), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2916), kw_column, int(6), kw_end_DASH_line, int(2916), kw_end_DASH_column, int(27), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_s_implicit_yaml_key)
 		}, false)
 	}
 	// ns_single_char
@@ -23160,7 +23231,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed36)
+				tmp8 := lang.DerefValue(closed37)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_single_char", "ns_single_char", int64(1), nil))
@@ -23170,7 +23241,7 @@ func LoadNS() {
 		aotDirectFn178 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_single_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_single_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2116), kw_column, int(6), kw_end_DASH_line, int(2116), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2116), kw_column, int(6), kw_end_DASH_line, int(2116), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_single_char)
 		}, false)
 	}
 	// ns_tag_char
@@ -23191,7 +23262,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed27)
+				tmp8 := lang.DerefValue(closed28)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_tag_char", "ns_tag_char", int64(1), nil))
@@ -23201,7 +23272,7 @@ func LoadNS() {
 		aotDirectFn179 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_tag_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_tag_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(758), kw_column, int(6), kw_end_DASH_line, int(758), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(758), kw_column, int(6), kw_end_DASH_line, int(758), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_tag_char)
 		}, false)
 	}
 	// ns_tag_directive
@@ -23222,7 +23293,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed135)
+				tmp8 := lang.DerefValue(closed137)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_tag_directive", "ns_tag_directive", int64(1), nil))
@@ -23232,7 +23303,7 @@ func LoadNS() {
 		aotDirectFn180 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_tag_directive = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_tag_directive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1516), kw_column, int(6), kw_end_DASH_line, int(1516), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1516), kw_column, int(6), kw_end_DASH_line, int(1516), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_tag_directive)
 		}, false)
 	}
 	// ns_tag_prefix
@@ -23253,7 +23324,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed26)
+				tmp8 := lang.DerefValue(closed27)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_tag_prefix", "ns_tag_prefix", int64(65), nil))
@@ -23263,7 +23334,7 @@ func LoadNS() {
 		aotDirectFn181 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_tag_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_tag_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1610), kw_column, int(6), kw_end_DASH_line, int(1610), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1610), kw_column, int(6), kw_end_DASH_line, int(1610), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_tag_prefix)
 		}, false)
 	}
 	// ns_uri_char
@@ -23284,7 +23355,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed167)
+				tmp8 := lang.DerefValue(closed172)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_uri_char", "ns_uri_char", int64(1), nil))
@@ -23294,7 +23365,7 @@ func LoadNS() {
 		aotDirectFn182 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_uri_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_uri_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(674), kw_column, int(6), kw_end_DASH_line, int(674), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(674), kw_column, int(6), kw_end_DASH_line, int(674), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_uri_char)
 		}, false)
 	}
 	// ns_word_char
@@ -23315,7 +23386,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed113, v4)
+				tmp8 := lang.Apply1(closed115, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("ns_word_char", "ns_word_char", int64(1), nil, true))
@@ -23325,7 +23396,7 @@ func LoadNS() {
 		aotDirectFn183 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_word_char = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_word_char.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(661), kw_column, int(6), kw_end_DASH_line, int(661), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(661), kw_column, int(6), kw_end_DASH_line, int(661), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_word_char)
 		}, false)
 	}
 	// ns_yaml_directive
@@ -23346,7 +23417,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed81)
+				tmp8 := lang.DerefValue(closed82)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_yaml_directive", "ns_yaml_directive", int64(1), nil))
@@ -23356,7 +23427,7 @@ func LoadNS() {
 		aotDirectFn184 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_yaml_directive = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_yaml_directive.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1469), kw_column, int(6), kw_end_DASH_line, int(1469), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1469), kw_column, int(6), kw_end_DASH_line, int(1469), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_yaml_directive)
 		}, false)
 	}
 	// ns_yaml_version
@@ -23377,7 +23448,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed62)
+				tmp8 := lang.DerefValue(closed63)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("ns_yaml_version", "ns_yaml_version", int64(65), nil))
@@ -23387,7 +23458,7 @@ func LoadNS() {
 		aotDirectFn185 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_ns_yaml_version = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_ns_yaml_version.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1496), kw_column, int(6), kw_end_DASH_line, int(1496), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1496), kw_column, int(6), kw_end_DASH_line, int(1496), kw_end_DASH_column, int(20), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_ns_yaml_version)
 		}, false)
 	}
 	// s_b_comment
@@ -23408,7 +23479,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.DerefValue(closed151)
+				tmp8 := lang.DerefValue(closed155)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("s_b_comment", "s_b_comment", int64(1), nil))
@@ -23418,7 +23489,7 @@ func LoadNS() {
 		aotDirectFn186 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_b_comment = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_b_comment.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1297), kw_column, int(6), kw_end_DASH_line, int(1297), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1297), kw_column, int(6), kw_end_DASH_line, int(1297), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_b_comment)
 		}, false)
 	}
 	// s_block_line_prefix
@@ -23444,7 +23515,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed128, v5)
+					tmp10 := aotExternalFn13(closed130, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23453,7 +23524,7 @@ func LoadNS() {
 					} else {
 						tmp13 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_indent)
 						tmp14 := lang.NewVector(tmp13, v5)
-						tmp15 := aotExternalFn14(closed128, v5, tmp14)
+						tmp15 := aotExternalFn14(closed130, v5, tmp14)
 						tmp12 = tmp15
 					}
 					tmp9 = tmp12
@@ -23467,7 +23538,7 @@ func LoadNS() {
 		aotDirectFn187 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_block_line_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_block_line_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1144), kw_column, int(6), kw_end_DASH_line, int(1144), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1144), kw_column, int(6), kw_end_DASH_line, int(1144), kw_end_DASH_column, int(24), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_block_line_prefix)
 		}, false)
 	}
 	// s_double_break
@@ -23493,7 +23564,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed178, v5)
+					tmp10 := aotExternalFn13(closed184, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23505,7 +23576,7 @@ func LoadNS() {
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_flow_folded)
 						tmp16 := lang.NewVector(tmp15, v5)
 						tmp17 := aotExternalFn11(v4, tmp14, tmp16)
-						tmp18 := aotExternalFn14(closed178, v5, tmp17)
+						tmp18 := aotExternalFn14(closed184, v5, tmp17)
 						tmp12 = tmp18
 					}
 					tmp9 = tmp12
@@ -23519,7 +23590,7 @@ func LoadNS() {
 		aotDirectFn188 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_double_break = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_double_break.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1999), kw_column, int(6), kw_end_DASH_line, int(1999), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1999), kw_column, int(6), kw_end_DASH_line, int(1999), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_double_break)
 		}, false)
 	}
 	// s_double_escaped
@@ -23545,7 +23616,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed43, v5)
+					tmp10 := aotExternalFn13(closed44, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23563,7 +23634,7 @@ func LoadNS() {
 						tmp21 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_flow_line_prefix)
 						tmp22 := lang.NewVector(tmp21, v5)
 						tmp23 := lang.Apply6(tmp13, v4, tmp15, tmp16, tmp17, tmp20, tmp22)
-						tmp24 := aotExternalFn14(closed43, v5, tmp23)
+						tmp24 := aotExternalFn14(closed44, v5, tmp23)
 						tmp12 = tmp24
 					}
 					tmp9 = tmp12
@@ -23577,7 +23648,7 @@ func LoadNS() {
 		aotDirectFn189 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_double_escaped = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_double_escaped.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1971), kw_column, int(6), kw_end_DASH_line, int(1971), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1971), kw_column, int(6), kw_end_DASH_line, int(1971), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_double_escaped)
 		}, false)
 	}
 	// s_double_next_line
@@ -23603,7 +23674,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed83, v5)
+					tmp10 := aotExternalFn13(closed84, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23622,7 +23693,7 @@ func LoadNS() {
 						tmp22 := aotExternalFn7(v4, tmp15, tmp16, tmp21)
 						tmp23 := aotExternalFn8(v4, int64(0), int64(1), tmp22)
 						tmp24 := aotExternalFn9(v4, tmp14, tmp23)
-						tmp25 := aotExternalFn14(closed83, v5, tmp24)
+						tmp25 := aotExternalFn14(closed84, v5, tmp24)
 						tmp12 = tmp25
 					}
 					tmp9 = tmp12
@@ -23636,7 +23707,7 @@ func LoadNS() {
 		aotDirectFn190 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_double_next_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_double_next_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2030), kw_column, int(6), kw_end_DASH_line, int(2030), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2030), kw_column, int(6), kw_end_DASH_line, int(2030), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_double_next_line)
 		}, false)
 	}
 	// s_flow_folded
@@ -23662,7 +23733,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed206, v5)
+					tmp10 := aotExternalFn13(closed212, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23676,7 +23747,7 @@ func LoadNS() {
 						tmp17 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_flow_line_prefix)
 						tmp18 := lang.NewVector(tmp17, v5)
 						tmp19 := aotExternalFn7(v4, tmp14, tmp16, tmp18)
-						tmp20 := aotExternalFn14(closed206, v5, tmp19)
+						tmp20 := aotExternalFn14(closed212, v5, tmp19)
 						tmp12 = tmp20
 					}
 					tmp9 = tmp12
@@ -23690,7 +23761,7 @@ func LoadNS() {
 		aotDirectFn191 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_flow_folded = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_flow_folded.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1243), kw_column, int(6), kw_end_DASH_line, int(1243), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1243), kw_column, int(6), kw_end_DASH_line, int(1243), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_flow_folded)
 		}, false)
 	}
 	// s_flow_line_prefix
@@ -23716,7 +23787,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed68, v5)
+					tmp10 := aotExternalFn13(closed69, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23728,7 +23799,7 @@ func LoadNS() {
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_separate_in_line)
 						tmp16 := aotExternalFn8(v4, int64(0), int64(1), tmp15)
 						tmp17 := aotExternalFn9(v4, tmp14, tmp16)
-						tmp18 := aotExternalFn14(closed68, v5, tmp17)
+						tmp18 := aotExternalFn14(closed69, v5, tmp17)
 						tmp12 = tmp18
 					}
 					tmp9 = tmp12
@@ -23742,7 +23813,7 @@ func LoadNS() {
 		aotDirectFn192 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_flow_line_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_flow_line_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1157), kw_column, int(6), kw_end_DASH_line, int(1157), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1157), kw_column, int(6), kw_end_DASH_line, int(1157), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_flow_line_prefix)
 		}, false)
 	}
 	// s_indent
@@ -23768,17 +23839,16 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed141, v5)
+					tmp10 := aotExternalFn13(closed143, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
 					if lang.IsTruthy(v11) {
 						tmp12 = v11
 					} else {
-						tmp13 := lang.NewVector(int64(32), int64(32))
-						tmp14 := aotExternalFn32(v4, v5, v5, tmp13)
-						tmp15 := aotExternalFn14(closed141, v5, tmp14)
-						tmp12 = tmp15
+						tmp13 := aotExternalFn32(v4, v5, v5, closed225)
+						tmp14 := aotExternalFn14(closed143, v5, tmp13)
+						tmp12 = tmp14
 					}
 					tmp9 = tmp12
 				} // end let
@@ -23791,7 +23861,7 @@ func LoadNS() {
 		aotDirectFn193 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_indent = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_indent.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1074), kw_column, int(6), kw_end_DASH_line, int(1074), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1074), kw_column, int(6), kw_end_DASH_line, int(1074), kw_end_DASH_column, int(13), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_indent)
 		}, false)
 	}
 	// s_indent_le
@@ -23817,7 +23887,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed47, v5)
+					tmp10 := aotExternalFn13(closed48, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23827,7 +23897,7 @@ func LoadNS() {
 						tmp13 := lang.Numbers.IsNeg(v5)
 						tmp14 := !lang.IsTruthy(tmp13)
 						tmp15 := aotExternalFn19(v4, tmp14)
-						tmp16 := aotExternalFn14(closed47, v5, tmp15)
+						tmp16 := aotExternalFn14(closed48, v5, tmp15)
 						tmp12 = tmp16
 					}
 					tmp9 = tmp12
@@ -23841,7 +23911,7 @@ func LoadNS() {
 		aotDirectFn194 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_indent_le = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_indent_le.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1098), kw_column, int(6), kw_end_DASH_line, int(1098), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1098), kw_column, int(6), kw_end_DASH_line, int(1098), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_indent_le)
 		}, false)
 	}
 	// s_indent_lt
@@ -23867,7 +23937,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed24, v5)
+					tmp10 := aotExternalFn13(closed25, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -23876,7 +23946,7 @@ func LoadNS() {
 					} else {
 						tmp13 := lang.Numbers.IsPos(v5)
 						tmp14 := aotExternalFn19(v4, tmp13)
-						tmp15 := aotExternalFn14(closed24, v5, tmp14)
+						tmp15 := aotExternalFn14(closed25, v5, tmp14)
 						tmp12 = tmp15
 					}
 					tmp9 = tmp12
@@ -23890,7 +23960,7 @@ func LoadNS() {
 		aotDirectFn195 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_indent_lt = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_indent_lt.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1086), kw_column, int(6), kw_end_DASH_line, int(1086), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1086), kw_column, int(6), kw_end_DASH_line, int(1086), kw_end_DASH_column, int(16), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_indent_lt)
 		}, false)
 	}
 	// s_l_block_collection
@@ -23979,7 +24049,7 @@ func LoadNS() {
 		aotDirectFn196 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_collection = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_collection.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3995), kw_column, int(6), kw_end_DASH_line, int(3995), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3995), kw_column, int(6), kw_end_DASH_line, int(3995), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_block_collection)
 		}, false)
 	}
 	// s_l_block_in_block
@@ -24007,7 +24077,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed213, v5, v6)
+					tmp11 := aotExternalFn1(closed219, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -24019,7 +24089,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_block_collection)
 						tmp17 := lang.NewVector(tmp16, v5, v6)
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn2(closed213, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed219, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -24033,7 +24103,7 @@ func LoadNS() {
 		aotDirectFn197 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_in_block = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_in_block.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3944), kw_column, int(6), kw_end_DASH_line, int(3944), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3944), kw_column, int(6), kw_end_DASH_line, int(3944), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_block_in_block)
 		}, false)
 	}
 	// s_l_block_indented
@@ -24069,7 +24139,7 @@ func LoadNS() {
 					var tmp15 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp16 := aotExternalFn33(closed184, v5, v6, v11)
+						tmp16 := aotExternalFn33(closed190, v5, v6, v11)
 						var v17 any = tmp16
 						_ = v17
 						var tmp18 any
@@ -24095,7 +24165,7 @@ func LoadNS() {
 							tmp35 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_comments)
 							tmp36 := aotExternalFn9(v4, tmp34, tmp35)
 							tmp37 := aotExternalFn10(v4, tmp31, tmp33, tmp36)
-							tmp38 := lang.Apply5(tmp19, closed184, v5, v6, v11, tmp37)
+							tmp38 := lang.Apply5(tmp19, closed190, v5, v6, v11, tmp37)
 							tmp18 = tmp38
 						}
 						tmp15 = tmp18
@@ -24111,7 +24181,7 @@ func LoadNS() {
 		aotDirectFn198 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_indented = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_indented.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3667), kw_column, int(6), kw_end_DASH_line, int(3667), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3667), kw_column, int(6), kw_end_DASH_line, int(3667), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_block_indented)
 		}, false)
 	}
 	// s_l_block_node
@@ -24139,7 +24209,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed166, v5, v6)
+					tmp11 := aotExternalFn1(closed171, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -24151,7 +24221,7 @@ func LoadNS() {
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_flow_in_block)
 						tmp17 := lang.NewVector(tmp16, v5)
 						tmp18 := aotExternalFn11(v4, tmp15, tmp17)
-						tmp19 := aotExternalFn2(closed166, v5, v6, tmp18)
+						tmp19 := aotExternalFn2(closed171, v5, v6, tmp18)
 						tmp13 = tmp19
 					}
 					tmp10 = tmp13
@@ -24165,7 +24235,7 @@ func LoadNS() {
 		aotDirectFn199 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_node = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_node.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3912), kw_column, int(6), kw_end_DASH_line, int(3912), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3912), kw_column, int(6), kw_end_DASH_line, int(3912), kw_end_DASH_column, int(19), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_block_node)
 		}, false)
 	}
 	// s_l_block_scalar
@@ -24191,12 +24261,12 @@ func LoadNS() {
 				}
 				_ = tmp7
 				var tmp10 any
-				tmp11 := aotExternalFn31(v4, closed111)
+				tmp11 := aotExternalFn31(v4, closed113)
 				if lang.IsTruthy(tmp11) {
 					var tmp12 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp13 := aotExternalFn1(closed112, v5, v6)
+						tmp13 := aotExternalFn1(closed114, v5, v6)
 						var v14 any = tmp13
 						_ = v14
 						var tmp15 any
@@ -24220,7 +24290,7 @@ func LoadNS() {
 							tmp30 := lang.NewVector(tmp29, v5)
 							tmp31 := aotExternalFn11(v4, tmp28, tmp30)
 							tmp32 := aotExternalFn7(v4, tmp18, tmp26, tmp31)
-							tmp33 := aotExternalFn2(closed112, v5, v6, tmp32)
+							tmp33 := aotExternalFn2(closed114, v5, v6, tmp32)
 							tmp15 = tmp33
 						}
 						tmp12 = tmp15
@@ -24235,7 +24305,7 @@ func LoadNS() {
 			tmp4 = lang.FnFunc1(func(p0 any) any {
 				v5 := p0
 				_ = v5
-				tmp6 := aotExternalFn31(v5, closed111)
+				tmp6 := aotExternalFn31(v5, closed113)
 				return tmp6
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew1("s_l_block_scalar", "s_l_block_scalar", int64(13), nil, tmp4))
@@ -24245,7 +24315,7 @@ func LoadNS() {
 		aotDirectFn200 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_scalar = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_block_scalar.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3961), kw_column, int(6), kw_end_DASH_line, int(3961), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3961), kw_column, int(6), kw_end_DASH_line, int(3961), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_block_scalar)
 		}, false)
 	}
 	// s_l_comments
@@ -24266,7 +24336,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed189, v4)
+				tmp8 := lang.Apply1(closed195, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("s_l_comments", "s_l_comments", int64(1), nil, true))
@@ -24276,7 +24346,7 @@ func LoadNS() {
 		aotDirectFn201 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_comments = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_comments.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1344), kw_column, int(6), kw_end_DASH_line, int(1344), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1344), kw_column, int(6), kw_end_DASH_line, int(1344), kw_end_DASH_column, int(17), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_comments)
 		}, false)
 	}
 	// s_l_flow_in_block
@@ -24302,7 +24372,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed90, v5)
+					tmp10 := aotExternalFn13(closed91, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -24317,7 +24387,7 @@ func LoadNS() {
 						tmp18 := lang.NewVector(tmp16, tmp17, "flow-out")
 						tmp19 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_l_comments)
 						tmp20 := aotExternalFn7(v4, tmp15, tmp18, tmp19)
-						tmp21 := aotExternalFn14(closed90, v5, tmp20)
+						tmp21 := aotExternalFn14(closed91, v5, tmp20)
 						tmp12 = tmp21
 					}
 					tmp9 = tmp12
@@ -24331,7 +24401,7 @@ func LoadNS() {
 		aotDirectFn202 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_l_flow_in_block = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_l_flow_in_block.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3928), kw_column, int(6), kw_end_DASH_line, int(3928), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3928), kw_column, int(6), kw_end_DASH_line, int(3928), kw_end_DASH_column, int(22), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_l_flow_in_block)
 		}, false)
 	}
 	// s_line_prefix
@@ -24359,7 +24429,7 @@ func LoadNS() {
 				var tmp10 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp11 := aotExternalFn1(closed75, v5, v6)
+					tmp11 := aotExternalFn1(closed76, v5, v6)
 					var v12 any = tmp11
 					_ = v12
 					var tmp13 any
@@ -24376,7 +24446,7 @@ func LoadNS() {
 						tmp21 := lang.NewVector(tmp20, v5)
 						tmp22 := lang.NewMap("block-in", tmp15, "block-out", tmp17, "flow-in", tmp19, "flow-out", tmp21)
 						tmp23 := aotExternalFn3(v4, v6, tmp22)
-						tmp24 := aotExternalFn2(closed75, v5, v6, tmp23)
+						tmp24 := aotExternalFn2(closed76, v5, v6, tmp23)
 						tmp13 = tmp24
 					}
 					tmp10 = tmp13
@@ -24390,7 +24460,7 @@ func LoadNS() {
 		aotDirectFn203 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_line_prefix = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_line_prefix.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1124), kw_column, int(6), kw_end_DASH_line, int(1124), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1124), kw_column, int(6), kw_end_DASH_line, int(1124), kw_end_DASH_column, int(18), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_line_prefix)
 		}, false)
 	}
 	// s_nb_folded_text
@@ -24416,7 +24486,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed154, v5)
+					tmp10 := aotExternalFn13(closed158, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -24427,11 +24497,10 @@ func LoadNS() {
 						tmp14 := lang.NewVector(tmp13, v5)
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_ns_char)
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_chars_DASH_rep)
-						tmp17 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp18 := lang.Apply5(tmp16, v4, int64(0), nil, tmp17, "rep")
-						tmp19 := aotExternalFn7(v4, tmp14, tmp15, tmp18)
-						tmp20 := aotExternalFn14(closed154, v5, tmp19)
-						tmp12 = tmp20
+						tmp17 := lang.Apply5(tmp16, v4, int64(0), nil, closed226, "rep")
+						tmp18 := aotExternalFn7(v4, tmp14, tmp15, tmp17)
+						tmp19 := aotExternalFn14(closed158, v5, tmp18)
+						tmp12 = tmp19
 					}
 					tmp9 = tmp12
 				} // end let
@@ -24444,7 +24513,7 @@ func LoadNS() {
 		aotDirectFn204 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_nb_folded_text = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_nb_folded_text.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3442), kw_column, int(6), kw_end_DASH_line, int(3442), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3442), kw_column, int(6), kw_end_DASH_line, int(3442), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_nb_folded_text)
 		}, false)
 	}
 	// s_nb_spaced_text
@@ -24470,7 +24539,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed104, v5)
+					tmp10 := aotExternalFn13(closed105, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -24481,11 +24550,10 @@ func LoadNS() {
 						tmp14 := lang.NewVector(tmp13, v5)
 						tmp15 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_s_white)
 						tmp16 := checkDerefVar(var_yaml_DASH_parser_DOT_parser_chars_DASH_rep)
-						tmp17 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp18 := lang.Apply5(tmp16, v4, int64(0), nil, tmp17, "rep")
-						tmp19 := aotExternalFn7(v4, tmp14, tmp15, tmp18)
-						tmp20 := aotExternalFn14(closed104, v5, tmp19)
-						tmp12 = tmp20
+						tmp17 := lang.Apply5(tmp16, v4, int64(0), nil, closed227, "rep")
+						tmp18 := aotExternalFn7(v4, tmp14, tmp15, tmp17)
+						tmp19 := aotExternalFn14(closed105, v5, tmp18)
+						tmp12 = tmp19
 					}
 					tmp9 = tmp12
 				} // end let
@@ -24498,7 +24566,7 @@ func LoadNS() {
 		aotDirectFn205 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_nb_spaced_text = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_nb_spaced_text.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(3482), kw_column, int(6), kw_end_DASH_line, int(3482), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(3482), kw_column, int(6), kw_end_DASH_line, int(3482), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_nb_spaced_text)
 		}, false)
 	}
 	// s_ns_plain_next_line
@@ -24524,12 +24592,12 @@ func LoadNS() {
 				}
 				_ = tmp7
 				var tmp10 any
-				tmp11 := aotExternalFn22(v4, v5, closed34)
+				tmp11 := aotExternalFn22(v4, v5, closed35)
 				if lang.IsTruthy(tmp11) {
 					var tmp12 any
 					{ // let
 						// let binding "or__0__auto__"
-						tmp13 := aotExternalFn1(closed35, v5, v6)
+						tmp13 := aotExternalFn1(closed36, v5, v6)
 						var v14 any = tmp13
 						_ = v14
 						var tmp15 any
@@ -24543,7 +24611,7 @@ func LoadNS() {
 							tmp20 := checkDerefVar(var_yaml_DASH_parser_DOT_grammar_nb_ns_plain_in_line)
 							tmp21 := lang.NewVector(tmp20, v6)
 							tmp22 := aotExternalFn7(v4, tmp17, tmp19, tmp21)
-							tmp23 := aotExternalFn2(closed35, v5, v6, tmp22)
+							tmp23 := aotExternalFn2(closed36, v5, v6, tmp22)
 							tmp15 = tmp23
 						}
 						tmp12 = tmp15
@@ -24561,7 +24629,7 @@ func LoadNS() {
 		aotDirectFn206 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_ns_plain_next_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_ns_plain_next_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2418), kw_column, int(6), kw_end_DASH_line, int(2418), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2418), kw_column, int(6), kw_end_DASH_line, int(2418), kw_end_DASH_column, int(25), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_ns_plain_next_line)
 		}, false)
 	}
 	// s_separate
@@ -24622,7 +24690,7 @@ func LoadNS() {
 		aotDirectFn207 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_separate = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_separate.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1360), kw_column, int(6), kw_end_DASH_line, int(1360), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1360), kw_column, int(6), kw_end_DASH_line, int(1360), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_separate)
 		}, false)
 	}
 	// s_separate_in_line
@@ -24643,7 +24711,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed70, v4)
+				tmp8 := lang.Apply1(closed71, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("s_separate_in_line", "s_separate_in_line", int64(1), nil, true))
@@ -24653,7 +24721,7 @@ func LoadNS() {
 		aotDirectFn208 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_separate_in_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_separate_in_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1110), kw_column, int(6), kw_end_DASH_line, int(1110), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1110), kw_column, int(6), kw_end_DASH_line, int(1110), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_separate_in_line)
 		}, false)
 	}
 	// s_separate_lines
@@ -24686,10 +24754,9 @@ func LoadNS() {
 					if lang.IsTruthy(v11) {
 						tmp12 = v11
 					} else {
-						tmp13 := lang.NewVector(int64(9), int64(9), int64(32), int64(126), int64(133), int64(133), int64(160), int64(55295), int64(57344), int64(65278), int64(65280), int64(65533), int64(65536), int64(1114111))
-						tmp14 := aotExternalFn16(v4, v5, tmp13)
-						tmp15 := aotExternalFn14(closed19, v5, tmp14)
-						tmp12 = tmp15
+						tmp13 := aotExternalFn16(v4, v5, closed228)
+						tmp14 := aotExternalFn14(closed19, v5, tmp13)
+						tmp12 = tmp14
 					}
 					tmp9 = tmp12
 				} // end let
@@ -24702,7 +24769,7 @@ func LoadNS() {
 		aotDirectFn209 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_separate_lines = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_separate_lines.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(1384), kw_column, int(6), kw_end_DASH_line, int(1384), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(1384), kw_column, int(6), kw_end_DASH_line, int(1384), kw_end_DASH_column, int(21), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_separate_lines)
 		}, false)
 	}
 	// s_single_next_line
@@ -24728,7 +24795,7 @@ func LoadNS() {
 				var tmp9 any
 				{ // let
 					// let binding "or__0__auto__"
-					tmp10 := aotExternalFn13(closed79, v5)
+					tmp10 := aotExternalFn13(closed80, v5)
 					var v11 any = tmp10
 					_ = v11
 					var tmp12 any
@@ -24747,7 +24814,7 @@ func LoadNS() {
 						tmp22 := aotExternalFn7(v4, tmp15, tmp16, tmp21)
 						tmp23 := aotExternalFn8(v4, int64(0), int64(1), tmp22)
 						tmp24 := aotExternalFn9(v4, tmp14, tmp23)
-						tmp25 := aotExternalFn14(closed79, v5, tmp24)
+						tmp25 := aotExternalFn14(closed80, v5, tmp24)
 						tmp12 = tmp25
 					}
 					tmp9 = tmp12
@@ -24761,7 +24828,7 @@ func LoadNS() {
 		aotDirectFn210 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_single_next_line = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_single_next_line.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(2201), kw_column, int(6), kw_end_DASH_line, int(2201), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(2201), kw_column, int(6), kw_end_DASH_line, int(2201), kw_end_DASH_column, int(23), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_single_next_line)
 		}, false)
 	}
 	// s_space
@@ -24782,7 +24849,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed45, v4)
+				tmp8 := lang.Apply1(closed46, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("s_space", "s_space", int64(1), nil, true))
@@ -24792,7 +24859,7 @@ func LoadNS() {
 		aotDirectFn211 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_space = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_space.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(583), kw_column, int(6), kw_end_DASH_line, int(583), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(583), kw_column, int(6), kw_end_DASH_line, int(583), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_space)
 		}, false)
 	}
 	// s_tab
@@ -24813,7 +24880,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed44, v4)
+				tmp8 := lang.Apply1(closed45, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew2("s_tab", "s_tab", int64(1), nil, true))
@@ -24823,7 +24890,7 @@ func LoadNS() {
 		aotDirectFn212 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_tab = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_tab.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(594), kw_column, int(6), kw_end_DASH_line, int(594), kw_end_DASH_column, int(10), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(594), kw_column, int(6), kw_end_DASH_line, int(594), kw_end_DASH_column, int(10), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_tab)
 		}, false)
 	}
 	// s_white
@@ -24844,7 +24911,7 @@ func LoadNS() {
 				} else {
 				}
 				_ = tmp5
-				tmp8 := lang.Apply1(closed205, v4)
+				tmp8 := lang.Apply1(closed211, v4)
 				return tmp8
 			})
 			tmp2 = tmp1.WithMeta(aotKeywordMapNew0("s_white", "s_white", int64(65), nil))
@@ -24854,7 +24921,7 @@ func LoadNS() {
 		aotDirectFn213 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_s_white = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_s_white.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(605), kw_column, int(6), kw_end_DASH_line, int(605), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(605), kw_column, int(6), kw_end_DASH_line, int(605), kw_end_DASH_column, int(12), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_s_white)
 		}, false)
 	}
 	// seq_spaces
@@ -24891,7 +24958,7 @@ func LoadNS() {
 		aotDirectFn214 = tmp1
 		var_yaml_DASH_parser_DOT_grammar_seq_spaces = ns.InternWithValue(tmp0, tmp2, true)
 		var_yaml_DASH_parser_DOT_grammar_seq_spaces.SetMetaLazyMacro(func() lang.IPersistentMap {
-			return lang.NewMap(kw_file, "yaml_parser/grammar.glj", kw_line, int(4039), kw_column, int(6), kw_end_DASH_line, int(4039), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar))
+			return lang.NewMap(kw_file, "yaml_parser/grammar.clj", kw_line, int(4039), kw_column, int(6), kw_end_DASH_line, int(4039), kw_end_DASH_column, int(15), kw_ns, lang.FindOrCreateNamespace(sym_yaml_DASH_parser_DOT_grammar), kw_name, sym_seq_spaces)
 		}, false)
 	}
 }

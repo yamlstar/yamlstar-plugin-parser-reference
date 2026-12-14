@@ -6,6 +6,7 @@ $(shell test -d $M || { \
 })
 
 GO-VERSION := 1.27.1
+GLOAT-VERSION := 0.2.0
 include $M/init.mk
 include $M/gh.mk
 include $M/gloat.mk
@@ -14,20 +15,24 @@ include $M/clean.mk
 include $M/shellcheck.mk
 include $M/shell.mk
 
-VERSION := 0.2.6
+VERSION := 0.2.7
 MODULE := github.com/yamlstar/yamlstar-plugin-parser-reference
-YAML-PARSER-VERSION := 0.2.6
+YAML-PARSER-VERSION := 0.2.7
 YAML_PARSER_DIR ?= $(if $(wildcard ../yaml-reference-parser-clj/src),../yaml-reference-parser-clj)
 YAML-PARSER-FILE := yaml-parser-$(YAML-PARSER-VERSION).jar
 YAML-PARSER-JAR := .cache/$(YAML-PARSER-FILE)
 YAML-PARSER-BASE-URL := https://repo.clojars.org/org/yamlstar/yaml-parser
 YAML-PARSER-URL := \
   $(YAML-PARSER-BASE-URL)/$(YAML-PARSER-VERSION)/$(YAML-PARSER-FILE)
-YAML-PARSER-SRC-DIR := .cache/yaml-parser-$(YAML-PARSER-VERSION)
+YAML-PARSER-SRC-DIR := \
+  .cache/yaml-parser-$(YAML-PARSER-VERSION)$(if $(YAML_PARSER_DIR),-local)
 YAML-PARSER-SRC-STAMP := $(YAML-PARSER-SRC-DIR)/.extracted
-SOURCE_CACHE := .cache/src
+SOURCE_CACHE := $(YAML-PARSER-SRC-DIR)/src
 GENERATED_WORK := .cache/generated
 GENERATED_DIR := internal/glojure
+SHARED_SUFFIX := $(if $(filter macos,$(OS-NAME)),dylib,so)
+SHARED_LIBRARY := .cache/libyamlstar-plugin-parser-reference.$(SHARED_SUFFIX)
+PREFIX ?= $(LOCAL-PREFIX)
 
 PARSER_SOURCES := \
   $(SOURCE_CACHE)/yaml_parser/prelude.clj \
@@ -35,19 +40,31 @@ PARSER_SOURCES := \
   $(SOURCE_CACHE)/yaml_parser/receiver.clj \
   $(SOURCE_CACHE)/yaml_parser/grammar.clj \
   $(SOURCE_CACHE)/yaml_parser/canonical.clj \
-  $(SOURCE_CACHE)/yaml_parser/core.clj
+  $(SOURCE_CACHE)/yaml_parser/core.clj \
+  $(SOURCE_CACHE)/yaml_parser/tokens.clj
 
 MAKES-CLEAN := \
   $(YAML-PARSER-JAR) \
   $(YAML-PARSER-SRC-DIR) \
-  $(SOURCE_CACHE) \
-  $(GENERATED_WORK)
+  $(GENERATED_WORK) \
+  $(SHARED_LIBRARY)
 
 default:: test
 
 test: $(GO) $(SHELLCHECK)
 	$(GO) test ./...
 	$(SHELLCHECK) util/release
+
+shared: $(SHARED_LIBRARY)
+
+install-shared: shared
+	install -d "$(DESTDIR)$(PREFIX)/lib"
+	install -m 755 "$(SHARED_LIBRARY)" "$(DESTDIR)$(PREFIX)/lib/"
+
+$(SHARED_LIBRARY): $(wildcard $(GENERATED_DIR)/pkg/yaml_parser/*/*.go) \
+  $(wildcard parser/*.go) go.mod go.sum native/main.go $(GO)
+	CGO_ENABLED=1 $(GO) build -tags yamlstar_shared -buildmode=c-shared \
+	  -o $(abspath $@) ./native
 
 release-check: test check-generated
 	grep -Fq 'const Version = "$(VERSION)"' parser/parser.go
@@ -67,7 +84,7 @@ generate: $(PARSER_SOURCES) $(GLOAT)
 	mkdir -p $(GENERATED_WORK)
 	env -u GOROOT $(GLOAT) --force --module $(MODULE) \
 	  -o $(GENERATED_WORK)/ $(PARSER_SOURCES)
-	test -f $(GENERATED_WORK)/pkg/yaml_parser/core/loader.go
+	test -f $(GENERATED_WORK)/pkg/yaml_parser/tokens/loader.go
 	rm -rf $(GENERATED_DIR)/pkg/yaml_parser
 	mkdir -p $(GENERATED_DIR)/pkg
 	cp -R $(GENERATED_WORK)/pkg/yaml_parser $(GENERATED_DIR)/pkg/

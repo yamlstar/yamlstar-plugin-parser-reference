@@ -15,10 +15,13 @@ import (
 	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/parser"
 	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/prelude"
 	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/receiver"
+	_ "github.com/yamlstar/yamlstar-plugin-parser-reference/internal/glojure/pkg/yaml_parser/tokens"
 )
 
 // Version is the reference parser release version.
-const Version = "0.2.6"
+const Version = "0.2.7"
+
+const scanner = "yaml-parser.tokens"
 
 var (
 	parseMu        sync.Mutex
@@ -50,6 +53,7 @@ func Initialize() error {
 			"yaml-parser.parser",
 			"yaml-parser.receiver",
 			"yaml-parser.core",
+			scanner,
 		} {
 			require.Invoke(lang.NewSymbol(namespace))
 		}
@@ -67,27 +71,57 @@ func Parse(input []byte) ([]Event, error) {
 // ParseWith invokes a generated parser namespace under the shared runtime lock.
 // The namespace must expose parse and return the standard YAML event maps.
 // Extensions import their generated namespace before calling this function.
-func ParseWith(input []byte, namespace string) (events []Event, err error) {
-	parseMu.Lock()
-	defer parseMu.Unlock()
+func ParseWith(input []byte, namespace string) ([]Event, error) {
 	if !utf8.Valid(input) {
 		return nil, fmt.Errorf("parser input must be UTF-8")
 	}
+	return withRuntime("parse", func() []Event {
+		return parseEvents(string(input), namespace)
+	})
+}
+
+// Scan returns the scanner's persistent map with tokens, productions and
+// events or a diagnostic. With lexical enabled it also includes lossless
+// canonical records and uses the actual end of the input.
+func Scan(input []byte, lexical bool) (any, error) {
+	if !utf8.Valid(input) {
+		return nil, fmt.Errorf("scanner input must be UTF-8")
+	}
+	return withRuntime("scan", func() any {
+		return glj.Var(scanner, "scan").Invoke(string(input), lexical)
+	})
+}
+
+// ProductionChart returns the scanner's persistent map of productions and
+// the tokens they emit.
+func ProductionChart() (any, error) {
+	return withRuntime("production chart", func() any {
+		return glj.Var(scanner, "production-chart").Invoke()
+	})
+}
+
+func withRuntime[T any](operation string, run func() T) (result T, err error) {
+	parseMu.Lock()
+	defer parseMu.Unlock()
 	if err := Initialize(); err != nil {
-		return nil, err
+		return result, err
 	}
 	defer func() {
 		if value := recover(); value != nil {
-			events = nil
 			if cause, ok := value.(error); ok {
-				err = fmt.Errorf("parse: %w", cause)
+				err = fmt.Errorf("%s: %w", operation, cause)
 			} else {
-				err = fmt.Errorf("parse: %v", value)
+				err = fmt.Errorf("%s: %v", operation, value)
 			}
 		}
 	}()
+	return run(), nil
+}
+
+func parseEvents(input, namespace string) []Event {
+	var events []Event
 	glj.Var("clojure.core", "require").Invoke(lang.NewSymbol(namespace))
-	result := glj.Var(namespace, "parse").Invoke(string(input))
+	result := glj.Var(namespace, "parse").Invoke(input)
 	for seq := lang.Seq(result); seq != nil; seq = seq.Next() {
 		item := seq.First()
 		field := func(key string) string {
@@ -120,5 +154,5 @@ func ParseWith(input []byte, namespace string) (events []Event, err error) {
 			Explicit: flag("explicit"),
 		})
 	}
-	return events, nil
+	return events
 }

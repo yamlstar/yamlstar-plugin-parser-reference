@@ -5,6 +5,8 @@ import (
 	"sync"
 	"testing"
 
+	"github.com/glojurelang/glojure/pkg/lang"
+
 	"github.com/yamlstar/yamlstar-plugin-parser-reference/parser"
 )
 
@@ -54,5 +56,46 @@ func TestConcurrent(t *testing.T) {
 		if err != nil {
 			t.Fatal(err)
 		}
+	}
+}
+
+func TestScan(t *testing.T) {
+	input := []byte("a: [b, 3]  #  C\n")
+	result, err := parser.Scan(input, true)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if diagnostic := lang.Get(result, lang.NewKeyword("error")); diagnostic != nil {
+		t.Fatal(diagnostic)
+	}
+
+	var text string
+	var comments int
+	for seq := lang.Seq(lang.Get(result, lang.NewKeyword("lex"))); seq != nil; seq = seq.Next() {
+		token := seq.First()
+		if part, ok := lang.Get(token, lang.NewKeyword("text")).(string); ok {
+			text += part
+		}
+		if lang.Get(token, lang.NewKeyword("alias")) == "+CMNT" {
+			comments++
+		}
+	}
+	if text != string(input) || comments != 1 {
+		t.Fatalf("scan produced %q and %d comment scopes", text, comments)
+	}
+
+	rejected, err := parser.Scan([]byte("["), true)
+	if err != nil || lang.Get(rejected, lang.NewKeyword("error")) == nil {
+		t.Fatalf("expected a scanner diagnostic, got %v (%v)", rejected, err)
+	}
+}
+
+func TestParseUnicodeEscape(t *testing.T) {
+	events, err := parser.Parse([]byte(`"\U0001F600"`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(events) < 3 || events[2].Value != "😀" {
+		t.Fatalf("expected a Unicode scalar, got %v", events)
 	}
 }

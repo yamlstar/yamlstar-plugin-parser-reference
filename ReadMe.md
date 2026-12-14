@@ -13,11 +13,11 @@ Consumers do not need Gloat, Clojure, a C compiler, or a shared library.
 events, err := parser.Parse([]byte("answer: 42\n"))
 ```
 
-Version `v0.2.6` is generated from `org.yamlstar/yaml-parser` version `0.2.6`.
-The source release uses the `v0.2.6` Git tag in
+Version `v0.2.7` is generated from `org.yamlstar/yaml-parser` version `0.2.7`.
+The source release uses the `v0.2.7` Git tag in
 `yaml/yaml-reference-parser-clj`.
-This generated module also uses only the `v0.2.6` Git tag.
-Go consumers can select either `0.2.6` or `v0.2.6` in plugin configuration,
+Release tags for this module use the `v` prefix.
+Go consumers can select either `0.2.7` or `v0.2.7` in plugin configuration,
 while documentation and release tags use the `v` prefix.
 
 To regenerate from a local source checkout before that artifact is published:
@@ -36,11 +36,11 @@ make test
 Release the version recorded in `Makefile` with:
 
 ```sh
-make release v=0.2.6
+make release v=0.2.7
 ```
 
 The command validates tests and generated sources, publishes a clean local
-`main` when it is strictly ahead of `origin/main`, and creates the `v0.2.6`
+`main` when it is strictly ahead of `origin/main`, and creates the `v0.2.7`
 tag and GitHub release.
 It never creates an unprefixed version tag.
 Use `d=1` to print the release action without publishing it.
@@ -51,3 +51,19 @@ Use `d=1` to print the release action without publishing it.
 function and converts its event maps under the same lock as `parser.Parse`.
 Extensions import their generated namespace and depend on this module, so
 base and extension parsing share one initialized runtime.
+
+## Reference scanner
+
+```go
+result, err := parser.Scan([]byte("answer: 42\n"), true)
+```
+
+`parser.Scan` returns the scanner's persistent map with tokens, matched
+productions, and events or a diagnostic.
+Pass `true` to include lossless lexical records.
+`parser.ProductionChart` reports which productions emit which tokens.
+Scanning and parsing share the same generated namespaces and runtime lock.
+
+YAMLStar links the scanner directly.
+To build the optional shared library for development, run `make shared`.
+Use `make install-shared PREFIX=/path/to/yamlstar` to install it under `lib/`.

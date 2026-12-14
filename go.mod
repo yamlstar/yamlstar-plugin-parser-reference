@@ -2,7 +2,7 @@ module github.com/yamlstar/yamlstar-plugin-parser-reference
 
 go 1.24
 
-require github.com/glojurelang/glojure v0.7.15
+require github.com/glojurelang/glojure v0.7.27
 
 require (
 	bitbucket.org/pcastools/hash v1.0.5 // indirect
